@@ -98,7 +98,7 @@ def main():
         "change `tools/templates/` instead, or exclude a site in `tools/overrides.json`.",
         "",
         "Only sites built on a shared site theme with a Lua port in `tools/templates/` are converted",
-        "(currently Madara, MangaThemesia and ZeistManga): sites on one theme share a layout, so one",
+        "(see `THEME_PARTS` in `tools/generate.py`): sites on one theme share a layout, so one",
         "port covers all of them. Other keiyoushi extensions are custom Kotlin code and can't be",
         "converted automatically.",
         "",

@@ -27,6 +27,14 @@ THEME_PARTS = {
     "madara": ["common", "madara"],
     "mangathemesia": ["common", "mangathemesia"],
     "zeistmanga": ["common", "json", "zeistmanga"],
+    "keyoapp": ["common", "json", "keyoapp"],
+    "mangacatalog": ["common", "mangacatalog"],
+    "yiimanga": ["common", "yiimanga"],
+    "initmanga": ["common", "json", "initmanga"],
+    "wpcomics": ["common", "json", "wpcomics"],
+    "foolslide": ["common", "json", "foolslide"],
+    "pizzareader": ["common", "json", "pizzareader"],
+    "iken": ["common", "json", "iken"],
 }
 THEMES = tuple(THEME_PARTS)
 
@@ -136,6 +144,41 @@ def kotlin_config(ext_dir, theme):
         config["MangaUrlDirectory"] = string_value(text, "mangaUrlDirectory") or "/manga"
     elif theme == "zeistmanga":
         config["ChapterCategory"] = string_value(text, "chapterCategory") or "Chapter"
+    elif theme == "keyoapp":
+        # KeyoappV2 sites use the ?_ajax= endpoints; the rest scrape HTML pages.
+        config["Version"] = 2 if re.search(r":\s*KeyoappV2\s*\(", text) else 1
+    elif theme == "mangacatalog":
+        # Each site is a fixed list of series: Pair("Name", "$baseUrl/manga/x/") or "Name" to "$baseUrl/...".
+        listed = re.sub(r"^\s*//.*$", "", text, flags=re.M)
+        entries = []
+        for a, b, c, d in re.findall(r'(?:Pair\(\s*"([^"]+)"\s*,\s*("[^"]*"|baseUrl)\s*\)|"([^"]+)"\s+to\s+("[^"]*"|baseUrl))', listed):
+            name, path = (a, b) if a else (c, d)
+            path = "/" if path == "baseUrl" else path.strip('"').replace("$baseUrl", "")
+            if "@@" not in name and "|" not in name + path:
+                entries.append(name + "@@" + path)
+        config["SourceList"] = "|".join(entries)
+    elif theme == "yiimanga":
+        config["SearchParam"] = string_value(text, "searchParam") or "s"
+        config["PopularPath"] = string_value(text, "popularPath") or ""
+    elif theme == "initmanga":
+        directory = string_value(text, "mangaUrlDirectory") or "seri"
+        config["PopularUrlSlug"] = string_value(text, "popularUrlSlug") or directory
+        config["LatestUrlSlug"] = string_value(text, "latestUrlSlug") or "son-guncellemeler"
+        config["ChapterPrefix"] = string_value(text, "chapterPrefix") or "Bölüm"
+    elif theme == "wpcomics":
+        config["PopularPath"] = string_value(text, "popularPath") or "hot"
+        config["SearchPath"] = string_value(text, "searchPath") or "tim-truyen"
+        config["QueryParam"] = string_value(text, "queryParam") or "keyword"
+        config["UseChapterListApi"] = bool_value(text, "useChapterListApi") or False
+    elif theme == "foolslide":
+        config["UrlModifier"] = string_value(text, "urlModifier") or ""
+    elif theme == "pizzareader":
+        config["ApiPath"] = string_value(text, "apiPath") or "/api"
+    elif theme == "iken":
+        config["ApiUrl"] = string_value(text, "apiUrl") or ""  # "" = baseUrl with https://api.
+        per_page = re.search(r"override\s+val\s+perPage[^=]*=\s*(\d+)", text)
+        config["PerPage"] = int(per_page.group(1)) if per_page else 18
+        config["SortPagesByFilename"] = bool(bool_value(text, "sortPagesByFilename"))
     return config, custom
 
 

@@ -68,11 +68,46 @@ CASES = [
         "search": "moon+sun",
         "extra": {"page": "https://wsrv.nl/?url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29v%2FAVvX%2Fs1600%2F01.jpg&output=jpg"},
     },
+    {"name": "KeyoApp v1, HTML pages and CDN uid images", "theme": "keyoapp", "fixtures": "fixtures_keyoapp.lua",
+     "url": "https://keyo1.test", "config": {"Version": 1}, "search": "iron+blade"},
+    {"name": "KeyoApp v2, _ajax JSON endpoints", "theme": "keyoapp", "fixtures": "fixtures_keyoapp.lua",
+     "url": "https://keyo2.test", "config": {"Version": 2}, "search": "night+road",
+     "expect": {"popular": 2, "search": 2, "chapters": 2, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Night Road", "newestChapter": "Chapter 2"}},
+    {"name": "MangaCatalog, fixed series list", "theme": "mangacatalog", "fixtures": "fixtures_mangacatalog.lua",
+     "url": "https://catalog.test", "config": {"SourceList": "Wanted!@@/manga/wanted-one-piece/|One Piece@@/manga/one-piece/"}, "search": "one+piece"},
+    {"name": "MangaCatalog single-series site, Blogger pages", "theme": "mangacatalog", "fixtures": "fixtures_mangacatalog.lua",
+     "url": "https://tog.test", "config": {"SourceList": "Tower of God@@/"}, "search": "tower",
+     "expect": {"popular": 1, "search": 1, "chapters": 2, "pages": 1, "image": "jpeg", "title": "Tower of God", "newestChapter": "Chapter 2", "chapter": "Chapter 1 https://tog.test/manga/tower-of-god-chapter-1/"}},
+    {"name": "YiiManga, popular from catalog path", "theme": "yiimanga", "fixtures": "fixtures_yiimanga.lua", "url": "https://yii.test",
+     "config": {"SearchParam": "q", "PopularPath": "manga-lists"}, "search": "night+garden"},
+    {"name": "YiiManga without popular path (falls back to latest)", "theme": "yiimanga", "fixtures": "fixtures_yiimanga.lua", "url": "https://yii.test",
+     "config": {"SearchParam": "q", "PopularPath": ""}, "search": "night+garden"},
+    {"name": "InitManga, JSON search and chapters, canvas pages", "theme": "initmanga", "fixtures": "fixtures_initmanga.lua", "url": "https://init.test",
+     "config": {"PopularUrlSlug": "manga-ranking", "LatestUrlSlug": "recently-updated", "ChapterPrefix": "Bölüm"}, "search": "iron+crown"},
+    {"name": "WPComics, chapter list API", "theme": "wpcomics", "fixtures": "fixtures_wpcomics.lua", "url": "https://wpc.test",
+     "config": {"PopularPath": "hot", "SearchPath": "tim-truyen", "QueryParam": "keyword", "UseChapterListApi": True}, "search": "vo+thuong"},
+    {"name": "WPComics, chapters from the manga page", "theme": "wpcomics", "fixtures": "fixtures_wpcomics.lua", "url": "https://wpc.test",
+     "config": {"PopularPath": "hot", "SearchPath": "tim-truyen", "QueryParam": "keyword", "UseChapterListApi": False}, "search": "vo+thuong",
+     "extra": {"chapter": "Chương 1 https://wpc.test/truyen-tranh/vo-thuong/chuong-1/1001"}},
+    {"name": "FoolSlide, adult POST and var pages JSON", "theme": "foolslide", "fixtures": "fixtures_foolslide.lua",
+     "url": "https://fool.test", "config": {"UrlModifier": "/slide"}, "search": "night+watch"},
+    {"name": "PizzaReader JSON API", "theme": "pizzareader", "fixtures": "fixtures_pizzareader.lua",
+     "url": "https://pizza.test", "config": {"ApiPath": "/api"}, "search": "blue+flame"},
+    {"name": "Iken JSON API, chapters endpoint, locked chapters skipped", "theme": "iken", "fixtures": "fixtures_iken.lua",
+     "url": "https://iken.test", "config": {"ApiUrl": "", "PerPage": 18, "SortPagesByFilename": False}, "search": "sword+saint"},
 ]
 
 EXPECT = {
     "madara": {"popular": 2, "search": 1, "chapters": 2, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Solo Hero & Friends", "newestChapter": "Chapter 2", "chapter": "Chapter 1 – Start https://madara.test/manga/solo-hero/chapter-1/"},
     "zeistmanga": {"popular": 2, "search": 2, "chapters": 2, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Moon & Sun", "newestChapter": "Chapter 2", "chapter": "Chapter 1 https://zeist.test/2024/03/moon-sun-1.html"},
+    "keyoapp": {"popular": 2, "search": 1, "chapters": 2, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Iron Blade", "newestChapter": "Chapter 2", "chapter": "Chapter 1 https://keyo1.test/chapter/ib-1/"},
+    "mangacatalog": {"popular": 2, "search": 2, "chapters": 2, "pages": 2, "image": "jpeg", "title": "One Piece", "newestChapter": "One Piece, Chapter 1101 - Bonney's Wish", "chapter": "One Piece, Chapter 1100 https://catalog.test/chapter/one-piece-chapter-1100/"},
+    "yiimanga": {"popular": 2, "search": 2, "chapters": 2, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Night Garden & Co", "newestChapter": "Chapter 2", "chapter": "Chapter 1 https://yii.test/manhwa/night-garden/chapter-1/"},
+    "initmanga": {"popular": 2, "search": 1, "chapters": 2, "pages": 3, "image": "jpeg", "cover": "jpeg", "title": "Iron & Crown", "newestChapter": "Bölüm 2 - The Duel", "chapter": "Chapter 1 - Start https://init.test/manga/iron-crown/bolum-1/"},
+    "wpcomics": {"popular": 2, "search": 2, "chapters": 2, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Vô Thượng & Thần", "newestChapter": "Chương 2", "chapter": "Chương 1 https://wpc.test/truyen-tranh/vo-thuong/chuong-1"},
+    "foolslide": {"popular": 2, "search": 2, "chapters": 2, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Night Watch", "newestChapter": "Chapter 2: Dusk", "chapter": "Chapter 1: Dawn https://fool.test/slide/read/night_watch/en/0/1/"},
+    "pizzareader": {"popular": 3, "search": 3, "chapters": 3, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Blue Flame", "newestChapter": "Vol.1 Ch.2 - Smoke", "chapter": "Vol.1 Ch.1 - Spark https://pizza.test/read/blue-flame/it/vol/1/ch/1"},
+    "iken": {"popular": 2, "search": 2, "chapters": 3, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Sword Saint", "newestChapter": "Chapter 3", "chapter": "Chapter 1 - The Start https://iken.test/series/sword-saint/chapter-1#901"},
     "mangathemesia": {"popular": 2, "search": 2, "chapters": 3, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Tower Climber", "newestChapter": "Chapter 3", "chapter": "Chapter 1 https://themesia.test/tower-climber-chapter-1/"},
 }
 
@@ -96,7 +131,7 @@ def main():
                 print("FAIL", case["name"], "\n", out.stdout, out.stderr)
                 failures += 1
                 continue
-            expect = dict(EXPECT[case["theme"]], **case.get("extra", {}))
+            expect = case.get("expect") or dict(EXPECT[case["theme"]], **case.get("extra", {}))
             problems = {k: (v, result.get(k)) for k, v in expect.items() if result.get(k) != v}
             if not result.get("ok"):
                 problems["ok"] = (True, result.get("ok"))

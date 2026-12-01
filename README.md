@@ -32,7 +32,7 @@ This repo is created to store parsers for NOBORU app on PS vita
 ## Parsers generated from keiyoushi
   The [`keiyoushi/`](keiyoushi) folder holds parsers generated automatically from
   [keiyoushi/extensions-source](https://github.com/keiyoushi/extensions-source) for every site built on the
-  Madara, MangaThemesia or ZeistManga themes (about 380 sites). The `Sync keiyoushi parsers` workflow regenerates them
+  shared site themes ported in `tools/templates/` (about 480 sites). The `Sync keiyoushi parsers` workflow regenerates them
   every day, tests each one against its live site, and copies the ones that work to `keiyoushi/working/`.
   See [`keiyoushi/README.md`](keiyoushi/README.md) for the status of each site.
 
