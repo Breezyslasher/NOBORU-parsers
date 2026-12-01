@@ -2,11 +2,12 @@
 -- by tools/generate.py. Don't edit by hand: changes are overwritten on the next sync.
 -- To fix a site, change the template in tools/templates/ or exclude the site in tools/overrides.json.
 
-local Source = Parser:new("Shinobi Scans", "https://shinobiscans.com", "ITA", "KEISHINOBISCANSIT", 1000)
+local Source = Parser:new("Shinobi Scans", "https://shinobiscans.com", "ITA", "KEISHINOBISCANSIT", 2000)
 
 local CFG = {
 	ChapterAjaxPaginatedParam = "t",
 	ChapterMode = "MangaPage",
+	ConvertWebP = false,
 	FilterNonMangaItems = true,
 	MangaSubString = "manga",
 	UseAjaxListing = true,
@@ -41,6 +42,31 @@ end
 
 local function stripTags(s)
 	return trim(stringify((s or ""):gsub("<[^>]->", " "):gsub("%s+", " ")))
+end
+
+local function encode(s)
+	return (s:gsub(
+		"[^%w%-%._~]",
+		function(c)
+			return string.format("%%%02X", c:byte())
+		end
+	))
+end
+
+-- NOBORU can't decode WebP. For sites the live test found serving WebP, images go through
+-- the wsrv.nl image service, which returns them as JPEG.
+local function viewable(link)
+	if CFG.ConvertWebP and link and link:find("^https?://") then
+		return "https://wsrv.nl/?url=" .. encode(link) .. "&output=jpg"
+	end
+	return link
+end
+
+local function coverLink(link)
+	if link and link:lower():find("%.webp") then
+		return viewable(link)
+	end
+	return link
 end
 
 local function absolute(base, link)
@@ -107,12 +133,30 @@ local function splitByClass(html, classes)
 	return blocks
 end
 
+-- Placeholder graphics (loading spinners, the theme's readerarea.svg) aren't pages.
+local function isPageImage(link)
+	return link and link ~= "" and not link:find("^data:") and not link:lower():find("%.svg[%?#]?") and not link:lower():find("%.svg$")
+end
+
 local function reverse(t)
 	local n = #t
 	for i = 1, math.floor(n / 2) do
 		t[i], t[n - i + 1] = t[n - i + 1], t[i]
 	end
 	return t
+end
+
+-- Sites list chapters newest first, except some that list oldest first. NOBORU wants oldest
+-- first, so compare the chapter numbers at both ends of the list before flipping it.
+local function oldestFirst(list)
+	if #list > 1 then
+		local first = tonumber((list[1].Name or ""):match("(%d+%.?%d*)"))
+		local last = tonumber((list[#list].Name or ""):match("(%d+%.?%d*)"))
+		if first and last and first < last then
+			return list
+		end
+	end
+	return reverse(list)
 end
 
 local B64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
@@ -214,7 +258,7 @@ local function mangaFromBlock(self, block)
 	if title == "" then
 		title = stripTags(block:match('<img[^>]-alt%s*=%s*"([^"]+)"') or "")
 	end
-	local image = absolute(self.Link, imageFromTag(block:match("<img[^>]+>")) or "")
+	local image = coverLink(absolute(self.Link, imageFromTag(block:match("<img[^>]+>")) or ""))
 	return CreateManga(title, absolute(self.Link, link), image, self.ID, absolute(self.Link, link))
 end
 
@@ -372,8 +416,7 @@ function Source:getChapters(manga, dt)
 			chapters = CHAPTER_MODES[mode](self, manga.Link, page)
 		end
 	end
-	-- Madara lists newest first; NOBORU wants oldest first.
-	for _, c in ipairs(reverse(chapters)) do
+	for _, c in ipairs(oldestFirst(chapters)) do
 		dt[#dt + 1] = {Name = c.Name, Link = c.Link, Pages = {}, Manga = manga}
 	end
 end
@@ -382,7 +425,7 @@ local function parsePages(self, html, dt)
 	local reading = html:match("reading%-content(.*)") or html
 	for _, block in ipairs(splitByClass(reading, {"page-break", "blocks-gallery-item"})) do
 		local link = imageFromTag(block:match("<img[^>]+>"))
-		if link then
+		if isPageImage(link) then
 			dt[#dt + 1] = absolute(self.Link, link)
 		end
 	end
@@ -390,7 +433,7 @@ local function parsePages(self, html, dt)
 		for tag in reading:gmatch("<img[^>]+>") do
 			if tag:find("wp%-manga%-chapter%-img") then
 				local link = imageFromTag(tag)
-				if link then
+				if isPageImage(link) then
 					dt[#dt + 1] = absolute(self.Link, link)
 				end
 			end
@@ -411,5 +454,9 @@ function Source:prepareChapter(chapter, dt)
 end
 
 function Source:loadChapterPage(link, dt)
-	dt.Link = {Link = link, Header1 = "Referer: " .. self.Link .. "/"}
+	if CFG.ConvertWebP then
+		dt.Link = viewable(link)
+	else
+		dt.Link = {Link = link, Header1 = "Referer: " .. self.Link .. "/"}
+	end
 end
