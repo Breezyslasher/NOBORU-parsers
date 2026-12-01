@@ -1,0 +1,6 @@
+GET https://toonily.com/serie/?m_orderby=views -> 200 text/html
+GET https://static.tnlycdn.com/2020/06/The-Beginning-After-the-End-manhwa-350x476.jpg -> 206 image/jpeg
+GET https://toonily.com/serie/the-beginning-after-the-end-54f5cb7c/ -> 200 text/html
+POST https://toonily.com/serie/the-beginning-after-the-end-54f5cb7c/ajax/chapters/ -> 200 text/html
+GET https://toonily.com/serie/the-beginning-after-the-end-54f5cb7c/chapter-1/ -> 200 text/html
+GET https://data.tnlycdn.com/chapters/manga_5ed6bebe7e8e3/89192a5ca101fdc75e4397714c5961d0/001.jpg -> 206 image/webp

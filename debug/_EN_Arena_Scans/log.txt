@@ -1,0 +1,5 @@
+GET https://arenascan.com/manga/?page=1&order=popular -> 200 text/html
+GET https://arenascan.com/wp-content/uploads/2025/07/fdc8a2c6-42a5-4e2f-9243-4c34f6ff351b.jpg -> 206 image/jpeg
+GET https://arenascan.com/manga/how-to-get-my-husband-on-my-side/ -> 200 text/html
+GET https://arenascan.com/how-to-get-my-husband-on-my-side-1/ -> 200 text/html
+GET https://arenascan.com/wp-content/themes/mangareader/assets/img/readerarea.svg -> 206 image/svg+xml

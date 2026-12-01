@@ -1,0 +1,1455 @@
+GET https://www.flash-manga.net/genius-archers-streaming-115/ -> 200 text/html
+
+<!DOCTYPE html>
+<html lang="th">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>class RocketLazyLoadScripts{constructor(){this.triggerEvents=["keydown","mousedown","mousemove","touchmove","touchstart","touchend","wheel"],this.userEventHandler=this._triggerListener.bind(this),this.touchStartHandler=this._onTouchStart.bind(this),this.touchMoveHandler=this._onTouchMove.bind(this),this.touchEndHandler=this._onTouchEnd.bind(this),this.clickHandler=this._onClick.bind(this),this.interceptedClicks=[],window.addEventListener("pageshow",(e=>{this.persisted=e.persisted})),window.addEventListener("DOMContentLoaded",(()=>{this._preconnect3rdParties()})),this.delayedScripts={normal:[],async:[],defer:[]},this.allJQueries=[]}_addUserInteractionListener(e){document.hidden?e._triggerListener():(this.triggerEvents.forEach((t=>window.addEventListener(t,e.userEventHandler,{passive:!0}))),window.addEventListener("touchstart",e.touchStartHandler,{passive:!0}),window.addEventListener("mousedown",e.touchStartHandler),document.addEventListener("visibilitychange",e.userEventHandler))}_removeUserInteractionListener(){this.triggerEvents.forEach((e=>window.removeEventListener(e,this.userEventHandler,{passive:!0}))),document.removeEventListener("visibilitychange",this.userEventHandler)}_onTouchStart(e){"HTML"!==e.target.tagName&&(window.addEventListener("touchend",this.touchEndHandler),window.addEventListener("mouseup",this.touchEndHandler),window.addEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.addEventListener("mousemove",this.touchMoveHandler),e.target.addEventListener("click",this.clickHandler),this._renameDOMAttribute(e.target,"onclick","rocket-onclick"))}_onTouchMove(e){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler),e.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(e.target,"rocket-onclick","onclick")}_onTouchEnd(e){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler)}_onClick(e){e.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(e.target,"rocket-onclick","onclick"),this.interceptedClicks.push(e),e.preventDefault(),e.stopPropagation(),e.stopImmediatePropagation()}_replayClicks(){window.removeEventListener("touchstart",this.touchStartHandler,{passive:!0}),window.removeEventListener("mousedown",this.touchStartHandler),this.interceptedClicks.forEach((e=>{e.target.dispatchEvent(new MouseEvent("click",{view:e.view,bubbles:!0,cancelable:!0}))}))}_renameDOMAttribute(e,t,n){e.hasAttribute&&e.hasAttribute(t)&&(event.target.setAttribute(n,event.target.getAttribute(t)),event.target.removeAttribute(t))}_triggerListener(){this._removeUserInteractionListener(this),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",this._loadEverythingNow.bind(this)):this._loadEverythingNow()}_preconnect3rdParties(){let e=[];document.querySelectorAll("script[type=rocketlazyloadscript]").forEach((t=>{if(t.hasAttribute("src")){const n=new URL(t.src).origin;n!==location.origin&&e.push({src:n,crossOrigin:t.crossOrigin||"module"===t.getAttribute("data-rocket-type")})}})),e=[...new Map(e.map((e=>[JSON.stringify(e),e]))).values()],this._batchInjectResourceHints(e,"preconnect")}async _loadEverythingNow(){this.lastBreath=Date.now(),this._delayEventListeners(),this._delayJQueryReady(this),this._handleDocumentWrite(),this._registerAllDelayedScripts(),this._preloadAllScripts(),await this._loadScriptsFromList(this.delayedScripts.normal),await this._loadScriptsFromList(this.delayedScripts.defer),await this._loadScriptsFromList(this.delayedScripts.async);try{await this._triggerDOMContentLoaded(),await this._triggerWindowLoad()}catch(e){}window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this._replayClicks()}_registerAllDelayedScripts(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach((e=>{e.hasAttribute("src")?e.hasAttribute("async")&&!1!==e.async?this.delayedScripts.async.push(e):e.hasAttribute("defer")&&!1!==e.defer||"module"===e.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(e):this.delayedScripts.normal.push(e):this.delayedScripts.normal.push(e)}))}async _transformScript(e){return await this._littleBreath(),new Promise((t=>{const n=document.createElement("script");[...e.attributes].forEach((e=>{let t=e.nodeName;"type"!==t&&("data-rocket-type"===t&&(t="type"),n.setAttribute(t,e.nodeValue))})),e.hasAttribute("src")?(n.addEventListener("load",t),n.addEventListener("error",t)):(n.text=e.text,t());try{e.parentNode.replaceChild(n,e)}catch(e){t()}}))}async _loadScriptsFromList(e){const t=e.shift();return t?(await this._transformScript(t),this._loadScriptsFromList(e)):Promise.resolve()}_preloadAllScripts(){this._batchInjectResourceHints([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}_batchInjectResourceHints(e,t){var n=document.createDocumentFragment();e.forEach((e=>{if(e.src){const i=document.createElement("link");i.href=e.src,i.rel=t,"preconnect"!==t&&(i.as="script"),e.getAttribute&&"module"===e.getAttribute("data-rocket-type")&&(i.crossOrigin=!0),e.crossOrigin&&(i.crossOrigin=e.crossOrigin),n.appendChild(i)}})),document.head.appendChild(n)}_delayEventListeners(){let e={};function t(t,n){!function(t){function n(n){return e[t].eventsToRewrite.indexOf(n)>=0?"rocket-"+n:n}e[t]||(e[t]={originalFunctions:{add:t.addEventListener,remove:t.removeEventListener},eventsToRewrite:[]},t.addEventListener=function(){arguments[0]=n(arguments[0]),e[t].originalFunctions.add.apply(t,arguments)},t.removeEventListener=function(){arguments[0]=n(arguments[0]),e[t].originalFunctions.remove.apply(t,arguments)})}(t),e[t].eventsToRewrite.push(n)}function n(e,t){let n=e[t];Object.defineProperty(e,t,{get:()=>n||function(){},set(i){e["rocket"+t]=n=i}})}t(document,"DOMContentLoaded"),t(window,"DOMContentLoaded"),t(window,"load"),t(window,"pageshow"),t(document,"readystatechange"),n(document,"onreadystatechange"),n(window,"onload"),n(window,"onpageshow")}_delayJQueryReady(e){let t=window.jQuery;Object.defineProperty(window,"jQuery",{get:()=>t,set(n){if(n&&n.fn&&!e.allJQueries.includes(n)){n.fn.ready=n.fn.init.prototype.ready=function(t){e.domReadyFired?t.bind(document)(n):document.addEventListener("rocket-DOMContentLoaded",(()=>t.bind(document)(n)))};const t=n.fn.on;n.fn.on=n.fn.init.prototype.on=function(){if(this[0]===window){function e(e){return e.split(" ").map((e=>"load"===e||0===e.indexOf("load.")?"rocket-jquery-load":e)).join(" ")}"string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=e(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach((t=>{delete Object.assign(arguments[0],{[e(t)]:arguments[0][t]})[t]}))}return t.apply(this,arguments),this},e.allJQueries.push(n)}t=n}})}async _triggerDOMContentLoaded(){this.domReadyFired=!0,await this._littleBreath(),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),window.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._littleBreath(),document.dispatchEvent(new Event("rocket-readystatechange")),await this._littleBreath(),document.rocketonreadystatechange&&document.rocketonreadystatechange()}async _triggerWindowLoad(){await this._littleBreath(),window.dispatchEvent(new Event("rocket-load")),await this._littleBreath(),window.rocketonload&&window.rocketonload(),await this._littleBreath(),this.allJQueries.forEach((e=>e(window).trigger("rocket-jquery-load"))),await this._littleBreath();const e=new Event("rocket-pageshow");e.persisted=this.persisted,window.dispatchEvent(e),await this._littleBreath(),window.rocketonpageshow&&window.rocketonpageshow({persisted:this.persisted})}_handleDocumentWrite(){const e=new Map;document.write=document.writeln=function(t){const n=document.currentScript,i=document.createRange(),r=n.parentElement;let o=e.get(n);void 0===o&&(o=n.nextSibling,e.set(n,o));const s=document.createDocumentFragment();i.setStart(s,0),s.appendChild(i.createContextualFragment(t)),r.insertBefore(s,o)}}async _littleBreath(){Date.now()-this.lastBreath>45&&(await this._requestAnimFrame(),this.lastBreath=Date.now())}async _requestAnimFrame(){return document.hidden?new Promise((e=>setTimeout(e))):new Promise((e=>requestAnimationFrame(e)))}static run(){const e=new RocketLazyLoadScripts;e._addUserInteractionListener(e)}}RocketLazyLoadScripts.run();</script>
+	
+	<meta name="viewport" content="width=device-width" />
+		<meta name="theme-color" content="#212529">
+	<meta name="msapplication-navbutton-color" content="#212529">
+	<meta name="mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="#212529">
+	<meta property="fb:app_id" content="2976301599351474" />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	
+	<title>Genius Archer’s Streaming 115 &#8211; Flash-Manga</title><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Kanit:wght@200;300;400;500;600;700&#038;family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&#038;family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&#038;display=swap" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@200;300;400;500;600;700&#038;family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&#038;family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&#038;display=swap" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@200;300;400;500;600;700&#038;family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&#038;family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&#038;display=swap" /></noscript>
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//www.flash-manga.net' />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Flash-Manga &raquo; Genius Archer’s Streaming 115 ฟีดความเห็น" href="https://www.flash-manga.net/genius-archers-streaming-115/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.flash-manga.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.flash-manga.net%2Fgenius-archers-streaming-115%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.flash-manga.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.flash-manga.net%2Fgenius-archers-streaming-115%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='parent-style-css' href='https://www.flash-manga.net/wp-content/themes/mangareader/style.css?ver=2.2.1' media='all' />
+<link rel='stylesheet' id='child-style-css' href='https://www.flash-manga.net/wp-content/themes/mangareader-child/style.css?ver=1.0.4' media='all' />
+<link rel='stylesheet' id='style-css' href='https://www.flash-manga.net/wp-content/themes/mangareader-child/style.css?ver=2.2.1' media='all' />
+<link rel='stylesheet' id='ts-lightstyle-css' href='https://www.flash-manga.net/wp-content/themes/mangareader/assets/css/lightmode.css?ver=2.2.1' media='all' />
+<script type="rocketlazyloadscript" id="jquery-js" src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/js/jquery.min.js?ver=3.5.1"></script>
+<script type="rocketlazyloadscript" id="jquery-js-after">
+const ts_configs={params:{"lang":{"bookmarked_label":"บันทึกแล้ว","bookmark_label":"บันทึก","bookmark_max_reached":"คุณบันทึกรายการเต็มจำนวนแล้ว","bookmark_updates_widget_chapter_label":"ตอนที่ ","bookmark_updates_widget_new_chapter_title":"มี {{number}} ตอนใหม่หลังจากคุณเข้าชมครั้งล่าสุด","bookmark_updates_widget_no_item":"เริ่มบันทึกและอ่านเพื่อดูการอัพเดทรายการบันทึก","history_widget_chapter_label":"ตอนที่"},"general":{"site_url":"https://www.flash-manga.net","defaultTheme":"darkmode","ajaxUrl":"https://www.flash-manga.net/wp-admin/admin-ajax.php","homeUrl":"https://www.flash-manga.net/","isHome":false,"isSeriesPage":false,"isChapterPage":true,"lastUpdate":"2026-12-01 00:34:54"},"bookmark":{"max":50,"enabled":true,"isSeriesPage":false,"widget":{"bookmark_updates":{"enabled":true,"nonce":"008eb8219321a341","tpl":{"container":"<ul class=\"tbu-container\">\n    {{items_html}}\n</ul>","item":"<li class=\"tbu-bookmark-item\" data-percentage=\"{{percentage}}\" data-id=\"{{last_episode.chapter_id}}\"\n    data-series-id=\"{{item.series_id}}\" \n    data-wp-last-chapter=\"{{item.wp_last_chapter.chapter.chapter}}\"\n    data-last-chapter=\"{{item.last_chapter}}\"\n    data-last-read=\"{{last_visited_chapter.chapter_label}}\"\n    data-new-chapters=\"{{new_chapter}}\">\n    <a href=\"#!{{item.series_id}}\" onclick=\"return TsBookmarkUpdates.redirect(this, '{{item.series_id}}')\" title=\"{{item.title}}\" class=\"tbu-bookmark-link\">\n        <div class=\"tbu-series-title\">{{item.title}}</div>\n        <div class=\"tbu-series-meta\">\n            <span class=\"tbu-numbers\">{{chapter_lang}}{{last_visited_chapter.chapter_label}}/{{item.wp_last_chapter.chapter.chapter}}{{new_chapter_html}}</span>\n            \n        </div>\n        \n    </a>\n    {{progress_html}}\n</div>","progress_bar":"<div class=\"tbu-progress-bar\" data-percentage=\"{{percentage}}\" data-id=\"{{item.series_id}}\" {{style}}></div>","new_chapter":"<sup class=\"tbu-new-chapter\" title=\"{{title_attr}}\">{{number}}</sup>"}}}},"series_history":{"widget":{"tpl":"<li>\n    <a href=\"#/\" data-id=\"{{chapter_id}}\" class=\"ts-history-item\">{{series_name}} {{chapter_label}} <b>{{chapter_number}}</b> <span class=\"post-date\">{{time}}</span></a>\n</li>"},"config":{"maxEpisodeAgeInDays":30,"minEpisodesPerSeries":12},"item":{"mid":79364,"cid":181355,"c":"115","s":"Genius Archer’s Streaming","t":"https://www.flash-manga.net/wp-content/uploads/2025/02/ia_100000028.jpg","l":"115","lid":181355}}},exists(p){if(!p||typeof p!=="string")return!1;const k=p.split(".");let o=this.params;for(let i of k){if(o==null||!Object.prototype.hasOwnProperty.call(o,i))return!1;o=o[i];}return!0;},get(p,f=void 0){if(!p||typeof p!=="string")return typeof f==="function"?f(p):f;try{const v=p.split(".").reduce((o,k)=>o[k],this.params);return v!==void 0?v:typeof f==="function"?f(p):f;}catch{return typeof f==="function"?f(p):f;}},set(p,v){if(!p||typeof p!=="string")return;const k=p.split(".");let o=this.params;while(k.length>1){const i=k.shift();if(!o[i]||typeof o[i]!=="object")o[i]={};o=o[i];}o[k[0]]=v;},delete(p){if(!this.exists(p))return!1;const k=p.split(".");let o=this.params;for(let i=0;i<k.length-1;i++)o=o[k[i]];return delete o[k[k.length-1]];}};
+//# sourceURL=jquery-js-after
+</script>
+<script type="rocketlazyloadscript" id="tsfn_scripts-js" src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/js/function.js?ver=2.2.1"></script>
+<script type="rocketlazyloadscript" id="ts-reading-options-js" src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/js/reading-options.js?ver=2.2.1"></script>
+<script type="rocketlazyloadscript" id="ts-nsfw_scripts-js" src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/js/nsfw.js?ver=2.2.1"></script>
+<script type="rocketlazyloadscript" id="bookmarks_script-js" src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/js/bookmark.js?ver=2.2.1"></script>
+<link rel="https://api.w.org/" href="https://www.flash-manga.net/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.flash-manga.net/wp-json/wp/v2/posts/181355" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.flash-manga.net/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel="canonical" href="https://www.flash-manga.net/genius-archers-streaming-115/" />
+<link rel='shortlink' href='https://www.flash-manga.net/?p=181355' />
+
+		<!-- GA Google Analytics @ https://m0n.co/ga -->
+		<script type="rocketlazyloadscript" async src="https://www.googletagmanager.com/gtag/js?id=G-5N8SC8KCY2"></script>
+		<script type="rocketlazyloadscript">
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'G-5N8SC8KCY2');
+		</script>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<script type="rocketlazyloadscript">
+	$(document).ready(function(){
+		$(".shme").click(function(){
+			$(".mm").toggleClass("shwx");
+		});
+		$(".srcmob").click(function(){
+			$(".minmb").toggleClass("minmbx");
+		});
+	});
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript">
+$(document).ready(function(){
+	
+	//Check to see if the window is top if not then display button
+	$(window).scroll(function(){
+		if ($(this).scrollTop() > 100) {
+			$('.scrollToTop').fadeIn();
+		} else {
+			$('.scrollToTop').fadeOut();
+		}
+	});
+	
+	//Click event to scroll to top
+	$('.scrollToTop').click(function(){
+		$('html, body').animate({scrollTop : 0},800);
+		return false;
+	});
+	
+});
+</script>
+<style>
+	.th, .serieslist.pop ul li.topone .limit .bw .ctr,.releases .vl,.scrollToTop,#sidebar #bm-history li a:hover,.hpage a,#footer .footermenu,.footer-az .az-list li a,.main-info .info-desc .spe span:before,.bxcl ul li span.dt a,.bookmark,.commentx #submit,.radiox input:checked ~ .checkmarkx,.advancedsearch button.searchz,.lightmode .nav_apb a:hover,.lista a,.lightmode .lista a:hover,.nextprev a,.disqusmen #commentform #submit, .blogbox .btitle .vl, .bigblogt span a,.big-slider .paging .centerpaging .swiper-pagination span.swiper-pagination-bullet-active {background:#212529} .pagination span.page-numbers.current,.quickfilter .filters .filter.submit button,#sidebar .section .ts-wpop-series-gen .ts-wpop-nav-tabs li.active span,#gallery.owl-loaded .owl-dots .owl-dot.active span,.bs.stylefiv .bsx .chfiv li a:hover,.bs.stylesix .bsx .chfiv li a:hover {background:#212529 !important} 
+	#sidebar .section #searchform #searchsubmit,.series-gen .nav-tabs li.active a,.lastend .inepcx a,.nav_apb a:hover,#top-menu li a:hover,.readingnav.rnavbot .readingnavbot .readingbar .readingprogress,.lightmode .main-info .info-desc .wd-full .mgen a:hover,.lightmode .bxcl ul li .chbox:hover,.lightmode ul.taxindex li a:hover,.comment-list .comment-body .reply a:hover,.topmobile,.bxcl ul::-webkit-scrollbar-thumb,.lightmode .slider:before,.quickfilter .filters .filter .genrez::-webkit-scrollbar-thumb,.hothome .releases,.lightmode .seriestucon .seriestucont .seriestucontr .seriestugenre a:hover,.bloglist .blogbox .innerblog .thumb .btags,.slidernom2 .mainslider .limit .sliderinfo .sliderinfolimit .start-reading span:hover,.lightmode .bixbox .bvlcen .bvl,.tsfront .headfront .fsearch #submit,.tsfront .headfront .fhomebutton a,.section .wp-block-search .wp-block-search__button,.lightmode #ts-episode-history .eph-num a:hover,.paginationjs ul li.active a {background:#212529} 
+	.lightmode #sidebar .section h4, .lightmode .serieslist ul li .ctr,.listupd .utao .uta .luf ul li,.lightmode .bs .bsx:hover .tt,.soralist ul,a:hover,.lightmode .blogbox .btitle h3,.lightmode .blogbox .btitle h1,.bxcl ul li .lchx a:visited, .listupd .utao .uta .luf ul li a:visited,.lightmode .pagination a:hover,.lightmode a:hover,#sidebar .serieslist ul li .leftseries h2 a:hover,.bs.styletere .epxs,.bxcl ul li .dt a,.lightmode .main-info .info-desc .wd-full .mgen a,.lightmode #sidebar .serieslist ul li .leftseries h2 a:hover,.comment-list .comment-body .reply a,.bxcl ul li .eph-num a:visited,.headpost .allc a,.lightmode .seriestucon .seriestucont .seriestucontr .seriestugenre a,.bs.stylesix .bsx .chfiv li a,.bs.stylefor .bsx a:visited .bigor .adds .epxs,.bs.stylefiv .bsx .chfiv li a:visited .fivchap,.stylesven .sveninner .svenbottom .svenmetabot .svenchapters li a:visited,.listupd .utao.stylegg .uta .luf ul li a:visited .eggchap,.lightmode .listupd .utao.stylegg .uta .luf ul li a:visited .eggchap,.lightmode .serieslist ul li .leftseries span a {color:#212529} 
+	.bxcl ul li .lchx a:visited, .listupd .utao .uta .luf ul li a:visited,.bs.stylesix .bsx .chfiv li a {color:#212529 !important} 
+	.lightmode .serieslist ul li .ctr,.advancedsearch button.searchz,.lista a,.lightmode .lista a:hover,.blogbox .boxlist .bma .bmb .bmba, .page.blog .thumb,#sidebar .section #searchform #searchsubmit,.lightmode .main-info .info-desc .wd-full .mgen a,.lightmode .bxcl ul li .chbox:hover, .comment-list .comment-body .reply a,.lightmode .seriestucon .seriestucont .seriestucontr .seriestugenre a,.slidernom2 .mainslider .limit .sliderinfo .sliderinfolimit .start-reading span:hover,.section .wp-block-search .wp-block-search__button,.lightmode #ts-episode-history .eph-num a:hover {border-color:#212529}
+	.bs.stylesix .bsx .chfiv li a:before {content: "";background: #212529;opacity: 0.2;position: absolute;display: block;left: 0;right: 0;top: 0;bottom: 0;border-radius: 10px;}
+	.bs.stylesix .bsx .chfiv li a{background:none !important;}
+	.slider.round:before{background: #333;}
+	.hpage a:hover,.bs.stylefiv .bsx .chfiv li a:hover,.bs.stylesix .bsx .chfiv li a:hover{color:#FFF !important;}
+	@media only screen and (max-width:800px) {
+		.lightmode.black .th, .lightmode .th, .th, .surprise{background:#212529} 
+		#main-menu {background: rgba(28,28,28,0.95);}
+	}
+</style>
+        <script type="rocketlazyloadscript" data-rocket-type="text/javascript">
+                var sf_templates = "<a href=\"{search_url_escaped}\">View All Results<\/a>";
+                var sf_position = '0';
+                var sf_input = '.search-live';
+                jQuery(document).ready(function(){
+                    jQuery(sf_input).ajaxyLiveSearch({"expand":false,"searchUrl":"https:\/\/www.flash-manga.net\/?s=%s","text":"\u0e04\u0e49\u0e19\u0e2b\u0e32","delay":500,"iwidth":180,"width":350,"ajaxUrl":"https:\/\/www.flash-manga.net\/wp-admin\/admin-ajax.php","rtl":0});
+                    jQuery(".live-search_ajaxy-selective-input").keyup(function() {
+                        var width = jQuery(this).val().length * 8;
+                        if(width < 50) {
+                            width = 50;
+                        }
+                        jQuery(this).width(width);
+                    });
+                    jQuery(".live-search_ajaxy-selective-search").click(function() {
+                        jQuery(this).find(".live-search_ajaxy-selective-input").focus();
+                    });
+                    jQuery(".live-search_ajaxy-selective-close").click(function() {
+                        jQuery(this).parent().remove();
+                    });
+                });
+        </script>
+        	<style>
+		.top10content .bigor {
+			height: 65px !important;
+		}
+
+		@media only screen and (max-width:970px) {
+			.bs {
+				float: left;
+				width: 33.3333% !important;
+				;
+			}
+		}
+
+		@media only screen and (max-width:570px) {
+			.top10content .bs {
+				width: 50% !important;
+			}
+
+			.bs,
+			.full.seriestu .bs {
+				float: left;
+				width: 50% !important;
+			}
+		}
+
+		.bigor {
+			height: 140px !important;
+			padding: 0 10px;
+		}
+
+		.bs.styletere .adds {
+			position: relative;
+		}
+
+		.bs.styletere .epxs {
+			text-align: left;
+			background: #333;
+			border-radius: 5px;
+			padding: 5px 10px 5px 10px;
+			color: #fff !important;
+			margin-top: 10px;
+		}
+
+		.bs.styletere .epxs:hover {
+			background: #444;
+		}
+
+		a:visited .adds .epxs {
+			color: #33FFFF !important;
+		}
+
+		.adds .epxnew {
+			position: absolute;
+			right: 8px;
+			top: 6px;
+			color: #ff0000;
+		}
+		
+		.bs .bsx .tt {
+			-webkit-line-clamp: 1 !important
+		}
+		
+		.bigor.bigor-latest {
+			height: 140px !important;
+			padding: 0px 10px;
+		}
+		.bs .bsx .tt {
+    		font-size: 1.25em ;
+		}
+		
+		
+		.bxcl ul li .lchx a:visited, 
+.listupd .utao .uta .luf ul li a:visited,
+.bxcl ul li .eph-num a:visited,
+.bs.stylefor .bsx a:visited .bigor .adds .epxs,
+.bs.stylefiv .bsx .chfiv li a:visited .fivchap,
+.stylesven .sveninner .svenbottom .svenmetabot .svenchapters li a:visited,
+.listupd .utao.stylegg .uta .luf ul li a:visited .eggchap,
+.lightmode .listupd .utao.stylegg .uta .luf ul li a:visited .eggchap,
+.lightmode .serieslist ul li .leftseries span a {color:#696969 !important} 
+.bxcl ul li .lchx a:visited, 
+.listupd .utao .uta .luf ul li a:visited,.bs.stylesix .bsx .chfiv li a {color:#696969 !important} 
+		#chapterlist {
+    		font-family: inherit !important;
+		}
+		@media only screen and (max-width: 650px) {
+			.main-info .info-left .thumb {
+				max-width: 90%;
+			}
+		}
+	</style>
+	<meta name="og:image" content="https://www.flash-manga.net/wp-content/uploads/2025/02/ia_100000028.jpg"><link rel='stylesheet' id='ts-fontawesome-css' href='https://www.flash-manga.net/wp-content/themes/mangareader/assets/css/font-awesome.min.css?ver=5.13.0' media='all' />
+
+</head>
+<body data-rsssl=1 class="darkmode black" itemscope="itemscope" itemtype="http://schema.org/WebPage">	<script type="rocketlazyloadscript">ts_darkmode.init();</script>
+	<div id="fb-root"></div>
+	<script type="rocketlazyloadscript" async defer crossorigin="anonymous" src="https://connect.facebook.net/th_TH/sdk.js#xfbml=1&version=v11.0&appId=2976301599351474&autoLogAppEvents=1" nonce="kakRwVQ2"></script>
+	
+
+<div class="mainholder">
+<div class="th headtree">
+	<div class="centernav bound">
+		
+	<div class="shme"><i class="fa fa-bars" aria-hidden="true"></i></div>
+		
+	<header role="banner" itemscope itemtype="http://schema.org/WPHeader">
+	<div class="site-branding logox">
+				<span class="logos">
+				<a title="Flash-Manga - เว็บอ่านการ์ตูน อ่านมังงะ มังงะ อ่าน แปลไทย มังงะออนไลน์ มังงะจีน แปลไทย อ่านมังงะ manga แปลไทย app แอพอ่านการ์ตูน android ios iphone ipad." itemprop="url" href="https://www.flash-manga.net/"><img src="https://www.flash-manga.com/wp-content/uploads/2023/02/FLASH-MANGA.png" width="195" height="50" alt="Flash-Manga - เว็บอ่านการ์ตูน อ่านมังงะ มังงะ อ่าน แปลไทย มังงะออนไลน์ มังงะจีน แปลไทย อ่านมังงะ manga แปลไทย app แอพอ่านการ์ตูน android ios iphone ipad."><span class="hdl">Flash-Manga</span></a>
+			</span>
+						<meta itemprop="name" content="Flash-Manga" />
+		</div>
+	</header>
+		
+	<nav id="main-menu" class="mm">
+		<span itemscope="itemscope" itemtype="http://schema.org/SiteNavigationElement" role="navigation">
+		<ul id="menu-main" class="menu"><li id="menu-item-79273" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-79273"><a href="https://www.flash-manga.com" itemprop="url"><span itemprop="name">หน้าแรก</span></a></li>
+<li id="menu-item-79275" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-79275"><a href="https://www.flash-manga.net/manga-list/" itemprop="url"><span itemprop="name">มังงะทั้งหมด</span></a></li>
+<li id="menu-item-79274" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-79274"><a href="https://www.flash-manga.net/bookmark/" itemprop="url"><span itemprop="name">มังงะที่ติดตาม</span></a></li>
+</ul>		</span>
+		<div class="clear"></div>
+	</nav>
+		<div class="searchx minmb">
+ 		<form action="https://www.flash-manga.net/" id="form" method="get" itemprop="potentialAction" itemscope itemtype="http://schema.org/SearchAction">
+			<meta itemprop="target" content="https://www.flash-manga.net/?s={query}"/>
+  			<input id="s" itemprop="query-input" class="search-live" type="text" placeholder="ค้นหา" name="s"/>
+			<button type="submit" id="submit" aria-label="search"><i class="fas fa-search" aria-hidden="true"></i></button>
+			<div class="srcmob srccls"><i class="fas fa-times-circle"></i></div>
+ 		</form>
+	</div>
+	
+	<div class="srcmob"><i class="fas fa-search" aria-hidden="true"></i></div>
+			
+	</div>
+	<div class="clear"></div>
+	</div>
+		<style>
+			.header-ads-section {
+				text-align: center;
+				margin: 10px 0px 10px 0px;
+			}
+
+			.header-ads-section img {
+				width: 580px;
+			}
+		</style>
+		<div class="header-ads-section">
+			<a href="https://huaylike7.com" target="_blank">
+				<img alt="huaylike หวยไลค์" src="https://www.flash-manga.com/wp-content/uploads/2024/11/HL-728x200px.gif" />
+			</a>
+			<a href="https://joker123.org/" target="_blank">
+				<img src="https://www.flash-manga.com/wp-content/uploads/2024/11/joker123.gif" alt="joker123" />
+			</a>
+			<a href="https://cutt.ly/Sexy_flash-manga" target="_blank">
+				<img src="https://www.flash-manga.com/wp-content/uploads/2024/11/Sexy24hr-BANNER-GIF-2025-NEW-728x200-04.gif" />
+			</a>
+		</div>
+	
+		
+
+<div id="content" class="readercontent">
+	
+	
+<div class="wrapper">
+
+<div class="chapterbody">
+	<div class="postarea">
+		<article id="post-181355" class="post-181355 hentry" itemscope="itemscope" itemtype="http://schema.org/CreativeWork">
+						<div class="headpost">
+				<h1 class="entry-title" itemprop="name">Genius Archer’s Streaming 115</h1>
+				<div class="allc">All chapters are in <a href="https://www.flash-manga.net/manga/genius-archers-streaming/">Genius Archer’s Streaming</a></div>
+			</div>
+							<div class="ts-breadcrumb bixbox">
+		<div itemscope="" itemtype="http://schema.org/BreadcrumbList">
+			<span itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+				<a itemprop="item" href="https://www.flash-manga.net/"><span itemprop="name">Flash-Manga</span></a>
+				<meta itemprop="position" content="1">
+			</span>
+			 › 
+						<span itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+				 <a itemprop="item" href="https://www.flash-manga.net/manga/genius-archers-streaming/"><span itemprop="name">Genius Archer’s Streaming</span></a>
+				<meta itemprop="position" content="2">
+			</span>
+			 › 
+			<span itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+				 <a itemprop="item" href="https://www.flash-manga.net/genius-archers-streaming-115/"><span itemprop="name">Genius Archer’s Streaming 115</span></a>
+				<meta itemprop="position" content="3">
+			</span>
+					</div>
+	</div>	
+			
+			<div class="entry-content entry-content-single maincontent" itemprop="description">
+				<div class="chdesc">
+					<p>
+					Read the latest manga <b> Genius Archer’s Streaming 115 </b> at <b> Flash-Manga </b>. Manga <b> Genius Archer’s Streaming </b> is always updated at <b> Flash-Manga </b>. Dont forget to read the other manga updates. A list of manga collections <b> Flash-Manga </b> is in the Manga List menu.					</p>
+				</div>
+				
+								<div class="chnav ctop nomirror">
+					<span class="selector slc l">
+						<select name="chapter" id="chapter" onchange="this.options[this.selectedIndex].value && window.open(this.options[this.selectedIndex].value,'_self')">
+							<option value="" disabled="disabled">Select Chapter</option>
+														<option data-id="181355" value="https://www.flash-manga.net/genius-archers-streaming-115/" selected="selected">
+								Chapter 115							</option>
+														<option data-id="181172" value="https://www.flash-manga.net/genius-archers-streaming-114/" >
+								Chapter 114							</option>
+														<option data-id="180832" value="https://www.flash-manga.net/genius-archers-streaming-113/" >
+								Chapter 113							</option>
+														<option data-id="180666" value="https://www.flash-manga.net/genius-archers-streaming-112/" >
+								Chapter 112							</option>
+														<option data-id="180536" value="https://www.flash-manga.net/genius-archers-streaming-111/" >
+								Chapter 111							</option>
+														<option data-id="180342" value="https://www.flash-manga.net/genius-archers-streaming-110/" >
+								Chapter 110							</option>
+														<option data-id="180099" value="https://www.flash-manga.net/genius-archers-streaming-109/" >
+								Chapter 109							</option>
+														<option data-id="179602" value="https://www.flash-manga.net/genius-archers-streaming-108/" >
+								Chapter 108							</option>
+														<option data-id="179367" value="https://www.flash-manga.net/genius-archers-streaming-107/" >
+								Chapter 107							</option>
+														<option data-id="179042" value="https://www.flash-manga.net/genius-archers-streaming-106/" >
+								Chapter 106							</option>
+														<option data-id="178486" value="https://www.flash-manga.net/genius-archers-streaming-105/" >
+								Chapter 105							</option>
+														<option data-id="178244" value="https://www.flash-manga.net/genius-archers-streaming-104/" >
+								Chapter 104							</option>
+														<option data-id="178092" value="https://www.flash-manga.net/genius-archers-streaming-103/" >
+								Chapter 103							</option>
+														<option data-id="177669" value="https://www.flash-manga.net/genius-archers-streaming-102/" >
+								Chapter 102							</option>
+														<option data-id="177661" value="https://www.flash-manga.net/genius-archers-streaming-101/" >
+								Chapter 101 (ซีซั่น 3)							</option>
+														<option data-id="154156" value="https://www.flash-manga.net/genius-archers-streaming-100/" >
+								Chapter 100 (จบซีซั่น 2)							</option>
+														<option data-id="151715" value="https://www.flash-manga.net/genius-archers-streaming-99/" >
+								Chapter 99							</option>
+														<option data-id="151415" value="https://www.flash-manga.net/genius-archers-streaming-98/" >
+								Chapter 98							</option>
+														<option data-id="150969" value="https://www.flash-manga.net/genius-archers-streaming-97/" >
+								Chapter 97							</option>
+														<option data-id="150260" value="https://www.flash-manga.net/genius-archers-streaming-96/" >
+								Chapter 96							</option>
+														<option data-id="148104" value="https://www.flash-manga.net/genius-archers-streaming-95/" >
+								Chapter 95							</option>
+														<option data-id="147579" value="https://www.flash-manga.net/genius-archers-streaming-94/" >
+								Chapter 94							</option>
+														<option data-id="147173" value="https://www.flash-manga.net/genius-archers-streaming-93/" >
+								Chapter 93							</option>
+														<option data-id="146756" value="https://www.flash-manga.net/genius-archers-streaming-92/" >
+								Chapter 92							</option>
+														<option data-id="146290" value="https://www.flash-manga.net/genius-archers-streaming-91/" >
+								Chapter 91							</option>
+														<option data-id="143904" value="https://www.flash-manga.net/genius-archers-streaming-90/" >
+								Chapter 90							</option>
+														<option data-id="142630" value="https://www.flash-manga.net/genius-archers-streaming-89/" >
+								Chapter 89							</option>
+														<option data-id="142289" value="https://www.flash-manga.net/genius-archers-streaming-88/" >
+								Chapter 88							</option>
+														<option data-id="141848" value="https://www.flash-manga.net/genius-archers-streaming-87/" >
+								Chapter 87							</option>
+														<option data-id="141060" value="https://www.flash-manga.net/genius-archers-streaming-86/" >
+								Chapter 86							</option>
+														<option data-id="139216" value="https://www.flash-manga.net/genius-archers-streaming-85/" >
+								Chapter 85							</option>
+														<option data-id="138866" value="https://www.flash-manga.net/genius-archers-streaming-84/" >
+								Chapter 84							</option>
+														<option data-id="138460" value="https://www.flash-manga.net/genius-archers-streaming-83/" >
+								Chapter 83							</option>
+														<option data-id="137832" value="https://www.flash-manga.net/genius-archers-streaming-82/" >
+								Chapter 82							</option>
+														<option data-id="135503" value="https://www.flash-manga.net/genius-archers-streaming-81/" >
+								Chapter 81							</option>
+														<option data-id="134686" value="https://www.flash-manga.net/genius-archers-streaming-80/" >
+								Chapter 80							</option>
+														<option data-id="134302" value="https://www.flash-manga.net/genius-archers-streaming-79/" >
+								Chapter 79							</option>
+														<option data-id="133896" value="https://www.flash-manga.net/genius-archers-streaming-78/" >
+								Chapter 78							</option>
+														<option data-id="133362" value="https://www.flash-manga.net/genius-archers-streaming-77/" >
+								Chapter 77							</option>
+														<option data-id="130978" value="https://www.flash-manga.net/genius-archers-streaming-76/" >
+								Chapter 76							</option>
+														<option data-id="127613" value="https://www.flash-manga.net/genius-archers-streaming-75/" >
+								Chapter 75							</option>
+														<option data-id="127013" value="https://www.flash-manga.net/genius-archers-streaming-74/" >
+								Chapter 74							</option>
+														<option data-id="126084" value="https://www.flash-manga.net/genius-archers-streaming-73/" >
+								Chapter 73							</option>
+														<option data-id="120061" value="https://www.flash-manga.net/genius-archers-streaming-72/" >
+								Chapter 72							</option>
+														<option data-id="118351" value="https://www.flash-manga.net/genius-archers-streaming-71/" >
+								Chapter 71							</option>
+														<option data-id="117434" value="https://www.flash-manga.net/genius-archers-streaming-70/" >
+								Chapter 70							</option>
+														<option data-id="116588" value="https://www.flash-manga.net/genius-archers-streaming-69/" >
+								Chapter 69							</option>
+														<option data-id="115485" value="https://www.flash-manga.net/genius-archers-streaming-68/" >
+								Chapter 68							</option>
+														<option data-id="114564" value="https://www.flash-manga.net/genius-archers-streaming-67/" >
+								Chapter 67							</option>
+														<option data-id="113853" value="https://www.flash-manga.net/genius-archers-streaming-66/" >
+								Chapter 66							</option>
+														<option data-id="110554" value="https://www.flash-manga.net/genius-archers-streaming-65/" >
+								Chapter 65							</option>
+														<option data-id="109464" value="https://www.flash-manga.net/genius-archers-streaming-64/" >
+								Chapter 64							</option>
+														<option data-id="108589" value="https://www.flash-manga.net/genius-archers-streaming-63/" >
+								Chapter 63							</option>
+														<option data-id="107294" value="https://www.flash-manga.net/genius-archers-streaming-62/" >
+								Chapter 62							</option>
+														<option data-id="106592" value="https://www.flash-manga.net/genius-archers-streaming-61/" >
+								Chapter 61							</option>
+														<option data-id="106227" value="https://www.flash-manga.net/genius-archers-streaming-60/" >
+								Chapter 60							</option>
+														<option data-id="105293" value="https://www.flash-manga.net/genius-archers-streaming-59/" >
+								Chapter 59							</option>
+														<option data-id="102362" value="https://www.flash-manga.net/genius-archers-streaming-58/" >
+								Chapter 58							</option>
+														<option data-id="100748" value="https://www.flash-manga.net/genius-archers-streaming-57/" >
+								Chapter 57							</option>
+														<option data-id="99763" value="https://www.flash-manga.net/genius-archers-streaming-56/" >
+								Chapter 56							</option>
+														<option data-id="98325" value="https://www.flash-manga.net/genius-archers-streaming-55/" >
+								Chapter 55							</option>
+														<option data-id="97022" value="https://www.flash-manga.net/genius-archers-streaming-54/" >
+								Chapter 54							</option>
+														<option data-id="95578" value="https://www.flash-manga.net/genius-archers-streaming-53/" >
+								Chapter 53							</option>
+														<option data-id="94262" value="https://www.flash-manga.net/genius-archers-streaming-52/" >
+								Chapter 52							</option>
+														<option data-id="94261" value="https://www.flash-manga.net/genius-archers-streaming-51/" >
+								Chapter 51							</option>
+														<option data-id="68165" value="https://www.flash-manga.net/genius-archers-streaming-50/" >
+								Chapter 50							</option>
+														<option data-id="66938" value="https://www.flash-manga.net/genius-archers-streaming-49/" >
+								Chapter 49							</option>
+														<option data-id="65760" value="https://www.flash-manga.net/genius-archers-streaming-48/" >
+								Chapter 48							</option>
+														<option data-id="65757" value="https://www.flash-manga.net/genius-archers-streaming-47/" >
+								Chapter 47							</option>
+														<option data-id="65754" value="https://www.flash-manga.net/genius-archers-streaming-46/" >
+								Chapter 46							</option>
+														<option data-id="63325" value="https://www.flash-manga.net/genius-archers-streaming-45/" >
+								Chapter 45							</option>
+														<option data-id="62883" value="https://www.flash-manga.net/genius-archers-streaming-44/" >
+								Chapter 44							</option>
+														<option data-id="62305" value="https://www.flash-manga.net/genius-archers-streaming-43/" >
+								Chapter 43							</option>
+														<option data-id="61559" value="https://www.flash-manga.net/genius-archers-streaming-42/" >
+								Chapter 42							</option>
+														<option data-id="59716" value="https://www.flash-manga.net/genius-archers-streaming-41/" >
+								Chapter 41							</option>
+														<option data-id="58331" value="https://www.flash-manga.net/genius-archers-streaming-40/" >
+								Chapter 40							</option>
+														<option data-id="58325" value="https://www.flash-manga.net/genius-archers-streaming-39/" >
+								Chapter 39							</option>
+														<option data-id="56297" value="https://www.flash-manga.net/genius-archers-streaming-38/" >
+								Chapter 38							</option>
+														<option data-id="55909" value="https://www.flash-manga.net/genius-archers-streaming-37/" >
+								Chapter 37							</option>
+														<option data-id="55564" value="https://www.flash-manga.net/genius-archers-streaming-36/" >
+								Chapter 36							</option>
+														<option data-id="55290" value="https://www.flash-manga.net/genius-archers-streaming-35/" >
+								Chapter 35							</option>
+														<option data-id="55287" value="https://www.flash-manga.net/genius-archers-streaming-34/" >
+								Chapter 34							</option>
+														<option data-id="54107" value="https://www.flash-manga.net/genius-archers-streaming-33/" >
+								Chapter 33							</option>
+														<option data-id="53938" value="https://www.flash-manga.net/genius-archers-streaming-32/" >
+								Chapter 32							</option>
+														<option data-id="53676" value="https://www.flash-manga.net/genius-archers-streaming-31/" >
+								Chapter 31							</option>
+														<option data-id="53394" value="https://www.flash-manga.net/genius-archers-streaming-30/" >
+								Chapter 30							</option>
+														<option data-id="53362" value="https://www.flash-manga.net/genius-archers-streaming-29/" >
+								Chapter 29							</option>
+														<option data-id="53359" value="https://www.flash-manga.net/genius-archers-streaming-28/" >
+								Chapter 28							</option>
+														<option data-id="52450" value="https://www.flash-manga.net/genius-archers-streaming-27/" >
+								Chapter 27							</option>
+														<option data-id="52222" value="https://www.flash-manga.net/genius-archers-streaming-26/" >
+								Chapter 26							</option>
+														<option data-id="52219" value="https://www.flash-manga.net/genius-archers-streaming-25/" >
+								Chapter 25							</option>
+														<option data-id="51080" value="https://www.flash-manga.net/genius-archers-streaming-24/" >
+								Chapter 24							</option>
+														<option data-id="50466" value="https://www.flash-manga.net/genius-archers-streaming-23/" >
+								Chapter 23							</option>
+														<option data-id="50341" value="https://www.flash-manga.net/genius-archers-streaming-22/" >
+								Chapter 22							</option>
+														<option data-id="50320" value="https://www.flash-manga.net/genius-archers-streaming-21/" >
+								Chapter 21							</option>
+														<option data-id="50053" value="https://www.flash-manga.net/genius-archers-streaming-20/" >
+								Chapter 20							</option>
+														<option data-id="50040" value="https://www.flash-manga.net/genius-archers-streaming-19/" >
+								Chapter 19							</option>
+														<option data-id="50037" value="https://www.flash-manga.net/genius-archers-streaming-18/" >
+								Chapter 18							</option>
+														<option data-id="49761" value="https://www.flash-manga.net/genius-archers-streaming-17/" >
+								Chapter 17							</option>
+														<option data-id="49758" value="https://www.flash-manga.net/genius-archers-streaming-16/" >
+								Chapter 16							</option>
+														<option data-id="49377" value="https://www.flash-manga.net/genius-archers-streaming-15/" >
+								Chapter 15							</option>
+														<option data-id="49347" value="https://www.flash-manga.net/genius-archers-streaming-14/" >
+								Chapter 14							</option>
+														<option data-id="49107" value="https://www.flash-manga.net/genius-archers-streaming-13/" >
+								Chapter 13							</option>
+														<option data-id="48973" value="https://www.flash-manga.net/genius-archers-streaming-12/" >
+								Chapter 12							</option>
+														<option data-id="47964" value="https://www.flash-manga.net/genius-archers-streaming-11/" >
+								Chapter 11							</option>
+														<option data-id="47903" value="https://www.flash-manga.net/genius-archers-streaming-10/" >
+								Chapter 10							</option>
+														<option data-id="47569" value="https://www.flash-manga.net/genius-archers-streaming-9/" >
+								Chapter 9							</option>
+														<option data-id="47173" value="https://www.flash-manga.net/genius-archers-streaming-8/" >
+								Chapter 8							</option>
+														<option data-id="47170" value="https://www.flash-manga.net/genius-archers-streaming-7/" >
+								Chapter 7							</option>
+														<option data-id="46663" value="https://www.flash-manga.net/genius-archers-streaming-6/" >
+								Chapter 6							</option>
+														<option data-id="79369" value="https://www.flash-manga.net/genius-archers-streaming-5/" >
+								Chapter 5							</option>
+														<option data-id="79428" value="https://www.flash-manga.net/genius-archers-streaming-4/" >
+								Chapter 4							</option>
+														<option data-id="79429" value="https://www.flash-manga.net/genius-archers-streaming-3/" >
+								Chapter 3							</option>
+														<option data-id="79430" value="https://www.flash-manga.net/genius-archers-streaming-2/" >
+								Chapter 2							</option>
+														<option data-id="79431" value="https://www.flash-manga.net/genius-archers-streaming-1/" >
+								Chapter 1							</option>
+													</select>
+					</span>
+					<span class="navrig">
+																								<span class="selector readingmode l">
+								<select name="readingmode" id="readingmode" aria-label="reading mode">
+									<option value="full" selected="selected">เต็มหน้า</option>
+									<option value="single">หน้าเดี่ยว</option>
+								</select>
+							</span>
+											</span>
+										<span class="navlef">
+						<span class="npv r">	<div class="nextprev">
+		<a class="ch-prev-btn" href="#/prev/" rel="prev">
+			<i class="fas fa-angle-left"></i> ก่อนหน้า		</a>
+		<a class="ch-next-btn" href="#/next/" rel="next">
+			ถัดไป <i class="fas fa-angle-right"></i>
+		</a>
+	</div>
+</span>
+
+						<span class="amob nodlx">
+															<span class="selector pagedsel r">
+									<select name="select-paged" class="ts-select-paged" id="select-paged" aria-label="select page">
+										<option value="1">?/?</option>
+									</select>
+								</span>
+													</span>
+											</span>
+				</div>
+				
+								
+				<div id="readerarea">
+																				</div>
+															<div id="readerarea-loading" style="text-align: center;">
+							<img src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/img/readerarea.svg" />
+						</div>
+																	
+				<div class="chnav cbot">
+					<span class="selector slc l">
+						<select name="chapter" id="chapter2" onchange="this.options[this.selectedIndex].value && window.open(this.options[this.selectedIndex].value,'_self')">
+							<option value="" disabled="disabled">Select Chapter</option>
+														<option data-id="181355" value="https://www.flash-manga.net/genius-archers-streaming-115/" selected="selected">
+								Chapter 115							</option>
+														<option data-id="181172" value="https://www.flash-manga.net/genius-archers-streaming-114/" >
+								Chapter 114							</option>
+														<option data-id="180832" value="https://www.flash-manga.net/genius-archers-streaming-113/" >
+								Chapter 113							</option>
+														<option data-id="180666" value="https://www.flash-manga.net/genius-archers-streaming-112/" >
+								Chapter 112							</option>
+														<option data-id="180536" value="https://www.flash-manga.net/genius-archers-streaming-111/" >
+								Chapter 111							</option>
+														<option data-id="180342" value="https://www.flash-manga.net/genius-archers-streaming-110/" >
+								Chapter 110							</option>
+														<option data-id="180099" value="https://www.flash-manga.net/genius-archers-streaming-109/" >
+								Chapter 109							</option>
+														<option data-id="179602" value="https://www.flash-manga.net/genius-archers-streaming-108/" >
+								Chapter 108							</option>
+														<option data-id="179367" value="https://www.flash-manga.net/genius-archers-streaming-107/" >
+								Chapter 107							</option>
+														<option data-id="179042" value="https://www.flash-manga.net/genius-archers-streaming-106/" >
+								Chapter 106							</option>
+														<option data-id="178486" value="https://www.flash-manga.net/genius-archers-streaming-105/" >
+								Chapter 105							</option>
+														<option data-id="178244" value="https://www.flash-manga.net/genius-archers-streaming-104/" >
+								Chapter 104							</option>
+														<option data-id="178092" value="https://www.flash-manga.net/genius-archers-streaming-103/" >
+								Chapter 103							</option>
+														<option data-id="177669" value="https://www.flash-manga.net/genius-archers-streaming-102/" >
+								Chapter 102							</option>
+														<option data-id="177661" value="https://www.flash-manga.net/genius-archers-streaming-101/" >
+								Chapter 101 (ซีซั่น 3)							</option>
+														<option data-id="154156" value="https://www.flash-manga.net/genius-archers-streaming-100/" >
+								Chapter 100 (จบซีซั่น 2)							</option>
+														<option data-id="151715" value="https://www.flash-manga.net/genius-archers-streaming-99/" >
+								Chapter 99							</option>
+														<option data-id="151415" value="https://www.flash-manga.net/genius-archers-streaming-98/" >
+								Chapter 98							</option>
+														<option data-id="150969" value="https://www.flash-manga.net/genius-archers-streaming-97/" >
+								Chapter 97							</option>
+														<option data-id="150260" value="https://www.flash-manga.net/genius-archers-streaming-96/" >
+								Chapter 96							</option>
+														<option data-id="148104" value="https://www.flash-manga.net/genius-archers-streaming-95/" >
+								Chapter 95							</option>
+														<option data-id="147579" value="https://www.flash-manga.net/genius-archers-streaming-94/" >
+								Chapter 94							</option>
+														<option data-id="147173" value="https://www.flash-manga.net/genius-archers-streaming-93/" >
+								Chapter 93							</option>
+														<option data-id="146756" value="https://www.flash-manga.net/genius-archers-streaming-92/" >
+								Chapter 92							</option>
+														<option data-id="146290" value="https://www.flash-manga.net/genius-archers-streaming-91/" >
+								Chapter 91							</option>
+														<option data-id="143904" value="https://www.flash-manga.net/genius-archers-streaming-90/" >
+								Chapter 90							</option>
+														<option data-id="142630" value="https://www.flash-manga.net/genius-archers-streaming-89/" >
+								Chapter 89							</option>
+														<option data-id="142289" value="https://www.flash-manga.net/genius-archers-streaming-88/" >
+								Chapter 88							</option>
+														<option data-id="141848" value="https://www.flash-manga.net/genius-archers-streaming-87/" >
+								Chapter 87							</option>
+														<option data-id="141060" value="https://www.flash-manga.net/genius-archers-streaming-86/" >
+								Chapter 86							</option>
+														<option data-id="139216" value="https://www.flash-manga.net/genius-archers-streaming-85/" >
+								Chapter 85							</option>
+														<option data-id="138866" value="https://www.flash-manga.net/genius-archers-streaming-84/" >
+								Chapter 84							</option>
+														<option data-id="138460" value="https://www.flash-manga.net/genius-archers-streaming-83/" >
+								Chapter 83							</option>
+														<option data-id="137832" value="https://www.flash-manga.net/genius-archers-streaming-82/" >
+								Chapter 82							</option>
+														<option data-id="135503" value="https://www.flash-manga.net/genius-archers-streaming-81/" >
+								Chapter 81							</option>
+														<option data-id="134686" value="https://www.flash-manga.net/genius-archers-streaming-80/" >
+								Chapter 80							</option>
+														<option data-id="134302" value="https://www.flash-manga.net/genius-archers-streaming-79/" >
+								Chapter 79							</option>
+														<option data-id="133896" value="https://www.flash-manga.net/genius-archers-streaming-78/" >
+								Chapter 78							</option>
+														<option data-id="133362" value="https://www.flash-manga.net/genius-archers-streaming-77/" >
+								Chapter 77							</option>
+														<option data-id="130978" value="https://www.flash-manga.net/genius-archers-streaming-76/" >
+								Chapter 76							</option>
+														<option data-id="127613" value="https://www.flash-manga.net/genius-archers-streaming-75/" >
+								Chapter 75							</option>
+														<option data-id="127013" value="https://www.flash-manga.net/genius-archers-streaming-74/" >
+								Chapter 74							</option>
+														<option data-id="126084" value="https://www.flash-manga.net/genius-archers-streaming-73/" >
+								Chapter 73							</option>
+														<option data-id="120061" value="https://www.flash-manga.net/genius-archers-streaming-72/" >
+								Chapter 72							</option>
+														<option data-id="118351" value="https://www.flash-manga.net/genius-archers-streaming-71/" >
+								Chapter 71							</option>
+														<option data-id="117434" value="https://www.flash-manga.net/genius-archers-streaming-70/" >
+								Chapter 70							</option>
+														<option data-id="116588" value="https://www.flash-manga.net/genius-archers-streaming-69/" >
+								Chapter 69							</option>
+														<option data-id="115485" value="https://www.flash-manga.net/genius-archers-streaming-68/" >
+								Chapter 68							</option>
+														<option data-id="114564" value="https://www.flash-manga.net/genius-archers-streaming-67/" >
+								Chapter 67							</option>
+														<option data-id="113853" value="https://www.flash-manga.net/genius-archers-streaming-66/" >
+								Chapter 66							</option>
+														<option data-id="110554" value="https://www.flash-manga.net/genius-archers-streaming-65/" >
+								Chapter 65							</option>
+														<option data-id="109464" value="https://www.flash-manga.net/genius-archers-streaming-64/" >
+								Chapter 64							</option>
+														<option data-id="108589" value="https://www.flash-manga.net/genius-archers-streaming-63/" >
+								Chapter 63							</option>
+														<option data-id="107294" value="https://www.flash-manga.net/genius-archers-streaming-62/" >
+								Chapter 62							</option>
+														<option data-id="106592" value="https://www.flash-manga.net/genius-archers-streaming-61/" >
+								Chapter 61							</option>
+														<option data-id="106227" value="https://www.flash-manga.net/genius-archers-streaming-60/" >
+								Chapter 60							</option>
+														<option data-id="105293" value="https://www.flash-manga.net/genius-archers-streaming-59/" >
+								Chapter 59							</option>
+														<option data-id="102362" value="https://www.flash-manga.net/genius-archers-streaming-58/" >
+								Chapter 58							</option>
+														<option data-id="100748" value="https://www.flash-manga.net/genius-archers-streaming-57/" >
+								Chapter 57							</option>
+														<option data-id="99763" value="https://www.flash-manga.net/genius-archers-streaming-56/" >
+								Chapter 56							</option>
+														<option data-id="98325" value="https://www.flash-manga.net/genius-archers-streaming-55/" >
+								Chapter 55							</option>
+														<option data-id="97022" value="https://www.flash-manga.net/genius-archers-streaming-54/" >
+								Chapter 54							</option>
+														<option data-id="95578" value="https://www.flash-manga.net/genius-archers-streaming-53/" >
+								Chapter 53							</option>
+														<option data-id="94262" value="https://www.flash-manga.net/genius-archers-streaming-52/" >
+								Chapter 52							</option>
+														<option data-id="94261" value="https://www.flash-manga.net/genius-archers-streaming-51/" >
+								Chapter 51							</option>
+														<option data-id="68165" value="https://www.flash-manga.net/genius-archers-streaming-50/" >
+								Chapter 50							</option>
+														<option data-id="66938" value="https://www.flash-manga.net/genius-archers-streaming-49/" >
+								Chapter 49							</option>
+														<option data-id="65760" value="https://www.flash-manga.net/genius-archers-streaming-48/" >
+								Chapter 48							</option>
+														<option data-id="65757" value="https://www.flash-manga.net/genius-archers-streaming-47/" >
+								Chapter 47							</option>
+														<option data-id="65754" value="https://www.flash-manga.net/genius-archers-streaming-46/" >
+								Chapter 46							</option>
+														<option data-id="63325" value="https://www.flash-manga.net/genius-archers-streaming-45/" >
+								Chapter 45							</option>
+														<option data-id="62883" value="https://www.flash-manga.net/genius-archers-streaming-44/" >
+								Chapter 44							</option>
+														<option data-id="62305" value="https://www.flash-manga.net/genius-archers-streaming-43/" >
+								Chapter 43							</option>
+														<option data-id="61559" value="https://www.flash-manga.net/genius-archers-streaming-42/" >
+								Chapter 42							</option>
+														<option data-id="59716" value="https://www.flash-manga.net/genius-archers-streaming-41/" >
+								Chapter 41							</option>
+														<option data-id="58331" value="https://www.flash-manga.net/genius-archers-streaming-40/" >
+								Chapter 40							</option>
+														<option data-id="58325" value="https://www.flash-manga.net/genius-archers-streaming-39/" >
+								Chapter 39							</option>
+														<option data-id="56297" value="https://www.flash-manga.net/genius-archers-streaming-38/" >
+								Chapter 38							</option>
+														<option data-id="55909" value="https://www.flash-manga.net/genius-archers-streaming-37/" >
+								Chapter 37							</option>
+														<option data-id="55564" value="https://www.flash-manga.net/genius-archers-streaming-36/" >
+								Chapter 36							</option>
+														<option data-id="55290" value="https://www.flash-manga.net/genius-archers-streaming-35/" >
+								Chapter 35							</option>
+														<option data-id="55287" value="https://www.flash-manga.net/genius-archers-streaming-34/" >
+								Chapter 34							</option>
+														<option data-id="54107" value="https://www.flash-manga.net/genius-archers-streaming-33/" >
+								Chapter 33							</option>
+														<option data-id="53938" value="https://www.flash-manga.net/genius-archers-streaming-32/" >
+								Chapter 32							</option>
+														<option data-id="53676" value="https://www.flash-manga.net/genius-archers-streaming-31/" >
+								Chapter 31							</option>
+														<option data-id="53394" value="https://www.flash-manga.net/genius-archers-streaming-30/" >
+								Chapter 30							</option>
+														<option data-id="53362" value="https://www.flash-manga.net/genius-archers-streaming-29/" >
+								Chapter 29							</option>
+														<option data-id="53359" value="https://www.flash-manga.net/genius-archers-streaming-28/" >
+								Chapter 28							</option>
+														<option data-id="52450" value="https://www.flash-manga.net/genius-archers-streaming-27/" >
+								Chapter 27							</option>
+														<option data-id="52222" value="https://www.flash-manga.net/genius-archers-streaming-26/" >
+								Chapter 26							</option>
+														<option data-id="52219" value="https://www.flash-manga.net/genius-archers-streaming-25/" >
+								Chapter 25							</option>
+														<option data-id="51080" value="https://www.flash-manga.net/genius-archers-streaming-24/" >
+								Chapter 24							</option>
+														<option data-id="50466" value="https://www.flash-manga.net/genius-archers-streaming-23/" >
+								Chapter 23							</option>
+														<option data-id="50341" value="https://www.flash-manga.net/genius-archers-streaming-22/" >
+								Chapter 22							</option>
+														<option data-id="50320" value="https://www.flash-manga.net/genius-archers-streaming-21/" >
+								Chapter 21							</option>
+														<option data-id="50053" value="https://www.flash-manga.net/genius-archers-streaming-20/" >
+								Chapter 20							</option>
+														<option data-id="50040" value="https://www.flash-manga.net/genius-archers-streaming-19/" >
+								Chapter 19							</option>
+														<option data-id="50037" value="https://www.flash-manga.net/genius-archers-streaming-18/" >
+								Chapter 18							</option>
+														<option data-id="49761" value="https://www.flash-manga.net/genius-archers-streaming-17/" >
+								Chapter 17							</option>
+														<option data-id="49758" value="https://www.flash-manga.net/genius-archers-streaming-16/" >
+								Chapter 16							</option>
+														<option data-id="49377" value="https://www.flash-manga.net/genius-archers-streaming-15/" >
+								Chapter 15							</option>
+														<option data-id="49347" value="https://www.flash-manga.net/genius-archers-streaming-14/" >
+								Chapter 14							</option>
+														<option data-id="49107" value="https://www.flash-manga.net/genius-archers-streaming-13/" >
+								Chapter 13							</option>
+														<option data-id="48973" value="https://www.flash-manga.net/genius-archers-streaming-12/" >
+								Chapter 12							</option>
+														<option data-id="47964" value="https://www.flash-manga.net/genius-archers-streaming-11/" >
+								Chapter 11							</option>
+														<option data-id="47903" value="https://www.flash-manga.net/genius-archers-streaming-10/" >
+								Chapter 10							</option>
+														<option data-id="47569" value="https://www.flash-manga.net/genius-archers-streaming-9/" >
+								Chapter 9							</option>
+														<option data-id="47173" value="https://www.flash-manga.net/genius-archers-streaming-8/" >
+								Chapter 8							</option>
+														<option data-id="47170" value="https://www.flash-manga.net/genius-archers-streaming-7/" >
+								Chapter 7							</option>
+														<option data-id="46663" value="https://www.flash-manga.net/genius-archers-streaming-6/" >
+								Chapter 6							</option>
+														<option data-id="79369" value="https://www.flash-manga.net/genius-archers-streaming-5/" >
+								Chapter 5							</option>
+														<option data-id="79428" value="https://www.flash-manga.net/genius-archers-streaming-4/" >
+								Chapter 4							</option>
+														<option data-id="79429" value="https://www.flash-manga.net/genius-archers-streaming-3/" >
+								Chapter 3							</option>
+														<option data-id="79430" value="https://www.flash-manga.net/genius-archers-streaming-2/" >
+								Chapter 2							</option>
+														<option data-id="79431" value="https://www.flash-manga.net/genius-archers-streaming-1/" >
+								Chapter 1							</option>
+													</select>
+					</span>
+					<span class="amob">
+						<span class="npv r">	<div class="nextprev">
+		<a class="ch-prev-btn" href="#/prev/" rel="prev">
+			<i class="fas fa-angle-left"></i> ก่อนหน้า		</a>
+		<a class="ch-next-btn" href="#/next/" rel="next">
+			ถัดไป <i class="fas fa-angle-right"></i>
+		</a>
+	</div>
+</span>
+
+						<!-- muncul jika single mode -->
+													<span class="selector pagedsel r">
+								<select name="select-paged" class="ts-select-paged" id="select-paged" aria-label="select page">
+									<option value="">?/?</option>
+								</select>
+							</span>
+											</span>
+				</div>
+				
+						</div>	
+			
+			<div class="chaptertags">
+			<p>แท็ก: read manga Genius Archer’s Streaming 115, comic Genius Archer’s Streaming 115, read Genius Archer’s Streaming 115 online, Genius Archer’s Streaming 115 chapter, Genius Archer’s Streaming 115 chapter, Genius Archer’s Streaming 115 high quality, Genius Archer’s Streaming 115 manga scan, <time class="entry-date" datetime="2024-05-11GMT+070021:58:48+0700" itemprop="datePublished" pubdate>พฤษภาคม 11, 2024</time>, <span itemprop="author">แฟรชมังงะ</span></p>
+		</div>
+		</article>	
+		
+						<div class="bixbox">
+					<div class="releases"><h2><span>มังงะที่เกี่ยวข้อง</span></h2></div>
+					<div class="listupd">
+						<div class="bs">
+	<div class="bsx">
+		
+		<a href="https://www.flash-manga.net/manga/mujung-legend-of-the-fight/" title="Mujung-Legend of the Fight">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="type Manhwa"></span>
+													<span class="colored"><i class="fas fa-palette"></i> สี</span>
+														<img src="https://www.flash-manga.net/wp-content/uploads/2025/10/Mujung-Legend-of-the-Fight-210x300-1.webp" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Mujung-Legend of the Fight" alt="Mujung-Legend of the Fight" width="210" height="300"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Mujung-Legend of the Fight			</div>
+			<div class="adds">
+				<div class="epxs">ตอนที่ 32</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:90%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">9</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://www.flash-manga.net/manga/the-world-without-my-sister-who-everyone-loved/" title="The World Without My Sister Who Everyone Loved">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="type Manhwa"></span>
+													<span class="colored"><i class="fas fa-palette"></i> สี</span>
+														<img src="https://www.flash-manga.net/wp-content/uploads/2024/09/The-World-Without-My-Sister-Who-Everyone-Loved.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The World Without My Sister Who Everyone Loved" alt="The World Without My Sister Who Everyone Loved" width="400" height="573"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				The World Without My Sister Who Everyone Loved			</div>
+			<div class="adds">
+				<div class="epxs">ตอนที่ 56</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:90%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">9</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://www.flash-manga.net/manga/ranker-who-lives-a-second-time/" title="Ranker Who Lives A Second Time">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="type Manhwa"></span>
+													<span class="colored"><i class="fas fa-palette"></i> สี</span>
+														<img src="https://www.flash-manga.net/wp-content/uploads/2024/09/second-life-ranker-38288-193x278-1.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Ranker Who Lives A Second Time" alt="Ranker Who Lives A Second Time" width="193" height="278"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Ranker Who Lives A Second Time			</div>
+			<div class="adds">
+				<div class="epxs">ตอนที่ 235</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:90%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">9</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://www.flash-manga.net/manga/this-life-starts-as-a-child-actor/" title="This Life Starts as a Child Actor">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="type "></span>
+													<span class="colored"><i class="fas fa-palette"></i> สี</span>
+														<img src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/images/noimg165px.png" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="This Life Starts as a Child Actor" alt="This Life Starts as a Child Actor" width="165" height="230"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				This Life Starts as a Child Actor			</div>
+			<div class="adds">
+												<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:90%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">9</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://www.flash-manga.net/manga/the-player-hides-his-past/" title="The Player Hides His Past">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="type Manga"></span>
+																<img src="https://www.flash-manga.net/wp-content/uploads/2025/03/images5.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="The Player Hides His Past" alt="The Player Hides His Past" width="186" height="270"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				The Player Hides His Past			</div>
+			<div class="adds">
+				<div class="epxs">ตอนที่ 143</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:90%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">9</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://www.flash-manga.net/manga/overgeared-remake/" title="Overgeared (Remake)">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="type Manhwa"></span>
+													<span class="colored"><i class="fas fa-palette"></i> สี</span>
+											<span class="hotx"><i class="fab fa-hotjar"></i></span>			<img src="https://www.flash-manga.net/wp-content/uploads/2025/02/77f58a2c7de1c8925ed2ffbcce00df2d_1739247370-1.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="Overgeared (Remake)" alt="Overgeared (Remake)" width="720" height="972"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				Overgeared (Remake)			</div>
+			<div class="adds">
+				<div class="epxs">ตอนที่ 286</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:90%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">9</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div><div class="bs">
+	<div class="bsx">
+		
+		<a href="https://www.flash-manga.net/manga/if-you-get-caught-youll-die/" title="If You Get Caught, You’ll Die!">
+		<div class="limit">
+			<div class="ply"></div>
+											<span class="type Manhwa"></span>
+													<span class="colored"><i class="fas fa-palette"></i> สี</span>
+														<img src="https://www.flash-manga.net/wp-content/uploads/2025/01/If-You-Get-Caught-Youll-Die-193x278-1.jpg" class="ts-post-image wp-post-image attachment-full size-full" loading="lazy" title="If You Get Caught, You’ll Die!" alt="If You Get Caught, You’ll Die!" width="193" height="278"/>		</div>
+		<div class="bigor">
+			<div class="tt">
+				If You Get Caught, You’ll Die!			</div>
+			<div class="adds">
+				<div class="epxs">ตอนที่ 65</div>								<div class="rt">
+						<div class="rating">
+							<div class="rating-prc">
+								<div class="rtp">
+									<div class="rtb"><span style="width:90%"></span></div>
+								</div>
+							</div>
+							<div class="numscore">9</div>
+						</div>
+				</div>
+							</div>
+		</div>
+		</a>
+	</div>
+</div>					</div>
+				</div>
+										<div id="comments" class="bixbox comments-area">
+			<div class="releases"><h2><span>ความคิดเห็น</span></h2></div>
+			<div class="cmt commentx">
+														<div class="comments">
+<div style="background-color:#fff; border-radius:5px; padding:10px;">
+	<div class="fb-comments" data-href="https://www.flash-manga.net/genius-archers-streaming-115/" data-width="100%" data-numposts="30" data-colorscheme="light"></div>
+</div>
+</div>
+							</div>
+		</div>
+			</div>
+</div>
+
+<div class="readingnav rnavtop">
+	<div class="readingnavtop">
+		<div class="daw backseries"><a href="https://www.flash-manga.net/manga/genius-archers-streaming/"><i class="fas fa-angle-double-left"></i></a></div>
+		<div class="daw chpnw">ตอนที่ 115 </div>
+			</div>
+	<div class="rdnmx rdtop"></div>
+</div>
+<div class="readingnav rnavbot">
+	<div class="rdnmx rdbot"></div>
+	<div class="readingnavbot">
+		<div class="readingbar"><div class="readingprogress"></div></div>
+		<div class="readingoption">
+			<span class="selectorx slc l">
+				<select name="chapter" id="chapter3" onchange="this.options[this.selectedIndex].value && window.open(this.options[this.selectedIndex].value,'_self')">
+					<option value="" disabled="disabled">Select Chapter</option>
+										<option data-id="181355" value="https://www.flash-manga.net/genius-archers-streaming-115/" selected="selected">
+						Chapter 115					</option>
+										<option data-id="181172" value="https://www.flash-manga.net/genius-archers-streaming-114/" >
+						Chapter 114					</option>
+										<option data-id="180832" value="https://www.flash-manga.net/genius-archers-streaming-113/" >
+						Chapter 113					</option>
+										<option data-id="180666" value="https://www.flash-manga.net/genius-archers-streaming-112/" >
+						Chapter 112					</option>
+										<option data-id="180536" value="https://www.flash-manga.net/genius-archers-streaming-111/" >
+						Chapter 111					</option>
+										<option data-id="180342" value="https://www.flash-manga.net/genius-archers-streaming-110/" >
+						Chapter 110					</option>
+										<option data-id="180099" value="https://www.flash-manga.net/genius-archers-streaming-109/" >
+						Chapter 109					</option>
+										<option data-id="179602" value="https://www.flash-manga.net/genius-archers-streaming-108/" >
+						Chapter 108					</option>
+										<option data-id="179367" value="https://www.flash-manga.net/genius-archers-streaming-107/" >
+						Chapter 107					</option>
+										<option data-id="179042" value="https://www.flash-manga.net/genius-archers-streaming-106/" >
+						Chapter 106					</option>
+										<option data-id="178486" value="https://www.flash-manga.net/genius-archers-streaming-105/" >
+						Chapter 105					</option>
+										<option data-id="178244" value="https://www.flash-manga.net/genius-archers-streaming-104/" >
+						Chapter 104					</option>
+										<option data-id="178092" value="https://www.flash-manga.net/genius-archers-streaming-103/" >
+						Chapter 103					</option>
+										<option data-id="177669" value="https://www.flash-manga.net/genius-archers-streaming-102/" >
+						Chapter 102					</option>
+										<option data-id="177661" value="https://www.flash-manga.net/genius-archers-streaming-101/" >
+						Chapter 101 (ซีซั่น 3)					</option>
+										<option data-id="154156" value="https://www.flash-manga.net/genius-archers-streaming-100/" >
+						Chapter 100 (จบซีซั่น 2)					</option>
+										<option data-id="151715" value="https://www.flash-manga.net/genius-archers-streaming-99/" >
+						Chapter 99					</option>
+										<option data-id="151415" value="https://www.flash-manga.net/genius-archers-streaming-98/" >
+						Chapter 98					</option>
+										<option data-id="150969" value="https://www.flash-manga.net/genius-archers-streaming-97/" >
+						Chapter 97					</option>
+										<option data-id="150260" value="https://www.flash-manga.net/genius-archers-streaming-96/" >
+						Chapter 96					</option>
+										<option data-id="148104" value="https://www.flash-manga.net/genius-archers-streaming-95/" >
+						Chapter 95					</option>
+										<option data-id="147579" value="https://www.flash-manga.net/genius-archers-streaming-94/" >
+						Chapter 94					</option>
+										<option data-id="147173" value="https://www.flash-manga.net/genius-archers-streaming-93/" >
+						Chapter 93					</option>
+										<option data-id="146756" value="https://www.flash-manga.net/genius-archers-streaming-92/" >
+						Chapter 92					</option>
+										<option data-id="146290" value="https://www.flash-manga.net/genius-archers-streaming-91/" >
+						Chapter 91					</option>
+										<option data-id="143904" value="https://www.flash-manga.net/genius-archers-streaming-90/" >
+						Chapter 90					</option>
+										<option data-id="142630" value="https://www.flash-manga.net/genius-archers-streaming-89/" >
+						Chapter 89					</option>
+										<option data-id="142289" value="https://www.flash-manga.net/genius-archers-streaming-88/" >
+						Chapter 88					</option>
+										<option data-id="141848" value="https://www.flash-manga.net/genius-archers-streaming-87/" >
+						Chapter 87					</option>
+										<option data-id="141060" value="https://www.flash-manga.net/genius-archers-streaming-86/" >
+						Chapter 86					</option>
+										<option data-id="139216" value="https://www.flash-manga.net/genius-archers-streaming-85/" >
+						Chapter 85					</option>
+										<option data-id="138866" value="https://www.flash-manga.net/genius-archers-streaming-84/" >
+						Chapter 84					</option>
+										<option data-id="138460" value="https://www.flash-manga.net/genius-archers-streaming-83/" >
+						Chapter 83					</option>
+										<option data-id="137832" value="https://www.flash-manga.net/genius-archers-streaming-82/" >
+						Chapter 82					</option>
+										<option data-id="135503" value="https://www.flash-manga.net/genius-archers-streaming-81/" >
+						Chapter 81					</option>
+										<option data-id="134686" value="https://www.flash-manga.net/genius-archers-streaming-80/" >
+						Chapter 80					</option>
+										<option data-id="134302" value="https://www.flash-manga.net/genius-archers-streaming-79/" >
+						Chapter 79					</option>
+										<option data-id="133896" value="https://www.flash-manga.net/genius-archers-streaming-78/" >
+						Chapter 78					</option>
+										<option data-id="133362" value="https://www.flash-manga.net/genius-archers-streaming-77/" >
+						Chapter 77					</option>
+										<option data-id="130978" value="https://www.flash-manga.net/genius-archers-streaming-76/" >
+						Chapter 76					</option>
+										<option data-id="127613" value="https://www.flash-manga.net/genius-archers-streaming-75/" >
+						Chapter 75					</option>
+										<option data-id="127013" value="https://www.flash-manga.net/genius-archers-streaming-74/" >
+						Chapter 74					</option>
+										<option data-id="126084" value="https://www.flash-manga.net/genius-archers-streaming-73/" >
+						Chapter 73					</option>
+										<option data-id="120061" value="https://www.flash-manga.net/genius-archers-streaming-72/" >
+						Chapter 72					</option>
+										<option data-id="118351" value="https://www.flash-manga.net/genius-archers-streaming-71/" >
+						Chapter 71					</option>
+										<option data-id="117434" value="https://www.flash-manga.net/genius-archers-streaming-70/" >
+						Chapter 70					</option>
+										<option data-id="116588" value="https://www.flash-manga.net/genius-archers-streaming-69/" >
+						Chapter 69					</option>
+										<option data-id="115485" value="https://www.flash-manga.net/genius-archers-streaming-68/" >
+						Chapter 68					</option>
+										<option data-id="114564" value="https://www.flash-manga.net/genius-archers-streaming-67/" >
+						Chapter 67					</option>
+										<option data-id="113853" value="https://www.flash-manga.net/genius-archers-streaming-66/" >
+						Chapter 66					</option>
+										<option data-id="110554" value="https://www.flash-manga.net/genius-archers-streaming-65/" >
+						Chapter 65					</option>
+										<option data-id="109464" value="https://www.flash-manga.net/genius-archers-streaming-64/" >
+						Chapter 64					</option>
+										<option data-id="108589" value="https://www.flash-manga.net/genius-archers-streaming-63/" >
+						Chapter 63					</option>
+										<option data-id="107294" value="https://www.flash-manga.net/genius-archers-streaming-62/" >
+						Chapter 62					</option>
+										<option data-id="106592" value="https://www.flash-manga.net/genius-archers-streaming-61/" >
+						Chapter 61					</option>
+										<option data-id="106227" value="https://www.flash-manga.net/genius-archers-streaming-60/" >
+						Chapter 60					</option>
+										<option data-id="105293" value="https://www.flash-manga.net/genius-archers-streaming-59/" >
+						Chapter 59					</option>
+										<option data-id="102362" value="https://www.flash-manga.net/genius-archers-streaming-58/" >
+						Chapter 58					</option>
+										<option data-id="100748" value="https://www.flash-manga.net/genius-archers-streaming-57/" >
+						Chapter 57					</option>
+										<option data-id="99763" value="https://www.flash-manga.net/genius-archers-streaming-56/" >
+						Chapter 56					</option>
+										<option data-id="98325" value="https://www.flash-manga.net/genius-archers-streaming-55/" >
+						Chapter 55					</option>
+										<option data-id="97022" value="https://www.flash-manga.net/genius-archers-streaming-54/" >
+						Chapter 54					</option>
+										<option data-id="95578" value="https://www.flash-manga.net/genius-archers-streaming-53/" >
+						Chapter 53					</option>
+										<option data-id="94262" value="https://www.flash-manga.net/genius-archers-streaming-52/" >
+						Chapter 52					</option>
+										<option data-id="94261" value="https://www.flash-manga.net/genius-archers-streaming-51/" >
+						Chapter 51					</option>
+										<option data-id="68165" value="https://www.flash-manga.net/genius-archers-streaming-50/" >
+						Chapter 50					</option>
+										<option data-id="66938" value="https://www.flash-manga.net/genius-archers-streaming-49/" >
+						Chapter 49					</option>
+										<option data-id="65760" value="https://www.flash-manga.net/genius-archers-streaming-48/" >
+						Chapter 48					</option>
+										<option data-id="65757" value="https://www.flash-manga.net/genius-archers-streaming-47/" >
+						Chapter 47					</option>
+										<option data-id="65754" value="https://www.flash-manga.net/genius-archers-streaming-46/" >
+						Chapter 46					</option>
+										<option data-id="63325" value="https://www.flash-manga.net/genius-archers-streaming-45/" >
+						Chapter 45					</option>
+										<option data-id="62883" value="https://www.flash-manga.net/genius-archers-streaming-44/" >
+						Chapter 44					</option>
+										<option data-id="62305" value="https://www.flash-manga.net/genius-archers-streaming-43/" >
+						Chapter 43					</option>
+										<option data-id="61559" value="https://www.flash-manga.net/genius-archers-streaming-42/" >
+						Chapter 42					</option>
+										<option data-id="59716" value="https://www.flash-manga.net/genius-archers-streaming-41/" >
+						Chapter 41					</option>
+										<option data-id="58331" value="https://www.flash-manga.net/genius-archers-streaming-40/" >
+						Chapter 40					</option>
+										<option data-id="58325" value="https://www.flash-manga.net/genius-archers-streaming-39/" >
+						Chapter 39					</option>
+										<option data-id="56297" value="https://www.flash-manga.net/genius-archers-streaming-38/" >
+						Chapter 38					</option>
+										<option data-id="55909" value="https://www.flash-manga.net/genius-archers-streaming-37/" >
+						Chapter 37					</option>
+										<option data-id="55564" value="https://www.flash-manga.net/genius-archers-streaming-36/" >
+						Chapter 36					</option>
+										<option data-id="55290" value="https://www.flash-manga.net/genius-archers-streaming-35/" >
+						Chapter 35					</option>
+										<option data-id="55287" value="https://www.flash-manga.net/genius-archers-streaming-34/" >
+						Chapter 34					</option>
+										<option data-id="54107" value="https://www.flash-manga.net/genius-archers-streaming-33/" >
+						Chapter 33					</option>
+										<option data-id="53938" value="https://www.flash-manga.net/genius-archers-streaming-32/" >
+						Chapter 32					</option>
+										<option data-id="53676" value="https://www.flash-manga.net/genius-archers-streaming-31/" >
+						Chapter 31					</option>
+										<option data-id="53394" value="https://www.flash-manga.net/genius-archers-streaming-30/" >
+						Chapter 30					</option>
+										<option data-id="53362" value="https://www.flash-manga.net/genius-archers-streaming-29/" >
+						Chapter 29					</option>
+										<option data-id="53359" value="https://www.flash-manga.net/genius-archers-streaming-28/" >
+						Chapter 28					</option>
+										<option data-id="52450" value="https://www.flash-manga.net/genius-archers-streaming-27/" >
+						Chapter 27					</option>
+										<option data-id="52222" value="https://www.flash-manga.net/genius-archers-streaming-26/" >
+						Chapter 26					</option>
+										<option data-id="52219" value="https://www.flash-manga.net/genius-archers-streaming-25/" >
+						Chapter 25					</option>
+										<option data-id="51080" value="https://www.flash-manga.net/genius-archers-streaming-24/" >
+						Chapter 24					</option>
+										<option data-id="50466" value="https://www.flash-manga.net/genius-archers-streaming-23/" >
+						Chapter 23					</option>
+										<option data-id="50341" value="https://www.flash-manga.net/genius-archers-streaming-22/" >
+						Chapter 22					</option>
+										<option data-id="50320" value="https://www.flash-manga.net/genius-archers-streaming-21/" >
+						Chapter 21					</option>
+										<option data-id="50053" value="https://www.flash-manga.net/genius-archers-streaming-20/" >
+						Chapter 20					</option>
+										<option data-id="50040" value="https://www.flash-manga.net/genius-archers-streaming-19/" >
+						Chapter 19					</option>
+										<option data-id="50037" value="https://www.flash-manga.net/genius-archers-streaming-18/" >
+						Chapter 18					</option>
+										<option data-id="49761" value="https://www.flash-manga.net/genius-archers-streaming-17/" >
+						Chapter 17					</option>
+										<option data-id="49758" value="https://www.flash-manga.net/genius-archers-streaming-16/" >
+						Chapter 16					</option>
+										<option data-id="49377" value="https://www.flash-manga.net/genius-archers-streaming-15/" >
+						Chapter 15					</option>
+										<option data-id="49347" value="https://www.flash-manga.net/genius-archers-streaming-14/" >
+						Chapter 14					</option>
+										<option data-id="49107" value="https://www.flash-manga.net/genius-archers-streaming-13/" >
+						Chapter 13					</option>
+										<option data-id="48973" value="https://www.flash-manga.net/genius-archers-streaming-12/" >
+						Chapter 12					</option>
+										<option data-id="47964" value="https://www.flash-manga.net/genius-archers-streaming-11/" >
+						Chapter 11					</option>
+										<option data-id="47903" value="https://www.flash-manga.net/genius-archers-streaming-10/" >
+						Chapter 10					</option>
+										<option data-id="47569" value="https://www.flash-manga.net/genius-archers-streaming-9/" >
+						Chapter 9					</option>
+										<option data-id="47173" value="https://www.flash-manga.net/genius-archers-streaming-8/" >
+						Chapter 8					</option>
+										<option data-id="47170" value="https://www.flash-manga.net/genius-archers-streaming-7/" >
+						Chapter 7					</option>
+										<option data-id="46663" value="https://www.flash-manga.net/genius-archers-streaming-6/" >
+						Chapter 6					</option>
+										<option data-id="79369" value="https://www.flash-manga.net/genius-archers-streaming-5/" >
+						Chapter 5					</option>
+										<option data-id="79428" value="https://www.flash-manga.net/genius-archers-streaming-4/" >
+						Chapter 4					</option>
+										<option data-id="79429" value="https://www.flash-manga.net/genius-archers-streaming-3/" >
+						Chapter 3					</option>
+										<option data-id="79430" value="https://www.flash-manga.net/genius-archers-streaming-2/" >
+						Chapter 2					</option>
+										<option data-id="79431" value="https://www.flash-manga.net/genius-archers-streaming-1/" >
+						Chapter 1					</option>
+									</select>
+			</span>
+						<div class="btm-np nextprev">
+
+				<a class="ch-prev-btn" href="#/prev/" rel="prev">
+					<i class="fas fa-arrow-left"></i>
+				</a>
+		
+				<span class="selectorx pagedsel r">
+					<select name="select-paged" class="ts-select-paged" id="select-paged">
+						<option value="">?/?</option>
+					</select>
+				</span>
+				
+				<a class="ch-next-btn" href="#/next/" rel="next">
+					<i class="fas fa-arrow-right"></i>
+				</a>
+
+			</div>
+		</div>
+	</div>
+</div>
+<script type="rocketlazyloadscript">
+Hooks.add_filter('trc.createImageTag.additionalAttributes', function(v, o){
+	var title = "Genius Archer’s Streaming 115";
+	v = v + " " + `alt="${title} page ${o.index}" `;
+	return v;
+}, 1);
+</script>
+<script type="rocketlazyloadscript">ts_reader.run({"post_id":181355,"noimagehtml":"<center><h4>\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e20\u0e32\u0e1e<\/h4><\/center>","prevUrl":"https:\/\/www.flash-manga.net\/genius-archers-streaming-114\/","nextUrl":"","mode":"full","sources":[{"source":"\u0e40\u0e0b\u0e34\u0e23\u0e4c\u0e1f\u0e40\u0e27\u0e2d\u0e23\u0e4c 1","images":["https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a329356cLszg.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a3343afsZjCz.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a32a43b26O8v.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a31a860Gn9Wf.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a33739ba9Naj.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a35985250nOf.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a51785fVWU1C.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a522bb0PP8Hs.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a52b87dp4ajn.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a5471d5Ap2qi.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a65aa6dRuZv0.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a6a49e2RRqol.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a6abab94RTbo.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a6bee30azx1z.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a6d9408TaeEY.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a6f3a58CTE4e.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a81ec00flWkk.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a843b99OiE7X.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a8521ed9mxhP.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a86698fcTA64.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a8a90f699e23.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a8c499d9Treo.jpg","https:\/\/img3.flash-manga.net\/2026\/11\/28\/6b0ab5a9a4d71bEqSg.jpg"]}],"lazyload":false,"defaultSource":"\u0e40\u0e0b\u0e34\u0e23\u0e4c\u0e1f\u0e40\u0e27\u0e2d\u0e23\u0e4c 1","lazyloadPlaceHolder":"https:\/\/www.flash-manga.net\/wp-content\/themes\/mangareader\/assets\/img\/readerarea.svg","progressBar":true,"contentmode":"advanced","protected":false,"is_novel":false,"unlock_token":null});</script>
+<script type="rocketlazyloadscript">
+	var post_id = 79364;
+	var chapter_id = 181355;
+
+// 	loadChList();
+	
+</script>
+</div>
+</div>
+<div id="footer">
+	<footer id="colophon" class="site-footer" itemscope="itemscope" itemtype="http://schema.org/WPFooter" role="contentinfo">
+		<div class="footercopyright">
+		<div class="sosmedmrgn"></div>				<div class="copyright">
+			<div class="txt">
+				<p>เว็บ Flash-manga มังงะสนุกมัน มังงะใหม่ๆ อ่านManhua และอ่านManhwa Online manga มังงะจีน มังงะเกาหลี มังงะญี่ปุ่น อ่านการ์ตูนออนไลน์ อ่านมังงะออนไลน์ อ่าน Baek XX อ่าน Absolute Obedience อ่าน King of Piling มังงะต่างโลกมันๆ มังงะพระเอกโหด อ่านการ์ตูนบน PC คอมพิวเตอร์ มือถือ android  iphone iPad และอุปกรณ์อื่นๆ</p>
+				<p>
+					<a href="https://www.flash-manga.com/" target="_blank">Flash-Manga</a> 
+					<a href="https://www.flash-manga.com/" target="_blank">อ่านมังงะ</a>
+					<a href="https://www.flash-manga.com/" target="_blank">อ่านการ์ตูน</a>
+					<a href="https://www.flash-manga.com/" target="_blank">การ์ตูน</a> 
+					<a href="https://www.flash-manga.com/" target="_blank">มังงะ</a> 
+									</p>
+			</div>
+		</div>
+	</div>
+	</footer>
+</div>
+</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/mangareader-child/*","/wp-content/themes/mangareader/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<span class="scrollToTop"><span class="fas fa-angle-up"></span></span>
+
+
+    <style data-noptimize="1">
+    @media only screen and (max-width:570px) {
+        #o1yumfovgbe5,#o4l2bndnb,#e69tvw6u5a,#fx9jhlka,#y1mqqap9lhqp{display:none;}
+    }
+    </style>
+    <script type="rocketlazyloadscript">ts_darkmode.listen();</script>
+
+<script type="rocketlazyloadscript">
+jQuery.event.special.touchstart = {
+    setup: function( _, ns, handle ) {
+        this.addEventListener("touchstart", handle, { passive: !ns.includes("noPreventDefault") });
+    }
+};
+jQuery.event.special.touchmove = {
+    setup: function( _, ns, handle ) {
+        this.addEventListener("touchmove", handle, { passive: !ns.includes("noPreventDefault") });
+    }
+};
+jQuery.event.special.wheel = {
+    setup: function( _, ns, handle ){
+        this.addEventListener("wheel", handle, { passive: true });
+    }
+};
+jQuery.event.special.mousewheel = {
+    setup: function( _, ns, handle ){
+        this.addEventListener("mousewheel", handle, { passive: true });
+    }
+};
+</script>
+<script type="rocketlazyloadscript" id="rocket-browser-checker-js-after">
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+//# sourceURL=rocket-browser-checker-js-after
+</script>
+<script id="rocket-preload-links-js-extra">
+var RocketPreloadLinksConfig = {"excludeUris":"/(?:.+/)?feed(?:/(?:.+/?)?)?$|/(?:.+/)?embed/|/(index\\.php/)?wp\\-json(/.*|$)|/wp-admin/|/logout/|/wp-login.php|/refer/|/go/|/recommend/|/recommends/","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|php|pdf|html|htm","siteUrl":"https://www.flash-manga.net","onHoverDelay":"100","rateThrottle":"3"};
+//# sourceURL=rocket-preload-links-js-extra
+</script>
+<script type="rocketlazyloadscript" id="rocket-preload-links-js-after">
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch",value:function(t,e,n){var i=this,r=setTimeout(function(){if(r=null,0===i.numOnHover)setTimeout(function(){return i.numOnHover=0},1e3);else if(i.numOnHover>i.config.rateThrottle)return;i.numOnHover++,i._addPrefetchLink(e)},this.config.onHoverDelay);t.addEventListener(n,function e(){t.removeEventListener(n,e,{passive:!0}),null!==r&&(clearTimeout(r),r=null)},{passive:!0})}},{key:"_addPrefetchLink",value:function(i){return this.prefetched.add(i.href),new Promise(function(e,t){var n=document.createElement("link");n.rel="prefetch",n.href=i.href,n.onload=e,n.onerror=t,document.head.appendChild(n)}).catch(function(){})}},{key:"_prepareUrl",value:function(e){if(null===e||"object"!==(void 0===e?"undefined":r(e))||!1 in e||-1===["http:","https:"].indexOf(e.protocol))return null;var t=e.href.substring(0,this.config.siteUrl.length),n=this._getPathname(e.href,t),i={original:e.href,protocol:e.protocol,origin:t,pathname:n,href:t+n};return this._isLinkOk(i)?i:null}},{key:"_getPathname",value:function(e,t){var n=t?e.substring(this.config.siteUrl.length):e;return n.startsWith("/")||(n="/"+n),this._shouldAddTrailingSlash(n)?n+"/":n}},{key:"_shouldAddTrailingSlash",value:function(e){return this.config.usesTrailingSlash&&!e.endsWith("/")&&!this.regex.fileExt.test(e)}},{key:"_isLinkOk",value:function(e){return null!==e&&"object"===(void 0===e?"undefined":r(e))&&(!this.prefetched.has(e.href)&&e.origin===this.config.siteUrl&&-1===e.href.indexOf("?")&&-1===e.href.indexOf("#")&&!this.regex.excludeUris.test(e.href)&&!this.regex.images.test(e.href))}}],[{key:"run",value:function(){"undefined"!=typeof RocketPreloadLinksConfig&&new n(new RocketBrowserCompatibilityChecker({capture:!0,passive:!0}),RocketPreloadLinksConfig).init()}}]),n}();t.run();
+}());
+
+//# sourceURL=rocket-preload-links-js-after
+</script>
+<script type="rocketlazyloadscript" id="ts-timeago-js" src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/js/timeago.min.js?ver=1.6.7"></script>
+<script type="rocketlazyloadscript" id="ts-timeago-js-after">
+jQuery.timeago.settings.strings = {"prefixAgo":"","prefixFromNow":"","suffixAgo":"\u0e17\u0e35\u0e48\u0e41\u0e25\u0e49\u0e27","suffixFromNow":"\u0e08\u0e32\u0e01\u0e19\u0e35\u0e49","seconds":"\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e04\u0e23\u0e39\u0e48","minute":"1 \u0e19\u0e32\u0e17\u0e35","minutes":"%d \u0e19\u0e32\u0e17\u0e35","hour":"1 \u0e0a\u0e31\u0e48\u0e27\u0e42\u0e21\u0e07","hours":"%d \u0e0a\u0e31\u0e48\u0e27\u0e42\u0e21\u0e07","day":"1 \u0e27\u0e31\u0e19","days":"%d \u0e27\u0e31\u0e19","month":"1 \u0e40\u0e14\u0e37\u0e2d\u0e19","months":"%d \u0e40\u0e14\u0e37\u0e2d\u0e19","year":"1 \u0e1b\u0e35","years":"%d \u0e1b\u0e35"};
+//# sourceURL=ts-timeago-js-after
+</script>
+<script type="rocketlazyloadscript" id="ts-dexie-js" src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/js/dexie.js?ver=4.0.11"></script>
+<script type="rocketlazyloadscript" id="ts-series-history-js" src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/js/series-history.js?ver=2.2.1"></script>
+<script type="rocketlazyloadscript" id="ts-filter-js" src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/js/filter.js?ver=2.2.1"></script>
+<script type="rocketlazyloadscript" id="ts-search-js" src="https://www.flash-manga.net/wp-content/themes/mangareader/assets/js/search-V2.js?ver=2.2.1"></script>
+</body>
+</html><!--
+Performance optimized by Redis Object Cache. Learn more: https://wprediscache.com
+
+Retrieved 3182 objects (752 KB) from Redis using PhpRedis (v6.3.0).
+-->
+
+<!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1796040101 -->

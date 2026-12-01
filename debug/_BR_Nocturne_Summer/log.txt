@@ -1,0 +1,17 @@
+[console] Nocturne Summer: this chapter uses encrypted pages, which these parsers can't read
+[console] Nocturne Summer: this chapter uses encrypted pages, which these parsers can't read
+[console] Nocturne Summer: this chapter uses encrypted pages, which these parsers can't read
+POST https://nocfsb.com/wp-admin/admin-ajax.php [action=madara_load_more&page=0&template=madara-core/content/content-archive&vars[paged]=1&vars[orderby]=meta_value_num&vars[template]=archive&vars[sidebar]=full&vars[post_type]=wp-manga&vars[post_status]=publish&vars[meta_key]=_wp_manga_views&vars[order]=desc&vars[manga_archives_item_layout]=big_thumbnail&vars[posts_per_page]=25&vars[meta_query][0][key]=_wp_manga_chapter_type&vars[meta_query][0][value]=manga] -> 200 text/html
+GET https://nocfsb.com/manga/?m_orderby=views -> 200 text/html
+GET https://nocfsb.com/wp-content/uploads/2023/06/0-1086x1536.webp -> 206 image/webp
+GET https://nocfsb.com/manga/casei-com-meu-sogro/ -> 200 text/html
+POST https://nocfsb.com/manga/casei-com-meu-sogro/ajax/chapters/ -> 200 text/html
+GET https://nocfsb.com/manga/casei-com-meu-sogro/temporada-1/capitulo-00/ -> 200 text/html
+GET https://nocfsb.com/wp-content/uploads/2023/06/xxlarge-1-768x1114.webp -> 206 image/webp
+GET https://nocfsb.com/manga/amor-doce-como-ameixa-m/ -> 200 text/html
+POST https://nocfsb.com/manga/amor-doce-como-ameixa-m/ajax/chapters/ -> 200 text/html
+GET https://nocfsb.com/manga/amor-doce-como-ameixa-m/capitulo-0-ficha-dos-personagens/ -> 200 text/html
+GET https://nocfsb.com/wp-content/uploads/2023/06/hey-principe-768x1024.webp -> 206 image/webp
+GET https://nocfsb.com/manga/hey-principe/ -> 200 text/html
+POST https://nocfsb.com/manga/hey-principe/ajax/chapters/ -> 200 text/html
+GET https://nocfsb.com/manga/hey-principe/capitulo-00/ -> 200 text/html

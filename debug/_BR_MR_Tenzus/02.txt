@@ -1,0 +1,3 @@
+GET https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689-350x476.jpg -> 206 image/jpeg
+
+<64 bytes>

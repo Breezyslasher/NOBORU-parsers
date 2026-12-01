@@ -1,0 +1,3 @@
+GET https://data.tnlycdn.com/chapters/manga_5ed6bebe7e8e3/89192a5ca101fdc75e4397714c5961d0/001.jpg -> 206 image/webp
+
+<64 bytes>

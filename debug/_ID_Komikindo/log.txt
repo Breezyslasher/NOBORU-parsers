@@ -1,0 +1,5 @@
+GET https://komikindo.click/manga/?page=1&order=popular -> 200 text/html
+GET https://i3.wp.com/komikindo.click/wp-content/uploads/2021/11/1599143273-1587994562-18d05012257a6c75f0716ca4809cdb40.jpg?resize=285,425 -> 200 image/jpeg
+GET https://komikindo.click/manga/secret-class/ -> 200 text/html
+GET https://komikindo.click/secret-class-chapter-01/ -> 200 text/html
+GET https://komikindo.click/wp-content/themes/mangareader/assets/img/readerarea.svg -> 206 image/svg+xml

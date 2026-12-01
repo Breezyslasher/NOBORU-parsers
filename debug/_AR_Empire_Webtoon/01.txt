@@ -1,0 +1,1033 @@
+POST https://webtoonempire-bl.com/wp-admin/admin-ajax.php [action=madara_load_more&page=0&template=madara-core/content/content-archive&vars[paged]=1&vars[orderby]=meta_value_num&vars[template]=archive&vars[sidebar]=full&vars[post_type]=wp-manga&vars[post_status]=publish&vars[meta_key]=_wp_manga_views&vars[order]=desc&vars[manga_archives_item_layout]=big_thumbnail&vars[posts_per_page]=25&vars[meta_query][0][key]=_wp_manga_chapter_type&vars[meta_query][0][value]=manga] -> 200 text/html
+
+<div class="page-listing-item">
+    <div class="row row-eq-height">
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-25077" class="item-thumb  c-image-hover" data-post-id="25077">
+					                            <a href="https://webtoonempire-bl.com/webtoon/jiinx/" title="Jinx">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/11/tall-4-175x238.webp" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/11/tall-4-175x238.webp 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/11/tall-4-110x150.webp 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="tall (4)"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/jiinx/">Jinx</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">4.8</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/jiinx/chapter-102-5-%d9%85%d9%84%d8%a7%d8%ad%d8%b8%d8%a9-%d8%a7%d9%84%d9%85%d8%a4%d9%84%d9%81%d8%a9/" class="btn-link"> Chapter 102.5( ملاحظة المؤلفة ) </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									12 يونيو، 2026								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/jiinx/chapter-102-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d9%8a%d8%a9/" class="btn-link"> Chapter 102 ( النهاية ) </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									2 يونيو، 2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-22878" class="item-thumb  c-image-hover" data-post-id="22878">
+					                            <a href="https://webtoonempire-bl.com/webtoon/painterr-of-the-night/" title="Painter of the Night">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2021/09/بدون-اسم9433-1-175x238.png" srcset="https://webtoonempire-bl.com/wp-content/uploads/2021/09/بدون-اسم9433-1-175x238.png 175w, https://webtoonempire-bl.com/wp-content/uploads/2021/09/بدون-اسم9433-1-110x150.png 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="بدون اسم9433 (1)"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+															<span class="manga-title-badges hot">HOT</span>							                            <a href="https://webtoonempire-bl.com/webtoon/painterr-of-the-night/">Painter of the Night</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.3</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/painterr-of-the-night/%d9%81%d8%b5%d9%84-%d8%ae%d8%a7%d8%b5-12/" class="btn-link"> فصل خاص 12 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									3 نوفمبر، 2026								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/painterr-of-the-night/%d9%81%d8%b5%d9%84-%d8%ae%d8%a7%d8%b5-11/" class="btn-link"> فصل خاص 11 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									12 أكتوبر، 2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-22866" class="item-thumb  c-image-hover" data-post-id="22866">
+					                            <a href="https://webtoonempire-bl.com/webtoon/love-jinx/" title="Love Jinx">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2021/09/بدون-اسم12168-175x238.png" srcset="https://webtoonempire-bl.com/wp-content/uploads/2021/09/بدون-اسم12168-175x238.png 175w, https://webtoonempire-bl.com/wp-content/uploads/2021/09/بدون-اسم12168-110x150.png 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="بدون اسم12168"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/love-jinx/">Love Jinx</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.4</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/love-jinx/76-the-end/" class="btn-link"> 76 ( The end ) </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									30 يناير، 2025								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/love-jinx/75/" class="btn-link"> 75 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									30 يناير، 2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-24626" class="item-thumb  c-image-hover" data-post-id="24626">
+					                            <a href="https://webtoonempire-bl.com/webtoon/payyback/" title="(Payback (Pay off">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/09/tall-10-175x238.webp" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/09/tall-10-175x238.webp 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/09/tall-10-110x150.webp 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="tall (10)"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/payyback/">(Payback (Pay off</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.7</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/payyback/side-story-14-the-end/" class="btn-link"> Side Story 14 (The End)  </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									5 أكتوبر، 2025								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/payyback/side-story-13/" class="btn-link"> Side Story 13 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									5 أكتوبر، 2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-23484" class="item-thumb  c-image-hover" data-post-id="23484">
+					                            <a href="https://webtoonempire-bl.com/webtoon/steel-under-silk/" title="Steel Under Silk">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/03/٢٠٢٢٠٤١٩_١٠٢١٥٥-175x238.png" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/03/٢٠٢٢٠٤١٩_١٠٢١٥٥-175x238.png 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/03/٢٠٢٢٠٤١٩_١٠٢١٥٥-110x150.png 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="٢٠٢٢٠٤١٩_١٠٢١٥٥"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/steel-under-silk/">Steel Under Silk</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/steel-under-silk/chapter-108-2-special-chapter/" class="btn-link"> Chapter 108.2 ( special chapter ) </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									11 أبريل، 2026								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/steel-under-silk/chapter-108-1-%d9%85%d9%84%d8%a7%d8%ad%d8%b8%d8%a9-%d8%a7%d9%84%d9%85%d8%a4%d9%84%d9%81%d8%a9/" class="btn-link"> Chapter 108.1 ( ملاحظة المؤلفة ) </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									11 أبريل، 2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-23155" class="item-thumb  c-image-hover" data-post-id="23155">
+					                            <a href="https://webtoonempire-bl.com/webtoon/bj-alexx/" title="Bj Alex">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/02/066F672B-D7CF-4521-B80B-7DA3CBEB404B-175x238.jpeg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/02/066F672B-D7CF-4521-B80B-7DA3CBEB404B-175x238.jpeg 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/02/066F672B-D7CF-4521-B80B-7DA3CBEB404B-110x150.jpeg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="066F672B-D7CF-4521-B80B-7DA3CBEB404B"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/bj-alexx/">Bj Alex</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.6</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/bj-alexx/ch-97-bj-alex5end/" class="btn-link"> Ch 97 (Bj.Alex5)End </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									16 نوفمبر، 2022								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/bj-alexx/ch-96-bj-alex4/" class="btn-link"> Ch 96 (Bj.Alex4) </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									16 نوفمبر، 2022								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		    </div>
+</div>
+<div class="page-listing-item">
+    <div class="row row-eq-height">
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-23825" class="item-thumb  c-image-hover" data-post-id="23825">
+					                            <a href="https://webtoonempire-bl.com/webtoon/passion/" title="Passion">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/06/IMG_4410-175x238.jpeg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/06/IMG_4410-175x238.jpeg 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/06/IMG_4410-110x150.jpeg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="IMG_4410"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/passion/">Passion</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.4</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/passion/141/" class="btn-link"> 141 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									22 سبتمبر، 2026								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/passion/140/" class="btn-link"> 140 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									22 سبتمبر، 2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-22959" class="item-thumb  c-image-hover" data-post-id="22959">
+					                            <a href="https://webtoonempire-bl.com/webtoon/yours-too-claim/" title="Yours to Claim">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2021/09/Picsart_23-07-20_13-31-55-835-175x238.jpg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2021/09/Picsart_23-07-20_13-31-55-835-175x238.jpg 175w, https://webtoonempire-bl.com/wp-content/uploads/2021/09/Picsart_23-07-20_13-31-55-835-110x150.jpg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="Picsart_23-07-20_13-31-55-835"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/yours-too-claim/">Yours to Claim</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.3</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/yours-too-claim/chapter-107-5-%d9%85%d9%84%d8%a7%d8%ad%d8%b8%d8%a9-%d8%a7%d9%84%d9%85%d8%a4%d9%84%d9%81%d8%a9/" class="btn-link"> Chapter 107.5 ( ملاحظة المؤلفة ) </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									6 يونيو، 2024								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/yours-too-claim/chapter-107-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d9%8a%d8%a9/" class="btn-link"> Chapter 107 ( النهاية ) </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									6 يونيو، 2024								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-23895" class="item-thumb  c-image-hover" data-post-id="23895">
+					                            <a href="https://webtoonempire-bl.com/webtoon/waterside-night/" title="night by the sea">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/06/IMG_1417-175x238.jpeg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/06/IMG_1417-175x238.jpeg 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/06/IMG_1417-110x150.jpeg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="IMG_1417"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/waterside-night/">night by the sea</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">4.8</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/waterside-night/side-14/" class="btn-link"> Side 14 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									25 ديسمبر، 2025								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/waterside-night/side-13/" class="btn-link"> Side 13 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									18 ديسمبر، 2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-24373" class="item-thumb  c-image-hover" data-post-id="24373">
+					                            <a href="https://webtoonempire-bl.com/webtoon/night-song/" title="The Ghost&#8217;s Nocturne">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/08/بدون-اسم6668-175x238.jpg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/08/بدون-اسم6668-175x238.jpg 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/08/بدون-اسم6668-110x150.jpg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="بدون اسم6668"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/night-song/">The Ghost&#8217;s Nocturne</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/night-song/chapter-78/" class="btn-link"> Chapter 78 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									24 نوفمبر، 2026								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/night-song/chapter-77/" class="btn-link"> Chapter 77 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									4 أغسطس، 2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-26649" class="item-thumb  c-image-hover" data-post-id="26649">
+					                            <a href="https://webtoonempire-bl.com/webtoon/love-me-not/" title="Love me not">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2023/11/tall-1-175x238.webp" srcset="https://webtoonempire-bl.com/wp-content/uploads/2023/11/tall-1-175x238.webp 175w, https://webtoonempire-bl.com/wp-content/uploads/2023/11/tall-1-110x150.webp 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="tall"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/love-me-not/">Love me not</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">4.8</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/love-me-not/114-%d9%87%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d9%84%d9%84%d9%82%d8%a7%d8%b1%d8%a6/" class="btn-link"> 114 - هدية المترجمة للقارئ </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									21 أكتوبر، 2024								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/love-me-not/113-%d9%86%d9%87%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d9%81%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d8%ac%d8%a7%d9%86%d8%a8%d9%8a%d8%a9/" class="btn-link"> 113 - نهاية الفصول الجانبية </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									21 أكتوبر، 2024								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-26604" class="item-thumb  c-image-hover" data-post-id="26604">
+					                            <a href="https://webtoonempire-bl.com/webtoon/codename-anastasia-2/" title="Code name Anastasia">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2023/11/IMG_2188-175x238.jpeg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2023/11/IMG_2188-175x238.jpeg 175w, https://webtoonempire-bl.com/wp-content/uploads/2023/11/IMG_2188-110x150.jpeg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="IMG_2188"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/codename-anastasia-2/">Code name Anastasia</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.7</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/codename-anastasia-2/chapter-74/" class="btn-link"> Chapter 74 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									16 سبتمبر، 2026								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/codename-anastasia-2/chapter-73/" class="btn-link"> Chapter 73 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									1 سبتمبر، 2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		    </div>
+</div>
+<div class="page-listing-item">
+    <div class="row row-eq-height">
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-25200" class="item-thumb  c-image-hover" data-post-id="25200">
+					                            <a href="https://webtoonempire-bl.com/webtoon/crossing-the-line/" title="Crossing the Line">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/12/IMG_20250220_161548_462-1-175x238.jpg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/12/IMG_20250220_161548_462-1-175x238.jpg 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/12/IMG_20250220_161548_462-1-110x150.jpg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="IMG_20250220_161548_462"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/crossing-the-line/">Crossing the Line</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.7</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/crossing-the-line/81/" class="btn-link"> 81 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									25 يوليو، 2026								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/crossing-the-line/80/" class="btn-link"> 80 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									25 يوليو، 2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-27780" class="item-thumb  c-image-hover" data-post-id="27780">
+					                            <a href="https://webtoonempire-bl.com/webtoon/shutline/" title="Shutline">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2024/09/IMG_20260624_185131_443-175x238.jpg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2024/09/IMG_20260624_185131_443-175x238.jpg 175w, https://webtoonempire-bl.com/wp-content/uploads/2024/09/IMG_20260624_185131_443-110x150.jpg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="IMG_20260624_185131_443"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/shutline/">Shutline</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/shutline/121-end/" class="btn-link"> 121 end </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									12 نوفمبر، 2026								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/shutline/120/" class="btn-link"> 120 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									4 نوفمبر، 2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-26478" class="item-thumb  c-image-hover" data-post-id="26478">
+					                            <a href="https://webtoonempire-bl.com/webtoon/nerd-project/" title="Nerd Project">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2023/10/IMG_20251020_232338_409-175x238.jpg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2023/10/IMG_20251020_232338_409-175x238.jpg 175w, https://webtoonempire-bl.com/wp-content/uploads/2023/10/IMG_20251020_232338_409-110x150.jpg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="IMG_20251020_232338_409"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/nerd-project/">Nerd Project</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">4.8</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/nerd-project/63-the-end/" class="btn-link"> 63 The End  </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									29 مارس، 2026								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/nerd-project/62/" class="btn-link"> 62 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									29 مارس، 2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-23118" class="item-thumb  c-image-hover" data-post-id="23118">
+					                            <a href="https://webtoonempire-bl.com/webtoon/define-the-relationship/" title="Define The Relationship">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/01/IMG_6020-175x238.jpeg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/01/IMG_6020-175x238.jpeg 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/01/IMG_6020-110x150.jpeg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="IMG_6020"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/define-the-relationship/">Define The Relationship</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.7</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/define-the-relationship/%d8%ac%d8%a7%d9%86%d8%a8%d9%8a%d9%87-%d9%88%d8%a7%d8%ae%d9%8a%d8%b1%d8%a7-chapter-11/" class="btn-link"> جانبيه واخيرا Chapter 11  </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									2 يوليو، 2025								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/define-the-relationship/%d8%ac%d8%a7%d9%86%d8%a8%d9%8a%d9%87-chapter-10/" class="btn-link"> جانبيه Chapter 10 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									2 يوليو، 2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-23694" class="item-thumb  c-image-hover" data-post-id="23694">
+					                            <a href="https://webtoonempire-bl.com/webtoon/profundis/" title="profundis">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/05/IMG_20230713_200230_134-175x238.jpg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/05/IMG_20230713_200230_134-175x238.jpg 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/05/IMG_20230713_200230_134-110x150.jpg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="IMG_20230713_200230_134"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+															<span class="manga-title-badges hot">HOT</span>							                            <a href="https://webtoonempire-bl.com/webtoon/profundis/">profundis</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/profundis/season-2/62/" class="btn-link"> 62 </a>
+						</span>
+												
+													<span class="vol font-meta">
+								<a href="https://webtoonempire-bl.com/webtoon/profundis/season-2/62/"> Season 2 </a>
+							</span>
+														<span class="post-on font-meta">
+									3 سبتمبر، 2025								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/profundis/season-2/61/" class="btn-link"> 61 </a>
+						</span>
+												
+													<span class="vol font-meta">
+								<a href="https://webtoonempire-bl.com/webtoon/profundis/season-2/61/"> Season 2 </a>
+							</span>
+														<span class="post-on font-meta">
+									26 أغسطس، 2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-25071" class="item-thumb  c-image-hover" data-post-id="25071">
+					                            <a href="https://webtoonempire-bl.com/webtoon/lost-in-the-cloud/" title="Lost In The Cloud">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/11/❝Lost-In-The-Cloud┆클라우드┆BL┆Manhwa❞-175x238.jpg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/11/❝Lost-In-The-Cloud┆클라우드┆BL┆Manhwa❞-175x238.jpg 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/11/❝Lost-In-The-Cloud┆클라우드┆BL┆Manhwa❞-110x150.jpg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="❝Lost-In-The-Cloud┆클라우드┆BL┆Manhwa❞"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/lost-in-the-cloud/">Lost In The Cloud</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">4.8</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/lost-in-the-cloud/%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/92/" class="btn-link"> 92 </a>
+						</span>
+												
+													<span class="vol font-meta">
+								<a href="https://webtoonempire-bl.com/webtoon/lost-in-the-cloud/%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/92/"> الموسم الثالث </a>
+							</span>
+														<span class="post-on font-meta">
+									28 أبريل، 2025								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/lost-in-the-cloud/%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/91-5-%d9%85%d9%82%d8%af%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/" class="btn-link"> 91.5- مقدمة الموسم الثالث </a>
+						</span>
+												
+													<span class="vol font-meta">
+								<a href="https://webtoonempire-bl.com/webtoon/lost-in-the-cloud/%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/91-5-%d9%85%d9%82%d8%af%d9%85%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/"> الموسم الثالث </a>
+							</span>
+														<span class="post-on font-meta">
+									24 يناير، 2024								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		    </div>
+</div>
+<div class="page-listing-item">
+    <div class="row row-eq-height">
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-26142" class="item-thumb  c-image-hover" data-post-id="26142">
+					                            <a href="https://webtoonempire-bl.com/webtoon/minmotion-syndrome/" title="MinMotion Syndrome">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2023/07/tall-175x238.jpg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2023/07/tall-175x238.jpg 175w, https://webtoonempire-bl.com/wp-content/uploads/2023/07/tall-110x150.jpg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="tall"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/minmotion-syndrome/">MinMotion Syndrome</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/minmotion-syndrome/%d9%82%d8%b5%d8%a9-%d8%ac%d8%a7%d9%86%d8%a8%d9%8a%d9%87-16/" class="btn-link"> قصة جانبيه 16 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									14 سبتمبر، 2024								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/minmotion-syndrome/%d9%82%d8%b5%d8%a9-%d8%ac%d8%a7%d9%86%d8%a8%d9%8a%d9%87-15/" class="btn-link"> قصة جانبيه 15 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									14 سبتمبر، 2024								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-25088" class="item-thumb  c-image-hover" data-post-id="25088">
+					                            <a href="https://webtoonempire-bl.com/webtoon/the-third-ending/" title="The Third Ending">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/11/09D048EF-CE4A-4863-9F56-595F8A1E81AD-175x238.jpeg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/11/09D048EF-CE4A-4863-9F56-595F8A1E81AD-175x238.jpeg 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/11/09D048EF-CE4A-4863-9F56-595F8A1E81AD-110x150.jpeg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="09D048EF-CE4A-4863-9F56-595F8A1E81AD"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+															<span class="manga-title-badges hot">HOT</span>							                            <a href="https://webtoonempire-bl.com/webtoon/the-third-ending/">The Third Ending</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">4.8</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/the-third-ending/ch-72-extra/" class="btn-link"> Ch.72 extra </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									21 يونيو، 2023								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/the-third-ending/ch-71-extra/" class="btn-link"> Ch.71 extra </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									21 يونيو، 2023								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-27843" class="item-thumb  c-image-hover" data-post-id="27843">
+					                            <a href="https://webtoonempire-bl.com/webtoon/the-search-for-alosha/" title="The Search For Alosha">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2024/09/tall-175x238.webp" srcset="https://webtoonempire-bl.com/wp-content/uploads/2024/09/tall-175x238.webp 175w, https://webtoonempire-bl.com/wp-content/uploads/2024/09/tall-110x150.webp 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="tall"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+															<span class="manga-title-badges hot">HOT</span>							                            <a href="https://webtoonempire-bl.com/webtoon/the-search-for-alosha/">The Search For Alosha</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/the-search-for-alosha/59-%d9%86%d9%87%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab/" class="btn-link"> 59 نهاية الموسم الثالث </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									29 سبتمبر، 2026								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/the-search-for-alosha/58/" class="btn-link"> 58 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									19 سبتمبر، 2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-24710" class="item-thumb  c-image-hover" data-post-id="24710">
+					                            <a href="https://webtoonempire-bl.com/webtoon/between-fate-and-fortune/" title="Between Fate and Fortune ">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/09/tall-1-175x238.webp" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/09/tall-1-175x238.webp 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/09/tall-1-110x150.webp 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="tall"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+															<span class="manga-title-badges new">NEW</span>							                            <a href="https://webtoonempire-bl.com/webtoon/between-fate-and-fortune/">Between Fate and Fortune </a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.3</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/between-fate-and-fortune/83-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d9%8a%d8%a9/" class="btn-link"> 83-النهاية </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									7 يوليو، 2025								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/between-fate-and-fortune/82/" class="btn-link"> 82 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									7 يوليو، 2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-25496" class="item-thumb  c-image-hover" data-post-id="25496">
+					                            <a href="https://webtoonempire-bl.com/webtoon/december-2/" title="December">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2023/02/95db4c2fbe370056073cb3a3849afeb94958d2be_840_1120_272032-175x238.jpeg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2023/02/95db4c2fbe370056073cb3a3849afeb94958d2be_840_1120_272032-175x238.jpeg 175w, https://webtoonempire-bl.com/wp-content/uploads/2023/02/95db4c2fbe370056073cb3a3849afeb94958d2be_840_1120_272032-110x150.jpeg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="95db4c2fbe370056073cb3a3849afeb94958d2be_840_1120_272032"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/december-2/">December</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">4.8</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/december-2/58-%d8%a7%d9%84%d9%86%d9%87%d8%a7%d9%8a%d8%a9/" class="btn-link"> 58 النهاية </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									2 أكتوبر، 2024								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/december-2/57/" class="btn-link"> 57 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									20 سبتمبر، 2024								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-26586" class="item-thumb  c-image-hover" data-post-id="26586">
+					                            <a href="https://webtoonempire-bl.com/webtoon/predatory-marriage/" title="Predatory marriage">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2023/11/photo_2023-11-14_23-36-32-175x238.jpg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2023/11/photo_2023-11-14_23-36-32-175x238.jpg 175w, https://webtoonempire-bl.com/wp-content/uploads/2023/11/photo_2023-11-14_23-36-32-110x150.jpg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="photo_2023-11-14_23-36-32"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/predatory-marriage/">Predatory marriage</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/predatory-marriage/chapter-42/" class="btn-link"> Chapter 42 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									16 ديسمبر، 2025								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/predatory-marriage/chapter-41/" class="btn-link"> Chapter 41 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									16 ديسمبر، 2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		    </div>
+</div>
+<div class="page-listing-item">
+    <div class="row row-eq-height">
+		
+        <div class="col-6 col-md-2 badge-pos-1">
+            <div class="page-item-detail manga">
+				                <div id="manga-item-24562" class="item-thumb  c-image-hover" data-post-id="24562">
+					                            <a href="https://webtoonempire-bl.com/webtoon/sadistic-beauty-bl-sidestory/" title="Sadistic Beauty BL Sidestory">
+								<img width="175" height="238"  src="https://webtoonempire-bl.com/wp-content/uploads/2022/09/35A4301A-09F8-4D75-A554-932FD37918BD-175x238.jpeg" srcset="https://webtoonempire-bl.com/wp-content/uploads/2022/09/35A4301A-09F8-4D75-A554-932FD37918BD-175x238.jpeg 175w, https://webtoonempire-bl.com/wp-content/uploads/2022/09/35A4301A-09F8-4D75-A554-932FD37918BD-110x150.jpeg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="35A4301A-09F8-4D75-A554-932FD37918BD"/>								                            </a>
+							                </div>
+                <div class="item-summary">
+                    <div class="post-title font-title">
+                        <h3 class="h5">
+																						                            <a href="https://webtoonempire-bl.com/webtoon/sadistic-beauty-bl-sidestory/">Sadistic Beauty BL Sidestory</a>
+                        </h3>
+                    </div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating "><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.6</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/sadistic-beauty-bl-sidestory/375the-end/" class="btn-link"> 37,5the end </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									17 ديسمبر، 2022								</span>
+								                    </div>
+					                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://webtoonempire-bl.com/webtoon/sadistic-beauty-bl-sidestory/37/" class="btn-link"> 37 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									17 ديسمبر، 2022								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		

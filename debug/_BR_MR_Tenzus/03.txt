@@ -1,0 +1,1869 @@
+GET https://mrtenzus.com/manga/meu-namorado-perfeito/ -> 200 text/html
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<!-- Anuncios inicio -->
+
+	<!--Anuncios fim-->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="profile" href="http://gmpg.org/xfn/11">
+    <link rel="pingback" href="https://mrtenzus.com/xmlrpc.php">
+	<script type="text/javascript">
+    (function () {
+        function randStr(e,t){for(var n="",r=t||"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",o=0;o<e;o++)n+=r.charAt(Math.floor(Math.random()*r.length));return n}function generateContent(){return void 0===generateContent.val&&(generateContent.val=" \ndocument.dispatchEvent("+randStr(4*Math.random()+3)+");"),generateContent.val}try{Object.defineProperty(document.currentScript,"innerHTML",{get:generateContent}),Object.defineProperty(document.currentScript,"textContent",{get:generateContent})}catch(e){}var myEl={el:null};try{var event=new CustomEvent("getexoloader",{detail:myEl})}catch(e){(event=document.createEvent("CustomEvent")).initCustomEvent("getexoloader",!1,!1,myEl)}window.document.dispatchEvent(event);var ExoLoader=myEl.el;
+        var zoneConfig_123456 = {"idzone":"123456"};
+        ExoLoader.addZone(zoneConfig_123456);
+    })();
+</script>
+	
+
+		<style>
+		#wpadminbar #wp-admin-bar-wccp_free_top_button .ab-icon:before {
+			content: "\f160";
+			color: #02CA02;
+			top: 3px;
+		}
+
+		#wpadminbar #wp-admin-bar-wccp_free_top_button .ab-icon {
+			transform: rotate(45deg);
+		}
+	</style>
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.5 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Meu Namorado Perfeito - Mr Yaoi 🎩🍆</title>
+	<link rel="canonical" href="https://mrtenzus.com/manga/meu-namorado-perfeito/" />
+	<meta property="og:locale" content="pt_BR" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Meu Namorado Perfeito - Mr Yaoi 🎩🍆" />
+	<meta property="og:description" content="FIQUE POR DENTRO DAS NOVIDADES Ahn Cha-woo, o maior colecionador de “parceiros de merda”. Dessa vez, Cha-woo terminou com seu último namorado em menos de seis meses porque ele o traiu. Por que nenhum de seus relacionamentos dá certo? Será que é ganância querer um namorado legal, bonito, em forma e com um pau grande?...Continue Lendo &rarr;" />
+	<meta property="og:url" content="https://mrtenzus.com/manga/meu-namorado-perfeito/" />
+	<meta property="og:site_name" content="Mr Yaoi 🎩🍆" />
+	<meta property="article:modified_time" content="2025-06-29T02:49:21+00:00" />
+	<meta property="og:image" content="https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689.jpg" />
+	<meta property="og:image:width" content="1074" />
+	<meta property="og:image:height" content="1474" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Est. tempo de leitura" />
+	<meta name="twitter:data1" content="1 minuto" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/mrtenzus.com\/manga\/meu-namorado-perfeito\/","url":"https:\/\/mrtenzus.com\/manga\/meu-namorado-perfeito\/","name":"Meu Namorado Perfeito - Mr Yaoi 🎩🍆","isPartOf":{"@id":"https:\/\/mrtenzus.com\/#website"},"primaryImageOfPage":{"@id":"https:\/\/mrtenzus.com\/manga\/meu-namorado-perfeito\/#primaryimage"},"image":{"@id":"https:\/\/mrtenzus.com\/manga\/meu-namorado-perfeito\/#primaryimage"},"thumbnailUrl":"https:\/\/mrtenzus.com\/wp-content\/uploads\/2025\/04\/12101b95c8d6e1245fd02f1e4cc1875095242689.jpg","datePublished":"2025-04-14T01:39:14+00:00","dateModified":"2025-06-29T02:49:21+00:00","breadcrumb":{"@id":"https:\/\/mrtenzus.com\/manga\/meu-namorado-perfeito\/#breadcrumb"},"inLanguage":"pt-BR","potentialAction":[{"@type":"ReadAction","target":["https:\/\/mrtenzus.com\/manga\/meu-namorado-perfeito\/"]}]},{"@type":"ImageObject","inLanguage":"pt-BR","@id":"https:\/\/mrtenzus.com\/manga\/meu-namorado-perfeito\/#primaryimage","url":"https:\/\/mrtenzus.com\/wp-content\/uploads\/2025\/04\/12101b95c8d6e1245fd02f1e4cc1875095242689.jpg","contentUrl":"https:\/\/mrtenzus.com\/wp-content\/uploads\/2025\/04\/12101b95c8d6e1245fd02f1e4cc1875095242689.jpg","width":1074,"height":1474},{"@type":"BreadcrumbList","@id":"https:\/\/mrtenzus.com\/manga\/meu-namorado-perfeito\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https:\/\/mrtenzus.com\/"},{"@type":"ListItem","position":2,"name":"Manga","item":"https:\/\/mrtenzus.com\/manga\/"},{"@type":"ListItem","position":3,"name":"Meu Namorado Perfeito"}]},{"@type":"WebSite","@id":"https:\/\/mrtenzus.com\/#website","url":"https:\/\/mrtenzus.com\/","name":"Mr Yaoi 🎩🍆","description":"","publisher":{"@id":"https:\/\/mrtenzus.com\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/mrtenzus.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"pt-BR"},{"@type":"Organization","@id":"https:\/\/mrtenzus.com\/#organization","name":"Mr Yaoi 🎩🍆","url":"https:\/\/mrtenzus.com\/","logo":{"@type":"ImageObject","inLanguage":"pt-BR","@id":"https:\/\/mrtenzus.com\/#\/schema\/logo\/image\/","url":"https:\/\/mrtenzus.com\/wp-content\/uploads\/2026\/04\/favicon_512.png","contentUrl":"https:\/\/mrtenzus.com\/wp-content\/uploads\/2026\/04\/favicon_512.png","width":512,"height":512,"caption":"Mr Yaoi 🎩🍆"},"image":{"@id":"https:\/\/mrtenzus.com\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/t.me\/mryaoiF"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel="alternate" type="application/rss+xml" title="Feed para Mr Yaoi 🎩🍆 &raquo;" href="https://mrtenzus.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Feed de comentários para Mr Yaoi 🎩🍆 &raquo;" href="https://mrtenzus.com/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Feed de comentários para Mr Yaoi 🎩🍆 &raquo; Meu Namorado Perfeito" href="https://mrtenzus.com/manga/meu-namorado-perfeito/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://mrtenzus.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmrtenzus.com%2Fmanga%2Fmeu-namorado-perfeito%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://mrtenzus.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmrtenzus.com%2Fmanga%2Fmeu-namorado-perfeito%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+ 
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-color]){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<link rel='stylesheet' id='wptelegram_widget-public-0-css' href='https://mrtenzus.com/wp-content/plugins/wptelegram-widget/assets/build/dist/public-DEib7km8.css' media='all' />
+<link rel='stylesheet' id='wp-components-css' href='https://mrtenzus.com/wp-includes/css/dist/components/style.min.css?ver=7.0.7' media='all' />
+<link rel='stylesheet' id='wptelegram_widget-blocks-0-css' href='https://mrtenzus.com/wp-content/plugins/wptelegram-widget/assets/build/dist/blocks-C9ogPNk6.css' media='all' />
+<style id="wptelegram_widget-blocks-0-inline-css">
+:root {--wptelegram-widget-join-link-bg-color: #4c1577;--wptelegram-widget-join-link-color: #fff}
+/*# sourceURL=wptelegram_widget-blocks-0-inline-css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='ct-shortcode-css' href='https://mrtenzus.com/wp-content/plugins/madara-shortcodes/shortcodes/css/shortcodes.css?ver=7.0.7' media='all' />
+<link rel='stylesheet' id='wp-pagenavi-css' href='https://mrtenzus.com/wp-content/plugins/wp-pagenavi/css/wp-pagenavi.css?ver=3.0.1' media='all' />
+<link rel='stylesheet' id='bootstrap-css' href='https://mrtenzus.com/wp-content/themes/madara/css/bootstrap.min.css?ver=4.3.1' media='all' />
+<link rel='stylesheet' id='slick-css' href='https://mrtenzus.com/wp-content/themes/madara/js/slick/slick.css?ver=1.9.0' media='all' />
+<link rel='stylesheet' id='slick-theme-css' href='https://mrtenzus.com/wp-content/themes/madara/js/slick/slick-theme.css?ver=7.0.7' media='all' />
+<link rel='stylesheet' id='madara-css-child-css' href='https://mrtenzus.com/wp-content/themes/madara/style.css?ver=7.0.7' media='all' />
+<link rel='stylesheet' id='ionicons-css' href='https://mrtenzus.com/wp-content/themes/madara/css/fonts/ionicons/css/ionicons.min.css?ver=4.5.10' media='all' />
+<link rel='stylesheet' id='madara-icons-css' href='https://mrtenzus.com/wp-content/themes/madara/css/fonts/ct-icon/ct-icon.css?ver=7.0.7' media='all' />
+<link rel='stylesheet' id='loaders-css' href='https://mrtenzus.com/wp-content/themes/madara/css/loaders.min.css?ver=7.0.7' media='all' />
+<link rel='stylesheet' id='madara-css-css' href='https://mrtenzus.com/wp-content/themes/madara-child-mk/style.css?ver=1.6.6' media='all' />
+<style id="madara-css-inline-css">
+.c-blog__heading.style-2 i:after, .settings-page .nav-tabs-wrap ul.nav-tabs li.active:after { border-left-color: #782cb2 ;border-right-color: #782cb2 ;}.site-header .main-navigation.style-1, .widget-heading, .widget.background:after, .c-blog__heading.style-2 i, .tab-wrap .c-nav-tabs ul.c-tabs-content li.active a:after, .tab-wrap .c-nav-tabs ul.c-tabs-content li:hover a:after, .tab-wrap .c-nav-tabs ul.c-tabs-content li a:after, .related-heading.font-nav, .c-blog__heading.style-3, .settings-page .nav-tabs-wrap ul.nav-tabs li.active a, .off-canvas {
+						  background: -webkit-linear-gradient(left, #64189e 20%,#782cb2);
+						  background: -o-linear-gradient(right, #64189e 20%,#782cb2);
+						  background: -moz-linear-gradient(right, #64189e 20%,#782cb2);
+						  background: linear-gradient(to right, #64189e 20%,#782cb2);
+					 ;}.widget-heading:after, .related-heading.font-nav:after, .genres_wrap .c-blog__heading.style-3.active:after { border-top-color: #64189e ;}body.modal-open .modal .modal-content a:hover, .tab-wrap .c-nav-tabs ul.c-tabs-content li.active a, .tab-wrap .c-nav-tabs ul.c-tabs-content li:hover a, body.search.search-results .search-wrap .tab-content-wrap .c-tabs-item .c-tabs-item__content .tab-summary .post-content .post-content_item .summary-content:not(.release-year) a:hover, body.search.search-results .search-wrap .tab-content-wrap .c-tabs-item .c-tabs-item__content .tab-summary .post-content .post-content_item .summary-content.release-year a:hover, .c-blog-post .entry-header .entry-meta .post-on:before, .manga-slider .slider__container .slick-dots li.slick-active button:before, .manga-slider .slider__container .slick-dots li button:hover:before, body.manga-page .profile-manga .tab-summary .summary_content_wrap .summary_content .post-status .manga-action .count-comment .action_icon a i, body.manga-page .profile-manga .tab-summary .summary_content_wrap .summary_content .post-status .manga-action .add-bookmark .action_icon a i, body.manga-page .profile-manga .tab-summary .summary_content_wrap .summary_content .post-status .manga-action .count-comment .action_detail a i, body.manga-page .profile-manga .tab-summary .summary_content_wrap .summary_content .post-status .manga-action .add-bookmark .action_detail a i, body.manga-page .profile-manga .post-title a, body.manga-page .content-readmore:hover, body.text-ui-light.manga-page .content-readmore:hover, .genres_wrap .genres__collapse .genres ul li a:hover, .genres_wrap .genres__collapse .genres ul li a:hover:before, .c-blog-post .entry-header .entry-meta .post-on .posted-on a:hover, body.search .c-search-header__wrapper #search-advanced .search-advanced-form .form-group.checkbox-group .checkbox label:hover, .site-header .main-navigation .search-navigation .menu-search .open-search-main-menu, .c-btn.c-btn_style-2, body.search .c-search-header__wrapper .search-content .btn-search-adv, body.reading-manga .entry-header .entry-header_wrap .action-icon ul li a, body.reading-manga .c-select-bottom .entry-header_wrap .action-icon ul li a, .widget.c-released .released-item-wrap ul.list-released li a:hover, body.manga-page .profile-manga .post-title h1, .genres_wrap .genres__collapse #genres ul li:hover a, .genres_wrap .genres__collapse #genres ul li:hover a:before, input[type=checkbox]:checked + label:before, input[type=radio]:checked + label:before, .genres_wrap a.btn-genres, .c-breadcrumb .breadcrumb li a:hover, body.search.search-results .search-wrap .tab-content-wrap .c-tabs-item .c-tabs-item__content .tab-summary .post-content .post-content_item.mg_genres .summary-content, body.page .c-page-content .c-page .c-page__content .page-content-listing .page-listing-item .page-item-detail .item-summary .list-chapter .chapter-item .vol a:hover, #hover-infor .item_thumb .post-title a, body.manga-page .version-chap:before, body.manga-page .content-readmore:hover, body.manga-page .chapter-readmore:hover, .icon-load-info, .c-blog-post .entry-header .entry-meta .post-on .c-blog__date .post-category a:hover, .woocommerce ul.products li.product .price, .woocommerce div.entry-summary p.price, .woocommerce div.entry-summary form.cart .variations .label, .woocommerce div.entry-summary form.cart .quantity-text, .widget_product_categories .product-categories li a:hover, .woocommerce ul.products li.product h2:hover, .woocommerce .c-woo-breadcrumb a:hover, .site-header .c-sub-header-nav .c-sub-nav_wrap .c-modal_item .c-user_item .c-user_menu a:hover, .site-header .c-sub-header-nav .c-sub-nav_wrap .sub-nav_content .sub-nav_list li:hover > a, .settings-page .action i.ion-ios-close:hover:before, .settings-page .list-chapter .chapter-item a:hover, .settings-page .tabs-content-wrap .tab-group-item .tab-item .history-content .item-infor .chapter span a, .settings-page .nav-tabs-wrap ul.nav-tabs li:not(.active):hover a, .main-color,
+.site-header .c-sub-header-nav .c-sub-nav_wrap .sub-nav_content .sub-nav_list li.menu-item-has-children.active > a,.woocommerce .woocommerce-ordering:after,.text-ui-light .widget.c-popular .popular-item-wrap .popular-content .chapter-item .chapter a:hover, body.text-ui-light .settings-page .list-chapter .chapter-item .chapter a:hover,body.search.text-ui-light .search-wrap .tab-content-wrap .c-tabs-item .c-tabs-item__content .tab-meta .latest-chap .chapter a:hover			{ color: #64189e ;}.c-blog__heading.style-2 i:after{border-right-color:#64189e !important}body.page.text-ui-light .c-page-content .c-page .c-page__content .page-content-listing .page-listing-item .page-item-detail .item-summary .list-chapter .chapter-item .chapter a:hover, .text-ui-light .widget.c-popular .popular-item-wrap .popular-content .chapter-item .chapter a:hover,#hover-infor .item_thumb .post-title a{color: #FFFFFF}.navigation-ajax .load-ajax:not(.show-loading):hover, body.manga-page .page-content-listing.single-page .listing-chapters_wrap > ul.main.version-chap .sub-chap > li:before, .shortcode-manga-chapters .listing-chapters_wrap > ul.main.version-chap .sub-chap > li:before, .c-wg-button-wrap .btn:hover, body.manga-page .page-content-listing.single-page .listing-chapters_wrap ul.main.version-chap .wp-manga-chapter:before, .site-header .search-main-menu form input[type=submit], .form-submit input[type=submit], #comments.comments-area #respond.comment-respond .comment-form .form-submit #submit, .c-btn.c-btn_style-1, .settings-page input[type="submit"], .settings-page .remove-all #delete-bookmark-manga, body.manga-page .page-content-listing.single-page .listing-chapters_wrap > ul.main.version-chap li .wp-manga-chapter:before, .woocommerce ul.products li.product .button, .woocommerce span.onsale, .woocommerce .widget_price_filter .price_slider_amount .button:not(:hover), .woocommerce .woocommerce-pagination .page-numbers li span.current, .woocommerce .woocommerce-pagination .page-numbers li .prev:hover, .woocommerce .woocommerce-pagination .page-numbers li .next:hover, .woocommerce div.entry-summary form.cart .single_add_to_cart_button,.post-password-form input[name="Submit"] { background: #64189e ;}.navigation-ajax .load-ajax:not(.show-loading):hover, .popular-slider .slider__container .slider__item .slider__content .slider__content_item .chapter-item .chapter a:hover, body.search .c-search-header__wrapper .search-content .btn-search-adv.collapsed, .c-btn.c-btn_style-2, body.search .c-search-header__wrapper .search-content .btn-search-adv, .genres_wrap a.btn-genres, .wpcf7-validation-errors, .text-ui-light.woocommerce-page input[type="text"]:focus, .text-ui-light.woocommerce-page input[type="email"]:focus, .text-ui-light.woocommerce-page input[type="search"]:focus, .text-ui-light.woocommerce-page input[type="url"]:focus, .text-ui-light.woocommerce-page input[type="password"]:focus, .text-ui-light.woocommerce-page input[type="tel"]:focus, .text-ui-light.woocommerce-page .input-text:focus, .text-ui-light.woocommerce-page input[type="text"]:active, .text-ui-light.woocommerce-page input[type="email"]:active, .text-ui-light.woocommerce-page input[type="search"]:active, .text-ui-light.woocommerce-page input[type="url"]:active, .text-ui-light.woocommerce-page input[type="password"]:active, .text-ui-light.woocommerce-page input[type="tel"]:active, .text-ui-light.woocommerce-page .input-text:active, .text-ui-light.woocommerce-page input[type="text"]:hover, .text-ui-light.woocommerce-page input[type="email"]:hover, .text-ui-light.woocommerce-page input[type="search"]:hover, .text-ui-light.woocommerce-page input[type="url"]:hover, .text-ui-light.woocommerce-page input[type="password"]:hover, .text-ui-light.woocommerce-page input[type="tel"]:hover, .text-ui-light.woocommerce-page .input-text:hover, .text-ui-light.woocommerce-page select.orderby:hover  { border-color: #64189e ;}.site-header .c-sub-header-nav .c-sub-nav_wrap .sub-nav_content .sub-nav_list > li.menu-item-has-children > ul.sub-menu, .site-header .c-sub-header-nav .c-sub-nav_wrap .c-modal_item .c-user_item .c-user_menu { border-bottom-color: #64189e ;}.widget.widget_tag_cloud .tag-cloud-link:hover, body.page .c-page-content .c-page .c-page__content .page-content-listing .page-listing-item .page-item-detail .item-summary .list-chapter .chapter-item .chapter:hover, .popular-slider .slider__container .slider__item .slider__content .slider__content_item .chapter-item .chapter a:hover, .widget.c-popular .popular-item-wrap .popular-content .chapter-item .chapter:hover, .site-footer .top-footer .wrap_social_account ul.social_account__item li a, .site-content .main-col .item-tags ul li a:hover, .popular-slider .slider__container .slick-arrow:hover, .widget.background.widget_tag_cloud .tag-cloud-link:hover, .wp-pagenavi a:hover, body.search.search-results .search-wrap .tab-content-wrap .c-tabs-item .c-tabs-item__content .tab-meta .latest-chap .chapter:hover, .go-to-top:hover, .widget.c-popular .widget-view-more, body.search .c-search-header__wrapper .search-content .search-form .search-submit, body.reading-manga .entry-header .select-pagination .nav-links .nav-next a:not(:hover), body.reading-manga .c-select-bottom .select-pagination .nav-links .nav-next a:not(:hover), body.reading-manga .entry-header .entry-header_wrap .action-icon ul li:hover a, body.reading-manga .c-select-bottom .entry-header_wrap .action-icon ul li:hover a, .widget.c-released .released-search form [type="submit"], body.manga-page .profile-manga .tab-summary .loader-inner > div, .wpcf7-submit, .woocommerce #respond input#submit.alt, .woocommerce a.button.alt, .woocommerce button.button.alt, .woocommerce input.button.alt, .woocommerce .woocommerce-cart-form .cart button.button, .woocommerce .cart input.button:not(:hover), #adult_modal .modal-footer .btn.btn-primary:not(:hover), body.reading-manga .entry-header .select-pagination .nav-links > * a, body.reading-manga .c-select-bottom .select-pagination .nav-links > * a, .settings-page .list-chapter .chapter-item .chapter:hover, body.modal-open .modal .modal-content .modal-body .login .submit .wp-submit:not(:hover), .settings-page .tabs-content-wrap .my_account_orders a.button.view, .main-bg, #madara-comments.comments-area #respond.comment-respond .comment-form .form-submit #submit, body.search .c-search-header__wrapper .search-content .btn-search-adv { background-color: #64189e ;}:root{ --madara-main-color: #64189e}body.search.search-results .search-wrap .tab-content-wrap .c-tabs-item .c-tabs-item__content .tab-meta .latest-chap .chapter:hover a, .wp-pagenavi a:hover{color:#FFF !important}.item-thumb .quick-chapter-link{background: #64189e;}            
+            .page-content-listing.single-page li.wp-manga-chapter.unread a{color:#64189e}a:not(.btn-link):hover, .c-breadcrumb .breadcrumb li a:hover, .tab-wrap .c-nav-tabs ul.c-tabs-content li.active a, .tab-wrap .c-nav-tabs ul.c-tabs-content li:hover a, .c-blog-post .entry-header .entry-meta .post-on .posted-on a:hover, .c-blog-post .entry-header .entry-meta .post-on .c-blog__date .post-category a:hover, body.manga-page .content-readmore:hover, body.text-ui-light.manga-page .content-readmore:hover, body.manga-page .chapter-readmore:hover, body.page .c-page-content .c-page .c-page__content .page-content-listing .page-listing-item .page-item-detail .item-summary .list-chapter .chapter-item .vol a:hover, .site-header .main-navigation.style-1 .search-navigation .search-navigation__wrap .link-adv-search a:hover, .woocommerce ul.products li.product h2:hover, .woocommerce .c-woo-breadcrumb a:hover, .genres_wrap .genres__collapse .genres ul li a:hover, .genres_wrap .genres__collapse .genres ul li a:hover:before ,.widget.c-released .released-item-wrap ul.list-released li a:hover,body.search.search-results .search-wrap .tab-content-wrap .c-tabs-item .c-tabs-item__content .tab-summary .post-content .post-content_item .summary-content:not(.release-year) a:hover, body.search.search-results .search-wrap .tab-content-wrap .c-tabs-item .c-tabs-item__content .tab-summary .post-content .post-content_item .summary-content.release-year a:hover{ color: #4c1577;}.tab-wrap .c-nav-tabs ul.c-tabs-content li.active a:after, .tab-wrap .c-nav-tabs ul.c-tabs-content li:hover a:after, { background: #4c1577;}body.page .c-page-content .c-page .c-page__content .page-content-listing .page-listing-item .page-item-detail .item-summary .manga-title-badges.new { background-color: #4c1577 ;}.meta-item.rating .rating_current, .meta-item.rating .rating_current_half, body.manga-page .profile-manga .tab-summary .post-rating i.ion-ios-star, body.manga-page .profile-manga .tab-summary .post-rating i.ion-ios-star.rating_current, body.manga-page .profile-manga .tab-summary .post-rating i.ion-ios-star-half, body.manga-page .profile-manga .tab-summary .post-rating .user-rating i.ion-ios-star, body.manga-page .profile-manga .tab-summary .post-rating .post-total-rating i.ion-ios-star, body.manga-page .profile-manga .tab-summary .post-rating .post-total-rating i.ion-ios-star.rating_current, body.manga-page .profile-manga .tab-summary .post-rating .user-rating i.ion-ios-star, body.manga-page .profile-manga .tab-summary .post-rating .user-rating i.ion-ios-star.rating_current, .woocommerce .star-rating, .woocommerce .star-rating::before,
+body.manga-page .profile-manga .tab-summary .post-rating .post-total-rating i.ion-ios-star-half { color: #4c1577 ;}.widget.c-popular .widget-view-more, #comments.comments-area #respond.comment-respond .comment-form .form-submit #submit, .site-header .search-main-menu form input[type=submit], body.search .c-search-header__wrapper .search-content .search-form .search-submit, .c-btn.c-btn_style-1, .settings-page input[type="submit"], .settings-page .remove-all #delete-bookmark-manga, body.reading-manga .entry-header .select-pagination .nav-links .nav-next a:not(:hover), body.reading-manga .c-select-bottom .select-pagination .nav-links .nav-next a:not(:hover), body.reading-manga .entry-header .select-pagination .nav-links .nav-previous a:not(:hover), body.reading-manga .c-select-bottom .select-pagination .nav-links .nav-previous a:not(:hover), .widget.c-released .released-search form [type="submit"], .wpcf7-submit, .woocommerce ul.products li.product .button, .woocommerce span.onsale,  .woocommerce .woocommerce-pagination .page-numbers li span.current, .woocommerce .woocommerce-pagination .page-numbers li .prev:hover, .woocommerce .woocommerce-pagination .page-numbers li .next:hover, .woocommerce div.entry-summary form.cart .single_add_to_cart_button, .woocommerce button.button.alt, .woocommerce a.button.alt, .woocommerce .woocommerce-cart-form .cart button.button, .woocommerce .cart input.button:not(:hover) { background-color : #4c1577 ;}.woocommerce .widget_shopping_cart .buttons a:not(:hover), .woocommerce.widget_shopping_cart .buttons a:not(:hover), .woocommerce .widget_price_filter .price_slider_amount .button:not(:hover), .woocommerce div.product form.cart .button, .woocommerce .cart-collaterals .checkout-button.button.alt { background : #4c1577 ;}.c-btn.c-btn_style-2, body.search .c-search-header__wrapper .search-content .btn-search-adv.collapsed, body.search .c-search-header__wrapper .search-content .btn-search-adv, .genres_wrap a.btn-genres { border-color : #4c1577 ;}.c-btn.c-btn_style-2, body.search .c-search-header__wrapper .search-content .btn-search-adv, .genres_wrap a.btn-genres { color : #4c1577 ;}.widget.c-popular .widget-view-more, #comments.comments-area #respond.comment-respond .comment-form .form-submit #submit, .site-header .search-main-menu form input[type=submit], body.search .c-search-header__wrapper .search-content .search-form .search-submit, .c-btn.c-btn_style-1, .settings-page input[type="submit"], .settings-page .remove-all #delete-bookmark-manga, body.reading-manga .entry-header .select-pagination .nav-links .nav-next a:not(:hover), body.reading-manga .c-select-bottom .select-pagination .nav-links .nav-next a:not(:hover), body.reading-manga .entry-header .select-pagination .nav-links .nav-previous a:not(:hover), body.reading-manga .c-select-bottom .select-pagination .nav-links .nav-previous a:not(:hover), .widget.c-released .released-search form [type="submit"], .wpcf7-submit, .woocommerce ul.products li.product .button, .woocommerce .woocommerce-pagination .page-numbers li span.current, .woocommerce .widget_shopping_cart .buttons a:not(:hover), .woocommerce.widget_shopping_cart .buttons a:not(:hover), .widget_price_filter .price_slider_amount button, .woocommerce div.product form.cart .button, .woocommerce .cart-collaterals .checkout-button.button.alt, .woocommerce button.button.alt, .woocommerce a.button.alt, .woocommerce .woocommerce-cart-form .cart button.button, .woocommerce .woocommerce-cart-form .cart button.button, .woocommerce .cart input.button:not(:hover),#init-links .c-btn.c-btn_style-1 { color : #ffffff ;}.widget.c-popular .widget-view-more:hover, #comments.comments-area #respond.comment-respond .comment-form .form-submit #submit:hover, .site-header .search-main-menu form input[type=submit]:hover, body.search .c-search-header__wrapper .search-content .search-form .search-submit:hover, .c-btn.c-btn_style-1:hover, .c-btn.c-btn_style-2:hover, body.search .c-search-header__wrapper .search-content .btn-search-adv:hover, .settings-page input[type="submit"]:hover, .settings-page .remove-all #delete-bookmark-manga:hover, body.reading-manga .entry-header .select-pagination .nav-links .btn a:hover, body.reading-manga .c-select-bottom .select-pagination .nav-links .btn a:hover, .widget.c-released .released-search form [type="submit"]:hover, .genres_wrap a.btn-genres:hover, .wpcf7-submit:hover, .navigation-ajax .load-ajax:not(.show-loading):hover, .go-to-top:hover, body.text-ui-light .popular-slider .slider__container .slick-arrow:hover, .woocommerce ul.products li.product .button:hover, .widget_shopping_cart .woocommerce-mini-cart__buttons a:hover, .woocommerce .widget_price_filter .price_slider_amount .button:hover, .woocommerce div.product form.cart .button:hover, .woocommerce .cart-collaterals .checkout-button.button.alt:hover, .woocommerce button.button.alt:hover, .woocommerce a.button.alt:hover, .woocommerce .woocommerce-cart-form .cart button.button:hover, .woocommerce .cart input.button:hover { background-color : #4c1577 ;}.c-btn.c-btn_style-2:hover, body.search .c-search-header__wrapper .search-content .btn-search-adv:hover, body.search .c-search-header__wrapper .search-content .btn-search-adv.collapsed:hover, .genres_wrap a.btn-genres:hover { border-color : #4c1577 ;}.widget.c-popular .widget-view-more:hover, #comments.comments-area #respond.comment-respond .comment-form .form-submit #submit:hover, .site-header .search-main-menu form input[type=submit]:hover, body.search .c-search-header__wrapper .search-content .search-form .search-submit:hover, .c-btn.c-btn_style-1:hover, .c-btn.c-btn_style-2:hover, body.search .c-search-header__wrapper .search-content .btn-search-adv:hover, .settings-page input[type="submit"]:hover, .settings-page .remove-all #delete-bookmark-manga:hover, body.reading-manga .entry-header .select-pagination .nav-links .btn a:hover, body.reading-manga .c-select-bottom .select-pagination .nav-links .btn a:hover, .widget.c-released .released-search form [type="submit"]:hover, .genres_wrap a.btn-genres:hover, .wpcf7-submit:hover, .woocommerce ul.products li.product .button:hover, .woocommerce .woocommerce-pagination .page-numbers li span.current:hover, .woocommerce .widget_shopping_cart .buttons a:hover, .woocommerce.widget_shopping_cart .buttons a:hover, .widget_price_filter .price_slider_amount button:hover, .woocommerce div.product form.cart .button:hover, .woocommerce .cart-collaterals .checkout-button.button.alt:hover, .woocommerce button.button.alt:hover, .woocommerce a.button.alt:hover, .woocommerce .woocommerce-cart-form .cart button.button:hover, .woocommerce .cart input.button:hover, #init-links .c-btn.c-btn_style-1:hover { color : #ffffff ;}
+			#pageloader.spinners{
+				position:fixed;
+				top:0;
+				left:0;
+				width:100%;
+				height:100%;
+				z-index:99999;
+				background:#222
+			}
+		
+			p.madara-unyson{
+				color: #FF0000;
+			}
+		
+			.table.table-hover.list-bookmark tr:last-child td{
+				text-align: center;
+			}
+		#adminmenu .wp-submenu li.current { display: none !important;}.show_tgmpa_version{ float: right; padding: 0em 1.5em 0.5em 0; }.tgmpa > h2{ font-size: 23px; font-weight: 400; line-height: 29px; margin: 0; padding: 9px 15px 4px 0;}.update-php{ width: 100%; height: 98%; min-height: 850px; padding-top: 1px; }@media only screen and (-webkit-min-device-pixel-ratio: 2),(min-resolution: 192dpi) {
+				/* Retina Logo */
+				.site-header .c-header__top .wrap_branding a {background:url(https://mrtenzus.com/wp-content/uploads/2025/03/AddText_03-30-11.19.06.png) no-repeat center; background-size:contain; display:block; max-width: 100%}
+				.site-header .c-header__top .wrap_branding a img{ opacity:0; visibility:hidden;}
+			}.c-blog-post .entry-content .entry-content_wrap .read-container img.alignleft { margin: 10px 30px 10px 0 !important; } .c-blog-post .entry-content .entry-content_wrap .read-container img.alignright { margin: 10px 0px 10px 30px !important; } .read-container i.fas.fa-spinner.fa-spin{ font-size: 31px; color: #888; }.c-blog-post .entry-content .entry-content_wrap .read-container img{ cursor : pointer; }.choose-avatar .loading-overlay {
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background-color: rgba(255, 255, 255, 0.72);
+			z-index: 1;
+			display: none;
+		}
+
+		.choose-avatar .loading-overlay i.fas.fa-spinner {
+			font-size: 40px;
+			color: #ec3348;
+		}
+
+		.choose-avatar .loading-overlay .loading-icon {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%,-50%);
+		}
+
+		.choose-avatar.uploading .loading-overlay {
+			display: block;
+		}.site-header .c-sub-header-nav .entry-header {
+			display: none;
+			margin-bottom: 15px;
+		}
+
+		.site-header .c-sub-header-nav.sticky .entry-header {
+			display: block;
+		}
+
+		.site-header .c-sub-header-nav.hide-sticky-menu.sticky .c-sub-nav_wrap{
+			display:none;
+		}
+		.site-header .c-sub-header-nav.hide-sticky-menu .entry-header{
+			margin-top:15px;
+		}
+		body.page .c-page-content .c-page .c-page__content .page-content-listing .page-listing-item .page-item-detail .item-summary .list-chapter .chapter-item span.vol.font-meta{display:none}body.modal-open .modal .modal-dialog, body.modal-open .modal .modal-content .modal-loading-screen{background-image:none;background-color:#ffffff; background-image:url(https://mrtenzus.com/wp-content/uploads/2025/03/Illustration.png); }@media (max-width: 480px) {.c-blog-post .entry-content .entry-content_wrap .reading-content{margin-left:-15px;margin-right:-15px}}.page-listing-item .post-title h3, .slider__content_item h4{-webkit-line-clamp: 1;}
+        .settings-page table.list-bookmark > tbody tr td > div.mange-name:before {
+            content: "Nome Mangá";
+          }
+          .settings-page table.list-bookmark > tbody tr td > div.action:before {
+            content: "Editar";
+          }
+          .settings-page table.list-bookmark > tbody tr td > div.post-on:before {            
+            content: "Tempo Atualizado";
+          }
+.widget-heading{background:none}#main-sidebar .related-heading h5, #main-sidebar .widget-heading h5{color:#64189e}.c-blog__heading.style-2 .h4, .c-blog__heading.style-2 h4, #manga-content-navs.nav-tabs .nav-link.active{border-bottom-color:#64189e}
+/*# sourceURL=madara-css-inline-css */
+</style>
+<!--n2css--><!--n2js--><script id="jquery-core-js" src="https://mrtenzus.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://mrtenzus.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<link rel="https://api.w.org/" href="https://mrtenzus.com/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://mrtenzus.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.0.7" />
+<link rel='shortlink' href='https://mrtenzus.com/?p=436' />
+<script type="text/javascript" src="/withered-boat-611a/"></script>
+	<script id="wpcp_disable_selection" type="text/javascript">
+		var image_save_msg = 'Você não tem permissão para salvar imagens!';
+		var no_menu_msg = 'Menu de contexto desativado!';
+		var smessage = "Proibido baixar imagens⚠️";
+
+		function disableEnterKey(e) {
+			var elemtype = e.target.tagName;
+
+			elemtype = elemtype.toUpperCase();
+
+			if (elemtype == "TEXT" || elemtype == "TEXTAREA" || elemtype == "INPUT" || elemtype == "PASSWORD" || elemtype == "SELECT" || elemtype == "OPTION" || elemtype == "EMBED") {
+				elemtype = 'TEXT';
+			}
+
+			if (e.ctrlKey) {
+				var key;
+				if (window.event)
+					key = window.event.keyCode; //IE
+				else
+					key = e.which; //firefox (97)
+				//if (key != 17) alert(key);
+				if (elemtype != 'TEXT' && (key == 97 || key == 65 || key == 67 || key == 99 || key == 88 || key == 120 || key == 26 || key == 85 || key == 86 || key == 83 || key == 43 || key == 73)) {
+					if (wccp_free_iscontenteditable(e)) return true;
+					show_wpcp_message('Você não tem permissão para copiar conteúdo ou ver o código-fonte');
+					return false;
+				} else
+					return true;
+			}
+		}
+
+		/*For contenteditable tags*/
+		function wccp_free_iscontenteditable(e) {
+			var e = e || window.event; // also there is no e.target property in IE. instead IE uses window.event.srcElement
+
+			if (!e) return false;
+
+			var target = e.target || e.srcElement;
+
+			if (!target) return false;
+
+			var elemtype = target.nodeName || "";
+
+			elemtype = elemtype.toUpperCase();
+
+			var iscontenteditable = "false";
+
+			if (typeof target.getAttribute != "undefined") iscontenteditable = target.getAttribute("contenteditable"); // Return true or false as string
+
+			var iscontenteditable2 = false;
+
+			if (typeof target.isContentEditable != "undefined") iscontenteditable2 = target.isContentEditable; // Return true or false as boolean
+
+			if (!iscontenteditable2 && target.parentElement && target.parentElement.isContentEditable) iscontenteditable2 = true;
+
+			if (iscontenteditable == "true" || iscontenteditable2 == true) {
+				if (typeof target.style != "undefined") target.style.cursor = "text";
+
+				return true;
+			}
+		}
+
+		////////////////////////////////////
+		function disable_copy(e) {
+			var e = e || window.event; // also there is no e.target property in IE. instead IE uses window.event.srcElement
+
+			var elemtype = e.target.tagName;
+
+			elemtype = elemtype.toUpperCase();
+
+			if (elemtype == "TEXT" || elemtype == "TEXTAREA" || elemtype == "INPUT" || elemtype == "PASSWORD" || elemtype == "SELECT" || elemtype == "OPTION" || elemtype == "EMBED") {
+				elemtype = 'TEXT';
+			}
+
+			if (wccp_free_iscontenteditable(e)) return true;
+
+			var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+
+			var checker_IMG = '';
+			if (elemtype == "IMG" && checker_IMG == 'checked' && e.detail >= 2) {
+				show_wpcp_message(alertMsg_IMG);
+				return false;
+			}
+			if (elemtype != "TEXT") {
+				if (smessage !== "" && e.detail == 2)
+					show_wpcp_message(smessage);
+
+				if (isSafari)
+					return true;
+				else
+					return false;
+			}
+		}
+
+		//////////////////////////////////////////
+		function disable_copy_ie() {
+			var e = e || window.event;
+			var elemtype = window.event.srcElement.nodeName;
+			elemtype = elemtype.toUpperCase();
+			if (wccp_free_iscontenteditable(e)) return true;
+			if (elemtype == "IMG") {
+				show_wpcp_message(alertMsg_IMG);
+				return false;
+			}
+			if (elemtype != "TEXT" && elemtype != "TEXTAREA" && elemtype != "INPUT" && elemtype != "PASSWORD" && elemtype != "SELECT" && elemtype != "OPTION" && elemtype != "EMBED") {
+				return false;
+			}
+		}
+
+		function reEnable() {
+			return true;
+		}
+		document.onkeydown = disableEnterKey;
+		document.onselectstart = disable_copy_ie;
+		if (navigator.userAgent.indexOf('MSIE') == -1) {
+			document.onmousedown = disable_copy;
+			document.onclick = reEnable;
+		}
+
+		function disableSelection(target) {
+			//For IE This code will work
+			if (typeof target.onselectstart != "undefined")
+				target.onselectstart = disable_copy_ie;
+
+			//For Firefox This code will work
+			else if (typeof target.style.MozUserSelect != "undefined") {
+				target.style.MozUserSelect = "none";
+			}
+
+			//All other  (ie: Opera) This code will work
+			else
+				target.onmousedown = function() {
+					return false
+				}
+			target.style.cursor = "default";
+		}
+		//Calling the JS function directly just after body load
+		window.onload = function() {
+			disableSelection(document.body);
+		};
+
+		//////////////////special for safari Start////////////////
+		var onlongtouch;
+		var timer;
+		var touchduration = 1000; //length of time we want the user to touch before we do something
+
+		var elemtype = "";
+
+		function touchstart(e) {
+			var e = e || window.event;
+			// also there is no e.target property in IE.
+			// instead IE uses window.event.srcElement
+			var target = e.target || e.srcElement;
+
+			elemtype = window.event.srcElement.nodeName;
+
+			elemtype = elemtype.toUpperCase();
+
+			if (!wccp_pro_is_passive()) e.preventDefault();
+			if (!timer) {
+				timer = setTimeout(onlongtouch, touchduration);
+			}
+		}
+
+		function touchend() {
+			//stops short touches from firing the event
+			if (timer) {
+				clearTimeout(timer);
+				timer = null;
+			}
+			onlongtouch();
+		}
+
+		onlongtouch = function(e) { //this will clear the current selection if anything selected
+
+			if (elemtype != "TEXT" && elemtype != "TEXTAREA" && elemtype != "INPUT" && elemtype != "PASSWORD" && elemtype != "SELECT" && elemtype != "EMBED" && elemtype != "OPTION") {
+				if (window.getSelection) {
+					if (window.getSelection().empty) { // Chrome
+						window.getSelection().empty();
+					} else if (window.getSelection().removeAllRanges) { // Firefox
+						window.getSelection().removeAllRanges();
+					}
+				} else if (document.selection) { // IE?
+					document.selection.empty();
+				}
+				return false;
+			}
+		};
+
+		document.addEventListener("DOMContentLoaded", function(event) {
+			window.addEventListener("touchstart", touchstart, false);
+			window.addEventListener("touchend", touchend, false);
+		});
+
+		function wccp_pro_is_passive() {
+
+			var cold = false,
+				hike = function() {};
+
+			try {
+				const object1 = {};
+				var aid = Object.defineProperty(object1, 'passive', {
+					get() {
+						cold = true
+					}
+				});
+				window.addEventListener('test', hike, aid);
+				window.removeEventListener('test', hike, aid);
+			} catch (e) {}
+
+			return cold;
+		}
+		/*special for safari End*/
+	</script>
+	<script id="wpcp_disable_Right_Click" type="text/javascript">
+		document.ondragstart = function() {
+			return false;
+		}
+
+		function nocontext(e) {
+			return false;
+		}
+		document.oncontextmenu = nocontext;
+	</script>
+	<style>
+		.unselectable {
+			-moz-user-select: none;
+			-webkit-user-select: none;
+			cursor: default;
+		}
+
+		html {
+			-webkit-touch-callout: none;
+			-webkit-user-select: none;
+			-khtml-user-select: none;
+			-moz-user-select: none;
+			-ms-user-select: none;
+			user-select: none;
+			-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+		}
+	</style>
+	<script id="wpcp_css_disable_selection" type="text/javascript">
+		var e = document.getElementsByTagName('body')[0];
+		if (e) {
+			e.setAttribute('unselectable', "on");
+		}
+	</script>
+<!-- Analytics by WP Statistics - https://wp-statistics.com -->
+<link rel="icon" href="https://mrtenzus.com/wp-content/uploads/2026/04/cropped-favicon_512-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://mrtenzus.com/wp-content/uploads/2026/04/cropped-favicon_512-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://mrtenzus.com/wp-content/uploads/2026/04/cropped-favicon_512-180x180.png" />
+<meta name="msapplication-TileImage" content="https://mrtenzus.com/wp-content/uploads/2026/04/cropped-favicon_512-270x270.png" />
+<style id="wp-custom-css">
+html, body {
+   
+    background: #000;
+}
+
+
+
+.c-sub-nav_wrap .sub-nav_content ul{
+	display:none;
+}
+
+/* ==========================
+   POPUP +18 MR YAOI
+========================== */
+
+.age-overlay {
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.92);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:999999;
+
+}
+
+.age-box {
+    width:90%;
+    max-width:420px;
+    background:#000;
+    border:2px solid #4c1577;
+    border-radius:20px;
+    padding:55px 25px;
+    text-align:center;
+    color:#fff;
+    box-shadow:0 0 150px rgba(76,21,119,0.7);
+
+}
+.age-icon {
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.age-box h2 {
+    color:#fff;
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.age-box p {
+    color:#fff;
+    font-size:15px;
+    line-height:1.6;
+}
+
+
+.age-buttons {
+    margin-top:25px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.age-buttons button {
+    border:none;
+    padding:13px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    font-size:15px;
+}
+#age-enter {
+    background:#4c1577;
+    color:#fff;
+}
+#age-enter:hover {
+    background:#6d21a8;
+}
+
+
+#age-exit {
+    background:#222;
+    color:#fff;
+}
+
+body.page .c-page-content .c-page .c-page__content .page-content-listing .page-listing-item .page-item-detail .item-summary .list-chapter .chapter-item span:last-child{
+ font-size: 0px;
+}
+
+.body-wrap{
+	background-color:#000000 !important;
+	
+}
+
+.popular-slider .slider_thumb_item .manga-title-badges, .manga-slider .slider_thumb_item .manga-title-badges, .popular-slider .slider__thumb_item .manga-title-badges {
+    position: center!important;
+    width: auto;
+    z-index: 100;
+}
+
+.n2-ss-slider .n2-ss-slide-background-image {
+    object-fit: cover !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+
+.manga-title-badges.custom {
+    padding: 6px 6px 6px 6px;
+    text-transform: uppercase;
+    line-height: 8px;
+    font-size: 10px;
+	  position: relative;
+left:19px !important;
+	top:10px !important;
+	}
+
+
+.n2-ss-slider {
+    max-width: 100% !important;
+}
+
+
+/* Sub header nav */
+.body-wrap .site-header .c-sub-header-nav{
+	background-color:#020202;
+	border-style:none;
+}
+
+/* Content area */
+.body-wrap .content-area{
+	background-color:#000000;
+}
+
+/* Link */
+.list-inline li a{
+	color:#ffffff !important;
+}
+
+/* Span Tag */
+.c-modal_item .c-user_item span{
+	color:#ffffff !important;
+}
+
+/* Site footer */
+.wrap .body-wrap .site-footer{
+	font-size: 18px;
+    text-align: center;
+background: linear-gradient(to bottom, #000 45%,#570e7a 80%);
+
+
+}
+
+/* Paragraph */
+.bottom-footer .copyright p{
+	color:#ffffff;
+}
+
+
+/* Link */
+.post-title h3 a{
+	font-size:17px;
+}
+
+/* Post total rating */
+.item-summary .meta-item .post-total-rating{
+	display:none;
+}
+
+@media (min-width: 769px) {
+
+    .post-title h3 a {
+        font-size: 18px !important;
+        line-height: 1.4 !important;
+        font-weight: 600;
+    }
+
+    .list-chapter .chapter-item a,
+    .list-chapter .chapter-item  {
+        font-size: 13px !important;
+    }
+
+}
+
+.page-item-detail .list-chapter .chapter {
+    display:block;
+    width:80%;
+    text-align:center;
+    border-radius:5px;
+}
+
+/* Span Tag */
+.list-chapter .chapter-item span{
+	border-color:#4c1577 !important;
+	background-color:#4c1577 !important;
+}
+
+/* Manga title badges */
+.item-thumb a .manga-title-badges{
+	
+	background-color:rgba(76,21,119,0.8);
+	width:100px;
+	text-transform:uppercase;
+	text-align:center;
+	border-radius:3px;
+}
+
+#loop-content a .manga-type{
+	border-bottom-left-radius:5px;
+	border-top-right-radius:5px;
+	background-color:rgba(76,21,119,0.8);
+	text-transform:uppercase;
+	text-align:center;
+	width:100px;
+  font-size: 12px;
+}
+
+.body-wrap .container .row .sidebar-hidden .main-col-inner .c-blog-listing .c-blog__inner .c-blog__content #loop-content .page-listing-item .row-eq-height .badge-pos-2 .page-item-detail .item-summary{
+	width:100% !important;
+}
+
+.c-image-hover img {
+aspect-ratio: 6 / 8!important;
+  border-radius: 6px;
+width:100% !important;
+}
+
+#loop-content .badge-pos-2 .item-summary{
+	text-align:center;
+	position:relative;
+	
+}
+
+.wrap_branding .logo img{
+	max-width:300px !important;
+}
+
+/* Input */
+#blog-post-search input[type=text]{
+	background-color:#4c1577;
+}
+
+.wrap .body-wrap .c-bottom-sidebar{
+	background-color:#000000;
+}
+
+.body-wrap .site-header .active{
+	background-image:none;
+	background-color:rgba(76,21,119,0.9);
+}
+
+@media (max-width:640px){
+
+	/* Active */
+	.body-wrap .site-header .active{
+		background-image:none;
+		background-color:rgba(76,21,119,0.9);
+	}
+	
+	
+}
+
+.popular-slider button{
+	border-top-left-radius:50px;
+	border-top-right-radius:20px;
+	border-bottom-left-radius:20px;
+	border-bottom-right-radius:20px;
+	background-color:#4c1577 !important;
+	
+}
+
+#manga-reading-nav-head label select{
+	background-color:#4c1577;
+}
+
+/* List */
+.c-breadcrumb-wrapper .c-breadcrumb ol{
+	color:#ffffff;
+}
+
+/* Breadcrumb wrapper */
+#manga-reading-nav-head .wp-manga-nav .c-breadcrumb-wrapper{
+	color:#ffffff;
+}
+
+/* Link */
+.breadcrumb li a{
+	color:#ffffff !important;
+}
+
+/* Link */
+.action_list_icon li a{
+	background-color:#4c1577 !important;
+}
+
+/* Select */
+#manga-reading-nav-foot label select{
+	background-color:#4c1577;
+	
+}
+
+#btn-read-last{
+
+padding-left:8px !important;
+padding-right:8px !important;
+padding-top:8px !important;
+padding-bottom:8px !important;
+font-size:11px;
+line-height:2.5em !important;
+}
+
+#btn-read-first{
+
+padding-left:8px !important;
+padding-right:8px !important;
+padding-top:8px !important;
+padding-bottom:8px !important;
+font-size:11px;
+line-height:2.5em !important;
+}
+
+#manga-title h1 span{
+	background-color:rgba(76,21,119,0.78);
+}
+
+.wrap .body-wrap .c-top-second-sidebar{
+	background-color:#000000;
+}
+
+/* Link */
+.swiper-wrapper .wpcp-post-title a{
+	color:#ffffff !important;
+}
+
+/* Skip lazy */
+.swiper-wrapper a .skip-lazy{
+	 width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.site-logo img {
+    max-width: 300px !important;
+    height: auto !important;
+}
+.sidebar-hidden .font-heading{
+	border-bottom-style:none !important;
+}
+
+.c-top-second-sidebar .wp-block-wptelegram-widget-join-channel a{
+	color:#ffffff !important;
+	
+}
+
+/* Remove margem geral do layout */
+.site-content,
+.c-page-content,
+.container,
+.container-fluid {
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* Remove borda/espaço da listagem de mangás */
+.page-content-listing {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Ajusta o grid das capas */
+.page-content-listing .page-item-detail {
+    padding: 10px;
+}
+
+/* Remove espaços extras do Madara */
+.row {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+
+/*posição correta */
+body.home .page-item-detail .item-thumb {
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* ==============================
+   MOBILE – REMOVE ESPAÇOS ENTRE CAPAS
+============================== */
+@media (max-width: 768px) {
+
+    /* Grid mais compacto */
+    body.home .page-item-detail {
+        margin:  !important;
+        padding: 4px !important;
+    }
+
+    /* Remove espaçamento interno */
+    body.home .page-item-detail .item-thumb {
+        margin: 0 !im2portant;
+        padding: 0 !important;
+        border-radius: 6px;
+    }
+
+    body.home .row {
+        margin-left: -4px;
+        margin-right: -4px;
+    }
+
+    body.home .col-6,
+    body.home .col-4,
+    body.home .col-3 {
+        padding-left: 4px;
+        padding-right: 4px;
+    }
+
+    /* Ajusta o botão hover (mobile não tem hover) */
+    body.home .page-item-detail .item-thumb::before {
+        font-size: 15x;
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    body.home .page-item-detail {
+        padding: 2px !important;
+    }
+}
+
+
+.c-top-second-sidebar .wp-block-wptelegram-widget-join-channel a{
+	background-color:rgba(76,21,119,0.78);
+font-size:15px;
+	font-style:italic;
+}
+
+/* ===== MangaDex Style - WP-PageNavi ===== */
+
+.wp-pagenavi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+    font-family: inherit;
+}
+
+/* Todos os botões */
+.wp-pagenavi a,
+.wp-pagenavi span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 42px;
+    height: 42px;
+    padding: 0 14px;
+
+    background: #4c1577;
+    border: 1px solid #4c1577;
+    border-radius: 10px;
+
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+
+    text-decoration: none;
+    transition: all .2s ease;
+}
+
+/* Hover */
+.wp-pagenavi a:hover {
+    background: #27272a;
+    border-color: #fff;
+    color: #4c1577;
+}
+
+/* Página atual */
+.wp-pagenavi span.current {
+    background: #4c1577;
+    border-color: #fff;
+    color: #fff;
+}
+
+/* Página X de Y */
+.wp-pagenavi .pages {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-weight: 500;
+    padding-right: 10px;
+}
+
+/* Reticências */
+.wp-pagenavi .extend {
+    background: transparent;
+    border: none;
+    color: #4c1577;
+}
+
+/* Desabilitados */
+.wp-pagenavi span.previouspostslink,
+.wp-pagenavi span.nextpostslink {
+    opacity: .4;
+    cursor: default;
+}
+
+.wp-pagenavi .pages{
+    display:none;
+}
+
+
+.sidebar-hidden .main-col-inner .c-blog-listing .c-blog__inner .c-blog__content .col-md-12 .wp-pagenavi .current{
+	color:#ffffff !important;
+}
+
+/* Page */
+.c-blog-listing .wp-pagenavi .page{
+	color:#ffffff;
+	
+}
+
+
+.item-thumb {
+    position: relative;
+}
+
+.item-thumb {
+    position: relative;
+}
+
+.selo-classificacao {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 4px;
+    z-index: 10;
+}
+</style>
+					<script type="application/ld+json">
+						{
+							"@context": "http://schema.org",
+							"@type": "Article",
+							"mainEntityOfPage": {
+								"@type": "WebPage",
+								"@id": "https://google.com/article"
+							},
+							"headline": "Meu Namorado Perfeito",
+							"image": {
+								"@type": "ImageObject",
+								"url": "https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689.jpg",
+								"height": 391,
+								"width": 696							},
+							"datePublished": "2025-04-14 01:39:14",
+							"dateModified": "2025-06-29 02:49:21",
+							"author": {
+								"@type": "Person",
+								"name": "Sailor Mangas"
+							},
+							"publisher": {
+								"@type": "Organization",
+								"name": "Mr Yaoi 🎩🍆",
+								"logo": {
+									"@type": "ImageObject",
+									"url": "https://mrtenzus.com/wp-content/uploads/2025/03/AddText_03-30-11.19.06.png"
+								}
+							},
+							"description": "Ahn Cha-woo, o maior colecionador de “parceiros de merda”. Dessa vez, Cha-woo terminou com seu último namorado em menos de seis meses porque ele o traiu. Por qu"
+						}
+					</script>
+				<meta property="og:type" content="article"/>
+<meta property="og:image" content="https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689.jpg"/>
+<meta property="og:site_name" content="Mr Yaoi 🎩🍆"/>
+<meta property="fb:app_id" content="" />
+<meta property="og:title" content="Meu Namorado Perfeito"/>
+<meta property="og:url" content="https://mrtenzus.com/manga/meu-namorado-perfeito/"/>
+<meta property="og:description" content="Ahn Cha-woo, o maior colecionador de “parceiros de merda”. Dessa vez, Cha-woo terminou com seu último namorado em menos de seis meses porque ele o traiu. Por qu"/>
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:site" content="@Mr Yaoi 🎩🍆" />
+<meta name="twitter:title" content="Meu Namorado Perfeito" />
+<meta name="twitter:description" content="Ahn Cha-woo, o maior colecionador de “parceiros de merda”. Dessa vez, Cha-woo terminou com seu último namorado em menos de seis meses porque ele o traiu. Por qu" />
+<meta name="twitter:url" content="https://mrtenzus.com/manga/meu-namorado-perfeito/" />
+<meta name="twitter:image" content="https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689.jpg" />
+<meta name="description" content="Ahn Cha-woo, o maior colecionador de “parceiros de merda”. Dessa vez, Cha-woo terminou com seu último namorado em menos de seis meses porque ele o traiu. Por qu" /><meta name="generator" content="Powered by Madara - um poderoso tema multiuso de Madara" />
+<style id="yellow-pencil">
+/*
+	The following CSS codes are created by the YellowPencil plugin.
+	https://yellowpencil.waspthemes.com/
+*/
+.site-header .c-header__top .main-navigation{background-color:#020202;background-image:none;}.body-wrap .site-header .c-sub-header-nav{background-color:#020202;border-style:none;}.body-wrap .content-area{background-color:#000000;}.list-inline li a{color:#ffffff !important;}.c-modal_item .c-user_item span{color:#ffffff !important;}.wrap .body-wrap .site-footer{background-color:#020202;}.bottom-footer .copyright p{color:#ffffff;}.chapter-item .font-meta .btn-link{color:#ffffff !important;text-transform:uppercase;}.body-wrap .c-search-header__wrapper{background-color:#020202;background-image:none !important;background-color:#020202;background-image:none !important;}#navigation-ajax{background-color:rgba(76,21,119,0.72);border-top-left-radius:25px;border-top-right-radius:25px;border-bottom-left-radius:25px;border-bottom-right-radius:25px;width:100% !important;}.wrap .body-wrap .site-content{background-color:#000000;}.c-top-second-sidebar .widget h1{font-size:18px;}.site-logo img{max-width: 300px !important;height: auto !important;}#loop-content h3 a{color:#ffffff;font-size:14px;}.wrap .body-wrap .c-top-second-sidebar{width:100% !important;}#wpcpro-wrapper-232 a .skip-lazy{width:100% !important;}#wpcpro-wrapper-232 div .wpcp-carousel-section{width:1100px;width:100% !important;}
+</style><link rel='stylesheet' id='wpmi-frontend-css' href='https://mrtenzus.com/wp-content/plugins/wp-menu-icons/build/frontend/css/style.css?ver=3.4.4' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='https://mrtenzus.com/wp-includes/css/dashicons.min.css?ver=7.0.7' media='all' />
+
+<script data-cfasync="false" src="//dcbbwymp1bhlf.cloudfront.net/?wbbcd=1727243"></script><script async src="https://js.wpadmngr.com/static/adManager.js" data-admpid="469761"></script></head>
+
+<body class="wp-singular wp-manga-template-default single single-wp-manga postid-436 wp-embed-responsive wp-theme-madara wp-child-theme-madara-child-mk wp-manga-page manga-page non-logged-in unselectable page header-style-1 sticky-enabled sticky-style-1 text-ui-light sticky-for-mobile">
+	<!-- Anuncios inicio -->
+
+	<!--Anuncios fim-->
+
+
+
+<div class="wrap">
+    <div class="body-wrap">
+		        <header class="site-header">
+            <div class="c-header__top">                
+                <div class="main-navigation style-1 ">
+                    <div class="container ">
+                        <div class="row">
+                            <div class="col-md-12">
+                                <div class="main-navigation_wrap">
+                                    <div class="wrap_branding">
+                                        <a class="logo" href="https://mrtenzus.com/" title="Mr Yaoi 🎩🍆">
+											                                            <img class="img-responsive" src="https://mrtenzus.com/wp-content/uploads/2025/03/AddText_03-30-11.19.06.png"  alt="Mr Yaoi 🎩🍆"/>
+                                        </a>
+                                    </div>
+
+									    <div id="search-sidebar">
+		
+		<form class="manga-search-form search-form ajax" id="blog-post-search" action="https://mrtenzus.com/" method="get">
+			<input class="manga-search-field" type="text" placeholder="Search..." name="s" value="">			
+			<button type="submit" class="btn-search"><i class="icon ion-ios-search"></i></button>
+			<div class="loader-inner line-scale">
+				<div></div>
+				<div></div>
+				<div></div>
+				<div></div>
+				<div></div>
+			</div>
+			<input type="hidden" name="post_type" value="wp-manga"> 
+		</form>
+    </div>
+    <div class="c-togle__menu">
+        <button type="button" class="menu_icon__open">
+            <span></span> <span></span> <span></span>
+        </button>
+    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+			
+<div class="mobile-menu menu-collapse off-canvas">
+    <div class="close-nav">
+        <button class="menu_icon__close">
+            <span></span> <span></span>
+        </button>
+    </div>
+
+	
+    <nav class="off-menu">
+		<ul id="menu-celular" class="nav navbar-nav main-navbar"><li id="nav-menu-item-73" class="main-menu-item menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page menu-item-home"><a href="https://mrtenzus.com/" class="menu-link  main-menu-link">Início </a></li>
+<li id="nav-menu-item-75" class="main-menu-item menu-item-depth-0 menu-item menu-item-type-custom menu-item-object-custom"><a href="https://t.me/mryaoiF" class="menu-link  main-menu-link">Telegram </a></li>
+<li id="nav-menu-item-268" class="main-menu-item menu-item-depth-0 menu-item menu-item-type-taxonomy menu-item-object-wp-manga-genre"><a href="https://mrtenzus.com/manga-genre/finalizado/" class="menu-link  main-menu-link">Obras Finalizadas </a></li>
+<li id="nav-menu-item-4357" class="main-menu-item menu-item-depth-0 menu-item menu-item-type-custom menu-item-object-custom"><a href="https://mrtenzus.com/wp-admin/edit.php?post_type=wp-manga" class="menu-link  main-menu-link">Login Hospedagem </a></li>
+<li id="nav-menu-item-4358" class="main-menu-item menu-item-depth-0 menu-item menu-item-type-custom menu-item-object-custom"><a href="https://forms.gle/SDQtivym2KKeVZwH6" class="menu-link  main-menu-link">Recrutamento </a></li>
+<li id="nav-menu-item-4359" class="main-menu-item menu-item-depth-0 menu-item menu-item-type-custom menu-item-object-custom"><a href="https://livepix.gg/mrtenzus" class="menu-link  main-menu-link">Apoie a scan </a></li>
+</ul>    </nav>
+	
+	<div class="center"></div>
+</div>
+				<div class="c-sub-header-nav with-border  ">
+		<div class="container ">
+			<div class="c-sub-nav_wrap">
+				<div class="sub-nav_content">
+					
+										
+											<ul class="sub-nav_list list-inline second-menu">
+							<li><a href="https://mrtenzus.com/">Casa</a></li>
+						</ul>
+									</div>
+
+							</div>
+
+					</div>
+	</div>
+        </header>
+
+		
+			
+			
+				        <div class="site-content">
+        
+
+<div class="post-436 wp-manga type-wp-manga status-publish has-post-thumbnail hentry wp-manga-tag-sailor-mangas wp-manga-release-168 wp-manga-author-waldo wp-manga-artist-waldo wp-manga-genre-bdsm wp-manga-genre-drama wp-manga-genre-hospedagem wp-manga-genre-romance wp-manga-genre-smut wp-manga-genre-yaoi">
+<div id="manga-header" style="background-image: linear-gradient(
+          rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689.jpg);background-repeat: no-repeat;   background-position: 50% 35%;    background-size: cover;">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-12">
+				<div id="manga-title">
+					<h1>
+						<span class="manga-title-badges custom sailor-mangas">Sailor Mangas</span>						Meu Namorado Perfeito					</h1>
+				</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="c-page-content style-1">
+    <div class="content-area">
+        <div class="container">
+            <div class="row ">
+                <div class="main-col col-md-12 col-sm-12 sidebar-hidden">
+                    <!-- container & no-sidebar-->
+                    <div class="main-col-inner">
+                        <div class="c-page">
+                            <!-- <div class="c-page__inner"> -->
+                            <div class="c-page__content">
+								
+        <div class="c-breadcrumb-wrapper" >
+
+			
+                        <div class="c-breadcrumb">
+                            <ol class="breadcrumb">
+                                <li>
+                                    <a href="https://mrtenzus.com/">
+										Casa                                    </a>
+                                </li>
+																
+								                                            <li>
+                                                <a href="https://mrtenzus.com/manga-genre/bdsm/">
+													BDSM                                                </a>
+                                            </li>
+										
+								                                    <li>
+                                        <a href="https://mrtenzus.com/manga/meu-namorado-perfeito/">
+											Meu Namorado Perfeito                                        </a>
+                                    </li>
+								
+								
+                            </ol>
+                        </div>
+
+																		        </div>
+
+									
+								<div class="profile-manga">
+									<div class="tab-summary ">
+										    <div class="summary_image">
+        <a href="https://mrtenzus.com/manga/meu-namorado-perfeito/">
+            <img width="250" height="343"  src="https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689.jpg 1074w, https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689-219x300.jpg 219w, https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689-746x1024.jpg 746w, https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689-768x1054.jpg 768w, https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689-110x150.jpg 110w" sizes="(max-width: 250px) 100vw, 250px" class="img-responsive" style=""  alt="12101b95c8d6e1245fd02f1e4cc1875095242689"/>        </a>
+		
+				
+			<div class="post-rating">
+				<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div><div class="user-rating allow_vote"><i class="ion-ios-star-outline ratings_stars"></i><i class="ion-ios-star-outline ratings_stars"></i><i class="ion-ios-star-outline ratings_stars"></i><i class="ion-ios-star-outline ratings_stars"></i><i class="ion-ios-star-outline ratings_stars"></i><span class="score font-meta total_votes">Your Rating</span></div><input type="hidden" class="rating-post-id" value="436">			</div>
+
+				
+		
+<div id="init-links" class="nav-links">
+				<a href="#" id="btn-read-last" class="c-btn c-btn_style-1">
+			Leia Primeiro</a>
+			<a href="#" id="btn-read-first" class="c-btn c-btn_style-1">Leia Por Último</a>
+			</div>
+
+    </div>
+<div class="summary_content_wrap">
+    <div class="summary_content">
+        <div class="post-content">
+            <div class="loader-inner ball-pulse">
+    <div></div>
+    <div></div>
+    <div></div>
+</div>            
+            
+<div class="post-content_item">
+	<div class="summary-heading">
+		<h5>Rating</h5>
+	</div>	
+	<div class="summary-content vote-details" vocab="https://schema.org/" typeof="AggregateRating">
+		<span property="itemReviewed" typeof="Book"><span class="rate-title" property="name" title="Meu Namorado Perfeito">Meu Namorado Perfeito</span></span><span> <span> Average <span property="ratingValue" id="averagerate"> 5</span> / <span property="bestRating">5</span> </span> </span> out of <span property="ratingCount" id="countrate">3</span>	</div>	
+</div>
+	 <div class="post-content_item">
+	<div class="summary-heading">
+		<h5>
+			Rank		</h5>
+	</div>
+	<div class="summary-content">
+		 1st, it has 105.5K views	</div>
+</div>
+<div class="post-content_item">
+	<div class="summary-heading">
+		<h5>
+			Alternativa		</h5>
+	</div>
+	<div class="summary-content">
+		내 완벽한 남자친구	</div>
+</div>
+
+<div class="post-content_item">
+	<div class="summary-heading">
+		<h5>
+			Autor(es)		</h5>
+	</div>
+	<div class="summary-content">
+		<div class="author-content">
+			<a href="https://mrtenzus.com/manga-author/waldo/" rel="tag">Waldo</a>		</div>
+	</div>
+</div>
+<div class="post-content_item">
+	<div class="summary-heading">
+		<h5>
+			Artista (s)		</h5>
+	</div>
+	<div class="summary-content">
+		<div class="artist-content">
+			<a href="https://mrtenzus.com/manga-artist/waldo/" rel="tag">Waldo</a>		</div>
+	</div>
+</div>
+
+<div class="post-content_item">
+	<div class="summary-heading">
+		<h5>
+			Gênero (s)		</h5>
+	</div>
+	<div class="summary-content">
+		<div class="genres-content">
+			<a href="https://mrtenzus.com/manga-genre/bdsm/" rel="tag">BDSM</a>, <a href="https://mrtenzus.com/manga-genre/drama/" rel="tag">Drama</a>, <a href="https://mrtenzus.com/manga-genre/hospedagem/" rel="tag">Hospedagem</a>, <a href="https://mrtenzus.com/manga-genre/romance/" rel="tag">Romance</a>, <a href="https://mrtenzus.com/manga-genre/smut/" rel="tag">Smut</a>, <a href="https://mrtenzus.com/manga-genre/yaoi/" rel="tag">Yaoi</a>		</div>
+	</div>
+</div>
+
+<div class="post-content_item">
+	<div class="summary-heading">
+		<h5>
+			Tipo		</h5>
+	</div>
+	<div class="summary-content">
+		Manhwa	</div>
+</div>
+            
+            			
+				 
+	 <div class="post-content_item">
+	<div class="summary-heading">
+		<h5>
+			LANÇAMENTO		</h5>
+	</div>
+	<div class="summary-content">
+		<a href="https://mrtenzus.com/manga-release/2025/" rel="tag">2025</a>	</div>
+</div>
+<div class="post-content_item">
+	<div class="summary-heading">
+		<h5>
+			Status		</h5>
+	</div>
+	<div class="summary-content">
+		Em curso	</div>
+</div><div class="manga-action post-content_item">	
+		<div class="summary-heading">
+		<h5>
+			Comentários		</h5>
+	</div>
+	<div class="summary-content">	
+		<div class="count-comment">
+			<div class="action_icon">
+				<a href="#manga-discussion"><i class="icon ion-md-chatbubbles"></i></a>
+			</div>
+			<div class="action_detail">
+									<span>8 Comentários</span>
+							</div>
+		</div>
+	</div>
+			</div>			
+			
+				<div class="post-content_item">
+					<h5>
+						Sumário					</h5>
+					<div>
+						<div class="wp-block-wptelegram-widget-join-channel aligncenter">
+	<a href="https://t.me/mryaoif" class="components-button join-link is-large has-text has-icon" target="_blank" rel="noopener noreferrer">
+		<svg width="19px" height="16px" viewBox="0 0 19 16" role="img" aria-hidden="true" focusable="false">
+			<g>
+				<path d="M0.465,6.638 L17.511,0.073 C18.078,-0.145 18.714,0.137 18.932,0.704 C19.009,0.903 19.026,1.121 18.981,1.33 L16.042,15.001 C15.896,15.679 15.228,16.111 14.549,15.965 C14.375,15.928 14.211,15.854 14.068,15.748 L8.223,11.443 C7.874,11.185 7.799,10.694 8.057,10.345 C8.082,10.311 8.109,10.279 8.139,10.249 L14.191,4.322 C14.315,4.201 14.317,4.002 14.195,3.878 C14.091,3.771 13.926,3.753 13.8,3.834 L5.602,9.138 C5.112,9.456 4.502,9.528 3.952,9.333 L0.486,8.112 C0.077,7.967 -0.138,7.519 0.007,7.11 C0.083,6.893 0.25,6.721 0.465,6.638 Z" ></path>
+			</g>
+		</svg>
+		FIQUE POR DENTRO DAS NOVIDADES	</a>
+</div>
+<p>Ahn Cha-woo, o maior colecionador de “parceiros de merda”. Dessa vez, Cha-woo terminou com seu último namorado em menos de seis meses porque ele o traiu. Por que nenhum de seus relacionamentos dá certo? Será que é ganância querer um namorado legal, bonito, em forma e com um pau grande? Cha-woo se sente infeliz com sua vida.</p>
+<p>&nbsp;</p>
+<p>“Ah, deixa pra lá, vou simplesmente esquecer os namoros.”</p>
+<p>&nbsp;</p>
+<p>Nesse momento de desespero, a atenção de Cha-woo é atraída por Nam Do-ha, um cara novo que é bonito, atlético e&#8230; você sabe o quê! Tudo bem, mas ele provavelmente é um heterossexual popular, então, sim&#8230; Cha-woo ia descartar rapidamente sua atração por Do-ha, mas&#8230;?</p>
+<p>“Uau! É mesmo? Você pode me pagar o almoço amanhã?”</p>
+<p>Será que ele está mordendo mais do que pode mastigar? Talvez, apenas talvez, desta vez seja diferente?!</p>
+<div id="comments" class="comments comments-area">
+	
+			<script async src="https://comments.app/js/widget.js?3" data-comments-app-website="Gw0Q0egE" data-limit="5" data-color="4C1577" data-dislikes="1" data-outlined="1" data-dark="1" data-page-id ></script>
+
+	</div>
+					</div>
+				</div>
+
+			            
+        </div>        
+        
+    </div>
+</div>									</div>
+								</div>
+								
+								<ul id="manga-content-navs" class="nav nav-tabs">
+								  <li class="nav-item">
+									<a class="nav-link active" data-toggle="tab"  aria-current="page" href="#tab-chapter-listing">
+										CAPÍTULOS									</a>
+								  </li>
+								  <li class="nav-item">
+									<a class="nav-link"  data-toggle="tab"  href="#tab-manga-discussion">
+										MANGA DISCUSSION									</a>
+								  </li>
+								</ul>
+								<div class="tab-content" id="manga-content-tabs">
+								  <div class="tab-pane fade show active" id="tab-chapter-listing" role="tabpanel" aria-labelledby="home-tab">
+											<div id="manga-chapters-holder" data-id="436"><i class="fas fa-spinner fa-spin fa-3x"></i></div>
+										  </div>
+								  <div class="tab-pane fade" id="tab-manga-discussion" role="tabpanel" aria-labelledby="profile-tab">
+									<!-- comments-area -->
+									
+									            <div id="manga-discussion" class="c-blog__heading style-2 font-heading">
+                <i class="ion-ios-star"></i>
+                <h4> COMENTÁRIOS </h4>
+
+				                    <div class="comment-selection-wrapper">
+                        <select class="comment-selection" name="">
+                            <option value="local">Local</option>
+                            <option value="disqus">Disqus</option>
+                        </select>
+                    </div>
+
+                    <script type="text/javascript">
+						jQuery(function ($) {
+							$('.comment-selection').on('change', function (e) {
+								e.preventDefault();
+								if ($(this).val() == 'disqus') {
+									$('#manga-discussion-local').hide();
+									$('#manga-discussion-disqus').show();
+								} else {
+									$('#manga-discussion-local').show();
+									$('#manga-discussion-disqus').hide();
+								}
+							});
+						});
+                    </script>
+				            </div>
+			            <div  class="manga-discussion wrapper">
+				                    <div id="manga-discussion-local">
+						<div id="comments" class="comments comments-area">
+	
+			<script async src="https://comments.app/js/widget.js?3" data-comments-app-website="Gw0Q0egE" data-limit="5" data-color="4C1577" data-dislikes="1" data-outlined="1" data-dark="1" data-page-id ></script>
+
+	</div>
+                    </div>
+                    <div id="manga-discussion-disqus" style="display:none;">
+						                    </div>
+				            </div>
+
+																		<!-- END comments-area -->
+								  </div>
+								</div>
+                            </div>
+                            <!-- </div> -->
+                        </div>
+												
+                                    <div class="wp-manga-tags-wrapper">
+                <div class="wp-manga-tags">
+                    <h5>Tags: </h5>
+                    <div class="wp-manga-tags-list">
+						                            <a href="https://mrtenzus.com/manga-tag/sailor-mangas/" class="">Sailor Mangas</a>						                    </div>
+                </div>
+            </div>
+			
+                    </div>
+                </div>
+
+				
+            </div>
+        </div>
+    </div>
+</div>
+
+	
+	<div id="comments" class="comments comments-area">
+	
+			<script async src="https://comments.app/js/widget.js?3" data-comments-app-website="Gw0Q0egE" data-limit="5" data-color="4C1577" data-dislikes="1" data-outlined="1" data-dark="1" data-page-id ></script>
+
+	</div>
+</div>
+        </div><!-- <div class="site-content"> -->
+
+		
+			
+		
+        <footer class="site-footer">
+
+			
+						
+			
+            <div class="bottom-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+
+							<div class="nav-footer"><ul class="list-inline font-nav"><li id="menu-item-244" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-244"><a href="https://forms.gle/cs8cZyEaBXHGA4vR6">FAÇA PARTE DA NOSSA EQUIPE</a></li>
+</ul></div>
+                            <div class="copyright">
+								<p>Mr Yaoi Fansub  2021 - 2026</p>                            </div>
+                            
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+
+        </footer>
+		
+		
+        </div> <!-- class="wrap" --></div> <!-- class="body-wrap" -->
+
+	
+
+<!-- POPUP +18 MR YAOI -->
+<div id="age-popup" class="age-overlay">
+
+    <div class="age-box">
+
+        <div class="age-icon">
+            🔞
+        </div>
+
+        <h2>ATENÇÃO</h2>
+
+        <p>
+            Este site contém conteúdo para maiores de 18 anos. Ao entrar, você confirma que possui idade igual ou superior
+    a 18 anos e está ciente do conteúdo do site.
+        </p>
+
+        <div class="age-buttons">
+
+            <button id="age-enter">
+                Estou ciente - Entrar
+            </button>
+
+            <button id="age-exit">
+                Sair
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+    let confirmado = localStorage.getItem("mryaoi_age_confirmed");
+
+    if(confirmado === "yes"){
+        document.getElementById("age-popup").style.display="none";
+    }
+
+
+    document.getElementById("age-enter").onclick=function(){
+
+        localStorage.setItem(
+            "mryaoi_age_confirmed",
+            "yes"
+        );
+
+        document.getElementById("age-popup").style.display="none";
+
+    };
+
+
+    document.getElementById("age-exit").onclick=function(){
+
+        window.location.href="https://www.google.com";
+
+    };
+
+
+});
+</script>
+
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/madara-child-mk/*","/wp-content/themes/madara/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+
+<!-- Modal -->
+<script type="text/javascript">
+    (function () {
+        function randStr(e,t){for(var n="",r=t||"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",o=0;o<e;o++)n+=r.charAt(Math.floor(Math.random()*r.length));return n}function generateContent(){return void 0===generateContent.val&&(generateContent.val=" \ndocument.dispatchEvent("+randStr(4*Math.random()+3)+");"),generateContent.val}try{Object.defineProperty(document.currentScript,"innerHTML",{get:generateContent}),Object.defineProperty(document.currentScript,"textContent",{get:generateContent})}catch(e){}var myEl={el:null};try{var event=new CustomEvent("getexoloader",{detail:myEl})}catch(e){(event=document.createEvent("CustomEvent")).initCustomEvent("getexoloader",!1,!1,myEl)}window.document.dispatchEvent(event);var ExoLoader=myEl.el;
+        var serveParams = {"script_url":"/sweet-cell-110c/"};
+        ExoLoader.serve(serveParams);
+    })();
+</script>
+	<div id="wpcp-error-message" class="msgmsg-box-wpcp hideme"><span>erro: </span>Proibido baixar imagens⚠️</div>
+	<script>
+		var timeout_result;
+
+		function show_wpcp_message(smessage) {
+			if (smessage !== "") {
+				var smessage_text = '<span>Alerta: </span>' + smessage;
+				document.getElementById("wpcp-error-message").innerHTML = smessage_text;
+				document.getElementById("wpcp-error-message").className = "msgmsg-box-wpcp warning-wpcp showme";
+				clearTimeout(timeout_result);
+				timeout_result = setTimeout(hide_message, 3000);
+			}
+		}
+
+		function hide_message() {
+			document.getElementById("wpcp-error-message").className = "msgmsg-box-wpcp warning-wpcp hideme";
+		}
+	</script>
+				<style>
+				@media print {
+					body * {
+						display: none !important;
+					}
+
+					body:after {
+						content: "Proibido baixar imagens⚠️";
+					}
+				}
+			</style>
+		<style type="text/css">
+		#wpcp-error-message {
+			direction: ltr;
+			text-align: center;
+			transition: opacity 900ms ease 0s;
+			z-index: 99999999;
+		}
+
+		.hideme {
+			opacity: 0;
+			visibility: hidden;
+		}
+
+		.showme {
+			opacity: 1;
+			visibility: visible;
+		}
+
+		.msgmsg-box-wpcp {
+			border: 1px solid #f5aca6;
+			border-radius: 10px;
+			color: #555;
+			font-family: Tahoma;
+			font-size: 11px;
+			margin: 10px;
+			padding: 10px 36px;
+			position: fixed;
+			width: 255px;
+			top: 50%;
+			left: 50%;
+			margin-top: -10px;
+			margin-left: -130px;
+			-webkit-box-shadow: 0px 0px 34px 2px rgba(242, 191, 191, 1);
+			-moz-box-shadow: 0px 0px 34px 2px rgba(242, 191, 191, 1);
+			box-shadow: 0px 0px 34px 2px rgba(242, 191, 191, 1);
+		}
+
+		.msgmsg-box-wpcp span {
+			font-weight: bold;
+			text-transform: uppercase;
+		}
+
+		.warning-wpcp {
+			background: #ffecec url('https://mrtenzus.com/wp-content/plugins/wp-content-copy-protector/images/warning.png') no-repeat 10px 50%;
+		}
+	</style>
+<script id="wp-manga-single-js-js-extra">
+var wpMangaSingle = {"ajax_url":"https://mrtenzus.com/wp-admin/admin-ajax.php","home_url":"https://mrtenzus.com"};
+//# sourceURL=wp-manga-single-js-js-extra
+</script>
+<script id="wp-manga-single-js-js" src="https://mrtenzus.com/wp-content/plugins/madara-core/assets/js/manga-single.js?ver=7.0.7"></script>
+<script id="wptelegram_widget-public-js" src="https://mrtenzus.com/wp-content/plugins/wptelegram-widget/assets/build/dist/public-BuaRxp9K.js" type="module"></script>
+<script async data-wp-strategy="async" fetchpriority="low" id="comment-reply-js" src="https://mrtenzus.com/wp-includes/js/comment-reply.min.js?ver=7.0.7"></script>
+<script id="madara-core-js" src="https://mrtenzus.com/wp-content/themes/madara/js/core.js?ver=7.0.7"></script>
+<script id="smoothscroll-js" src="https://mrtenzus.com/wp-content/themes/madara/js/smoothscroll.js?ver=1.4.10"></script>
+<script id="bootstrap-js" src="https://mrtenzus.com/wp-content/themes/madara/js/bootstrap.min.js?ver=4.6.0"></script>
+<script id="shuffle-js" src="https://mrtenzus.com/wp-content/themes/madara/js/shuffle.min.js?ver=5.3.0"></script>
+<script id="imagesloaded-js" src="https://mrtenzus.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0"></script>
+<script id="aos-js" src="https://mrtenzus.com/wp-content/themes/madara/js/aos.js?ver=7.0.7"></script>
+<script id="madara-js-js-extra">
+var madara = {"ajaxurl":"https://mrtenzus.com/wp-admin/admin-ajax.php","query_vars":{"page":0,"manga-core":"meu-namorado-perfeito","post_type":"wp-manga","name":"meu-namorado-perfeito","error":"","m":"","p":0,"post_parent":"","subpost":"","subpost_id":"","attachment":"","attachment_id":0,"pagename":"","page_id":0,"second":"","minute":"","hour":"","day":0,"monthnum":0,"year":0,"w":0,"category_name":"","tag":"","cat":"","tag_id":"","author":"","author_name":"","feed":"","tb":"","paged":0,"meta_key":"","meta_value":"","preview":"","s":"","sentence":"","title":"","fields":"all","menu_order":"","embed":"","category__in":[],"category__not_in":[],"category__and":[],"post__in":[],"post__not_in":[],"post_name__in":[],"tag__in":[],"tag__not_in":[],"tag__and":[],"tag_slug__in":[],"tag_slug__and":[],"post_parent__in":[],"post_parent__not_in":[],"author__in":[],"author__not_in":[],"search_columns":[],"ignore_sticky_posts":false,"suppress_filters":false,"cache_results":true,"update_post_term_cache":true,"update_menu_item_cache":false,"lazy_load_term_meta":true,"update_post_meta_cache":true,"posts_per_page":16,"nopaging":false,"comments_per_page":"15","no_found_rows":false,"order":"DESC"},"current_url":"https://mrtenzus.com/manga/meu-namorado-perfeito"};
+var single_manga_show_more = {"show_more":"Show more  ","show_less":"Show less  "};
+//# sourceURL=madara-js-js-extra
+</script>
+<script id="madara-js-js" src="https://mrtenzus.com/wp-content/themes/madara/js/template.js?ver=1.7.3"></script>
+<script id="madara-ajax-js" src="https://mrtenzus.com/wp-content/themes/madara/js/ajax.js?ver=7.0.7"></script>
+<script id="wp-statistics-tracker-js-extra">
+var WP_Statistics_Tracker_Object = {"requestUrl":"https://mrtenzus.com/wp-json/wp-statistics/v2","ajaxUrl":"https://mrtenzus.com/wp-admin/admin-ajax.php","hitParams":{"wp_statistics_hit":1,"source_type":"post_type_wp-manga","source_id":436,"search_query":"","signature":"527358ddd98c9975183cd4219dcb7f0e","endpoint":"hit"},"option":{"dntEnabled":false,"bypassAdBlockers":false,"consentIntegration":{"name":null,"status":[]},"isPreview":false,"userOnline":false,"isWpConsentApiActive":false},"isLegacyEventLoaded":"","customEventAjaxUrl":"https://mrtenzus.com/wp-admin/admin-ajax.php?action=wp_statistics_custom_event&nonce=4581507fbc","onlineParams":{"wp_statistics_hit":1,"source_type":"post_type_wp-manga","source_id":436,"search_query":"","signature":"527358ddd98c9975183cd4219dcb7f0e","action":"wp_statistics_online_check"},"jsCheckTime":"60000"};
+//# sourceURL=wp-statistics-tracker-js-extra
+</script>
+<script id="wp-statistics-tracker-js" src="https://mrtenzus.com/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.16.15"></script>
+<script id="wp-manga-login-ajax-js-extra">
+var wpMangaLogin = {"admin_ajax":"https://mrtenzus.com/wp-admin/admin-ajax.php","home_url":"https://mrtenzus.com","nonce":"c0ee56ef9d","messages":{"please_enter_username":"Digite o nome de usu\u00e1rio","please_enter_password":"Digite a senha","invalid_username_or_password":"Nome de usu\u00e1rio ou senha inv\u00e1lidos","server_error":"Erro No Servidor!","username_or_email_cannot_be_empty":"Nome de usu\u00e1rio ou E-mail n\u00e3o podem estar vazios","please_fill_all_fields":"Preencha todos os campos de senha.","password_cannot_less_than_12":"Senha n\u00e3o pode ter menos de 12 caracteres","password_doesnot_match":"Senha n\u00e3o corresponde. Por favor, tente novamente.","username_cannot_empty":"Username n\u00e3o pode estar vazio","email_cannot_empty":"E-mail n\u00e3o pode estar vazio","password_cannot_empty":"A senha n\u00e3o pode estar vazia"}};
+//# sourceURL=wp-manga-login-ajax-js-extra
+</script>
+<script id="wp-manga-login-ajax-js" src="https://mrtenzus.com/wp-content/plugins/madara-core/assets/js/login.js?ver=1.7.2"></script>
+<script id="wp-manga-slick-js-js" src="https://mrtenzus.com/wp-content/plugins/madara-core/assets/slick/slick.min.js?ver=7.0.7"></script>
+<script id="jquery-ui-core-js" src="https://mrtenzus.com/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3"></script>
+<script id="jquery-ui-menu-js" src="https://mrtenzus.com/wp-includes/js/jquery/ui/menu.min.js?ver=1.13.3"></script>
+<script id="wp-dom-ready-js" src="https://mrtenzus.com/wp-includes/js/dist/dom-ready.min.js?ver=a06281ae5cf5500e9317"></script>
+<script id="wp-hooks-js" src="https://mrtenzus.com/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d"></script>
+<script id="wp-i18n-js" src="https://mrtenzus.com/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="wp-a11y-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "default", {"translation-revision-date":"2026-07-20 11:08:15+0000","generator":"GlotPress\/4.0.3","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n > 1;","lang":"pt_BR"},"Notifications":["Notifica\u00e7\u00f5es"]}},"comment":{"reference":"wp-includes\/js\/dist\/a11y.js"}} );
+//# sourceURL=wp-a11y-js-translations
+</script>
+<script id="wp-a11y-js" src="https://mrtenzus.com/wp-includes/js/dist/a11y.min.js?ver=af934e5259bc51b8718e"></script>
+<script id="jquery-ui-autocomplete-js" src="https://mrtenzus.com/wp-includes/js/jquery/ui/autocomplete.min.js?ver=1.13.3"></script>
+<script id="wp-manga-js-extra">
+var manga = {"ajax_url":"https://mrtenzus.com/wp-admin/admin-ajax.php","home_url":"https://mrtenzus.com","base_url":"https://mrtenzus.com/manga/meu-namorado-perfeito/","manga_paged_var":"manga-paged","enable_manga_view":"1","manga_id":"436"};
+//# sourceURL=wp-manga-js-extra
+</script>
+<script id="wp-manga-js" src="https://mrtenzus.com/wp-content/plugins/madara-core/assets/js/script.js?ver=1.7.1"></script>
+<script id="slick-js" src="https://mrtenzus.com/wp-content/themes/madara/js/slick/slick.min.js?ver=1.9.0"></script>
+<script id="ct-shortcode-js-js" src="https://mrtenzus.com/wp-content/plugins/madara-shortcodes/shortcodes/js/ct-shortcodes.js?ver=1.5.2.1"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://mrtenzus.com/wp-includes/js/wp-emoji-release.min.js?ver=7.0.7"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://mrtenzus.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+<script type='text/javascript'>
+addEventHandler = function (element, eventName, eventHandler) {
+    if (element.attachEvent) {
+        element.attachEvent("on" + eventName, eventHandler)
+    } else if (element.addEventListener) {
+        element.addEventListener(eventName, eventHandler, false)
+    } else {
+        var oldEvent = element["on" + eventName];
+        element["on" + eventName] = function () {
+            if (oldEvent) {
+                oldEvent()
+            }
+            eventHandler();
+            return true
+        }
+    }
+};
+getName = function (arr) {
+    var ret = '';
+    //for (var i = 0; i < arr.length; i++) {
+    //    ret += String.fromCharCode(arr[i])
+    //}a
+    return arr
+};
+Cookie = function (cookiename) {
+    var name = cookiename;
+    this.create = function (value, domainName, days) {
+        if (days) {
+            var date = new Date();
+            date.setTime(date.getTime() + (days * 24 * 60 * 60 * 9));
+            var expires = "; expires=" + date.toGMTString();
+            var domain = "; domain=" + domainName
+        } else {
+            var expires = ""
+        }
+        document.cookie = name + "=" + value + expires + domain + "; path=/"
+    };
+    this.read = function () {
+        var nameEQ = name + "=";
+        var ca = document.cookie.split(';');
+        for (var i = 0; i < ca.length; i++) {
+            var c = ca[i];
+            while (c.charAt(0) == ' ') {
+                c = c.substring(1, c.length)
+            }
+            if (c.indexOf(nameEQ) == 0) {
+                return c.substring(nameEQ.length, c.length)
+            }
+        }
+        return null
+    };
+    this.erase = function () {
+        this.create(name, "", -1)
+    }
+};
+var arrU = 'ero speed';
+var arrJ = 'ero speed';
+var windowName = 'propaganda';
+var urlPublicidade = "(?:" + getName(arrU) + "|" + getName(arrJ) + "" + getName(arrU) + ")";
+var urlDC = 'https://www.pontogay.com/?utm_source=mihajs&utm_medium=mihajs&ref=mihajs';
+var urlDU = urlDC;
+var jaClicou = false;
+var wProps;
+var wOpen;
+var excludes = [];
+var u = "n.u.l.l";
+var cookieName = "dcPopunder";
+var cookie;
+var vlrCookie;
+var cookieDuration = 24 / 24;
+
+function initPopunder(codContrato, urlExc, modo) {
+    cookie = new Cookie(cookieName);
+    vlrCookie = cookie.read();
+    if (vlrCookie == null) {
+        if (codContrato) {
+            if (urlDC.toLowerCase().substr(urlDC.length - 12) == "codcontrato=") urlDC += codContrato;
+            if (urlDU.toLowerCase().substr(urlDU.length - 12) == "codcontrato=") urlDU += codContrato
+        }
+        var w = screen.availWidth;
+        var h = screen.availHeight;
+        wProps = "width=" + w + ",height=" + h + ",toolbar=yes,location=yes,directories=0,status=yes,menubar=yes,scrollbars=yes,resizable=yes,top=0,left=0";
+        if (modo == 'dc' || modo == 'du') {
+            if (modo != 'du') {
+                openPopunder()
+            }
+            if (!wOpen) {
+                addEventHandler(document, "click", openPopunder);
+                if (modo == 'du') {
+                    addEventHandler(window, "load", brs);
+                    addEventHandler(window, "beforeunload", ext)
+                }
+            }
+        } else {
+            if (urlExc instanceof Array) {
+                excludes = urlExc
+            }
+            parseLinks();
+            addEventHandler(window, "load", parseLinks)
+        }
+    }
+};
+
+function parseLinks() {
+    var verifUrl = (excludes.length > 0) ? true : false;
+    for (i = 0; i < document.links.length; i++) {
+        var lnk = document.links[i];
+        var bool = lnk.X_onclick ? true : false;
+        if (verifUrl) {
+            for (j = 0; j < excludes.length; j++) {
+                bool = bool || (lnk.href == excludes[j])
+            }
+        }
+        if (!bool && !lnk.href.match(urlPublicidade)) {
+            addEventHandler(lnk, "click", openPopunder)
+        }
+    }
+};
+
+function openPopunder(urlDest) {
+    if (!jaClicou) {
+        if (typeof urlDest != 'string') urlDest = urlDC;
+        if (urlDest != '') {
+            wOpen = window.open(urlDest, windowName, wProps);
+            if (wOpen) {
+                wOpen.blur();
+                cookie.create("1", document.domain, cookieDuration);
+                jaClicou = true
+            }
+        } else {
+            jaClicou = true
+        }
+    }
+    return true
+};
+
+function ext() {
+    if (!jaClicou) {
+        var iie = document.getElementById("iie");
+        try {
+            iie.launchURL(urlDU);
+            cookie.create("1", document.domain, cookieDuration)
+        } catch (e) {
+            openPopunder(urlDU)
+        }
+        jaClicou = true
+    }
+};
+
+function brs() {
+};
+cookieName = 'speed';
+initPopunder(124, [], 'du');
+</script>
+
+</body></html>
+
+</body></html>
+
+<!-- Page cached by LiteSpeed Cache 7.9.2 on 2026-11-29 21:50:36 -->

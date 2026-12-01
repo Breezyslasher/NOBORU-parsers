@@ -1,0 +1,2 @@
+GET https://anyonemanga.com/manga/?m_orderby=views -> 403 text/html
+GET https://anyonemanga.com/manga/?m_orderby=latest -> 403 text/html

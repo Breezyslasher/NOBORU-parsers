@@ -1,0 +1,10 @@
+POST https://webtoonempire-bl.com/wp-admin/admin-ajax.php [action=madara_load_more&page=0&template=madara-core/content/content-archive&vars[paged]=1&vars[orderby]=meta_value_num&vars[template]=archive&vars[sidebar]=full&vars[post_type]=wp-manga&vars[post_status]=publish&vars[meta_key]=_wp_manga_views&vars[order]=desc&vars[manga_archives_item_layout]=big_thumbnail&vars[posts_per_page]=25&vars[meta_query][0][key]=_wp_manga_chapter_type&vars[meta_query][0][value]=manga] -> 200 text/html
+GET https://webtoonempire-bl.com/wp-content/uploads/2022/11/tall-4-110x150.webp -> 206 image/webp
+GET https://webtoonempire-bl.com/webtoon/jiinx/ -> 403 text/html
+POST https://webtoonempire-bl.com/webtoon/jiinx/ajax/chapters/ -> 403 text/html
+GET https://webtoonempire-bl.com/wp-content/uploads/2021/09/بدون-اسم9433-1-110x150.png -> 206 image/png
+GET https://webtoonempire-bl.com/webtoon/painterr-of-the-night/ -> 403 text/html
+POST https://webtoonempire-bl.com/webtoon/painterr-of-the-night/ajax/chapters/ -> 403 text/html
+GET https://webtoonempire-bl.com/wp-content/uploads/2021/09/بدون-اسم12168-110x150.png -> 206 image/png
+GET https://webtoonempire-bl.com/webtoon/love-jinx/ -> 403 text/html
+POST https://webtoonempire-bl.com/webtoon/love-jinx/ajax/chapters/ -> 403 text/html

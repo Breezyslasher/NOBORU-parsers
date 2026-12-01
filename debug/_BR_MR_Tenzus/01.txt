@@ -1,0 +1,917 @@
+POST https://mrtenzus.com/wp-admin/admin-ajax.php [action=madara_load_more&page=0&template=madara-core/content/content-archive&vars[paged]=1&vars[orderby]=meta_value_num&vars[template]=archive&vars[sidebar]=full&vars[post_type]=wp-manga&vars[post_status]=publish&vars[meta_key]=_wp_manga_views&vars[order]=desc&vars[manga_archives_item_layout]=big_thumbnail&vars[posts_per_page]=25&vars[meta_query][0][key]=_wp_manga_chapter_type&vars[meta_query][0][value]=manga] -> 200 text/html
+
+<div class="page-listing-item">
+    <div class="row row-eq-height">
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-436" class="item-thumb  c-image-hover" data-post-id="436">
+					                            <a href="https://mrtenzus.com/manga/meu-namorado-perfeito/" title="Meu Namorado Perfeito">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/04/12101b95c8d6e1245fd02f1e4cc1875095242689-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="12101b95c8d6e1245fd02f1e4cc1875095242689"/>
+   
+    <span class="manga-title-badges custom sailor-mangas">Sailor Mangas</span>                                <span class="manga-type">Manhwa</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/meu-namorado-perfeito/">Meu Namorado Perfeito</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/meu-namorado-perfeito/capitulo-04/" class="btn-link"> Capitulo 04 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									06/28/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-449" class="item-thumb  c-image-hover" data-post-id="449">
+					                            <a href="https://mrtenzus.com/manga/butler/" title="Butler">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/04/visual_w720-175x238.webp" srcset="https://mrtenzus.com/wp-content/uploads/2025/04/visual_w720-175x238.webp 175w, https://mrtenzus.com/wp-content/uploads/2025/04/visual_w720-110x150.webp 110w, https://mrtenzus.com/wp-content/uploads/2025/04/visual_w720-350x476.webp 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="visual_w720"/>
+   
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa +18</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/butler/">Butler</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.7</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/butler/side-storys/side-story-25-especial-de-natal/" class="btn-link"> Side Story 25 - Especial de Natal </a>
+						</span>
+												
+													<span class="vol font-meta">
+								<a href="https://mrtenzus.com/manga/butler/side-storys/side-story-25-especial-de-natal/"> Side Storys </a>
+							</span>
+														<span class="post-on font-meta">
+									05/03/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-648" class="item-thumb  c-image-hover" data-post-id="648">
+					                            <a href="https://mrtenzus.com/manga/over-the-moon/" title="Over The Moon">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/05/over-the-moon-caoa-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/05/over-the-moon-caoa-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/05/over-the-moon-caoa-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/05/over-the-moon-caoa-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="over the moon caoa"/>
+   <span class="selo-classificacao" style="background:#000000;">18</span>
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/over-the-moon/">Over The Moon</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/over-the-moon/sides-storys/spin-off-2/" class="btn-link"> Spin Off 2 </a>
+						</span>
+												
+													<span class="vol font-meta">
+								<a href="https://mrtenzus.com/manga/over-the-moon/sides-storys/spin-off-2/"> Sides Storys </a>
+							</span>
+														<span class="post-on font-meta">
+									05/10/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-677" class="item-thumb  c-image-hover" data-post-id="677">
+					                            <a href="https://mrtenzus.com/manga/porcentagem-do-amor/" title="Porcentagem do amor">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20230710_231238-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20230710_231238-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20230710_231238-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20230710_231238-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="PSX_20230710_231238"/>
+   
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa +18</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/porcentagem-do-amor/">Porcentagem do amor</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.3</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/porcentagem-do-amor/side-storys/side-story-3/" class="btn-link"> Side Story 3 </a>
+						</span>
+												
+													<span class="vol font-meta">
+								<a href="https://mrtenzus.com/manga/porcentagem-do-amor/side-storys/side-story-3/"> Side Storys </a>
+							</span>
+														<span class="post-on font-meta">
+									05/21/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-766" class="item-thumb  c-image-hover" data-post-id="766">
+					                            <a href="https://mrtenzus.com/manga/the-yandere-tops-father-is-being-teased/" title="The Yandere Top&#8217;s Father Is Being Teased">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/06/88311740_760_1060_105618-175x238.webp" srcset="https://mrtenzus.com/wp-content/uploads/2025/06/88311740_760_1060_105618-175x238.webp 175w, https://mrtenzus.com/wp-content/uploads/2025/06/88311740_760_1060_105618-110x150.webp 110w, https://mrtenzus.com/wp-content/uploads/2025/06/88311740_760_1060_105618-350x476.webp 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="88311740_760_1060_105618"/>
+   <span class="selo-classificacao" style="background:#2ecc33;">L</span>
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/the-yandere-tops-father-is-being-teased/">The Yandere Top&#8217;s Father Is Being Teased</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/the-yandere-tops-father-is-being-teased/capitulo-44/" class="btn-link"> Capítulo 44 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									10/24/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-646" class="item-thumb  c-image-hover" data-post-id="646">
+					                            <a href="https://mrtenzus.com/manga/continued-love/" title="Continued Love">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/05/love-capa-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/05/love-capa-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/05/love-capa-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/05/love-capa-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="love capa"/>
+   <span class="selo-classificacao" style="background:#2ecc33;">L</span>
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhua</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/continued-love/">Continued Love</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.3</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/continued-love/capitulo-76/" class="btn-link"> Capítulo 76 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									08/03/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		    </div>
+</div>
+<div class="page-listing-item">
+    <div class="row row-eq-height">
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-330" class="item-thumb  c-image-hover" data-post-id="330">
+					                            <a href="https://mrtenzus.com/manga/my-hot-friend-is-glowing/" title="My Hot Friend Is Glowing">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_223752-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_223752-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_223752-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_223752-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="PSX_20250401_223752"/>
+   <span class="selo-classificacao" style="background:#2ecc33;">L</span>
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/my-hot-friend-is-glowing/">My Hot Friend Is Glowing</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/my-hot-friend-is-glowing/capitulo-16/" class="btn-link"> Capítulo 16 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									07/25/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-611" class="item-thumb  c-image-hover" data-post-id="611">
+					                            <a href="https://mrtenzus.com/manga/memoria-placebo/" title="Memória Placebo">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/05/IMG-20250502-WA0003-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/05/IMG-20250502-WA0003-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/05/IMG-20250502-WA0003-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/05/IMG-20250502-WA0003-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="IMG-20250502-WA0003"/>
+   
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa +18</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/memoria-placebo/">Memória Placebo</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/memoria-placebo/side-story-6/" class="btn-link"> Side Story 6 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									11/02/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-796" class="item-thumb  c-image-hover" data-post-id="796">
+					                            <a href="https://mrtenzus.com/manga/stalkeando-meu-valentao/" title="Stalkeando Meu Valentão">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/06/Stalkeando-o-Meu-Valentao-175x238.webp" srcset="https://mrtenzus.com/wp-content/uploads/2025/06/Stalkeando-o-Meu-Valentao-175x238.webp 175w, https://mrtenzus.com/wp-content/uploads/2025/06/Stalkeando-o-Meu-Valentao-110x150.webp 110w, https://mrtenzus.com/wp-content/uploads/2025/06/Stalkeando-o-Meu-Valentao-350x476.webp 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="Stalkeando o Meu Valentão"/>
+   <span class="selo-classificacao" style="background:#000000;">18</span>
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/stalkeando-meu-valentao/">Stalkeando Meu Valentão</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.7</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/stalkeando-meu-valentao/capitulo-20/" class="btn-link"> Capítulo 20 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									10/13/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-495" class="item-thumb  c-image-hover" data-post-id="495">
+					                            <a href="https://mrtenzus.com/manga/substituto/" title="Substituto">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20211205_211051-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20211205_211051-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20211205_211051-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20211205_211051-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="PSX_20211205_211051"/>
+   <span class="selo-classificacao" style="background:#F58220;">14</span>
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhua</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/substituto/">Substituto</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/substituto/capitulo-47/" class="btn-link"> Capítulo 47 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									08/08/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-780" class="item-thumb  c-image-hover" data-post-id="780">
+					                            <a href="https://mrtenzus.com/manga/my-favorite-glasses-holder/" title="My favorite glasses holder">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/06/visual_w720-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/06/visual_w720-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/06/visual_w720-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/06/visual_w720-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="visual_w720"/>
+   
+    <span class="manga-title-badges custom mr-yaoi-e-ytt">Mr Yaoi e YTT</span>                                <span class="manga-type">Manhwa</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/my-favorite-glasses-holder/">My favorite glasses holder</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/my-favorite-glasses-holder/capitulo-extra/" class="btn-link"> Capítulo Extra </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									06/11/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-1068" class="item-thumb  c-image-hover" data-post-id="1068">
+					                            <a href="https://mrtenzus.com/manga/parceiro-seguro/" title="Parceiro Seguro">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/11/parceiro-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/11/parceiro-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/11/parceiro-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/11/parceiro-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="parceiro"/>
+   
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa +18</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/parceiro-seguro/">Parceiro Seguro</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.4</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/parceiro-seguro/sides-storys/side-5/" class="btn-link"> Side 5 </a>
+						</span>
+												
+													<span class="vol font-meta">
+								<a href="https://mrtenzus.com/manga/parceiro-seguro/sides-storys/side-5/"> Sides Storys </a>
+							</span>
+														<span class="post-on font-meta">
+									11/23/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		    </div>
+</div>
+<div class="page-listing-item">
+    <div class="row row-eq-height">
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-781" class="item-thumb  c-image-hover" data-post-id="781">
+					                            <a href="https://mrtenzus.com/manga/do-you-know-a-fairy/" title="Do You Know a Fairy?">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/06/tall-1-175x238.webp" srcset="https://mrtenzus.com/wp-content/uploads/2025/06/tall-1-175x238.webp 175w, https://mrtenzus.com/wp-content/uploads/2025/06/tall-1-110x150.webp 110w, https://mrtenzus.com/wp-content/uploads/2025/06/tall-1-350x476.webp 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="tall"/>
+   
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/do-you-know-a-fairy/">Do You Know a Fairy?</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.3</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/do-you-know-a-fairy/side-story-03/" class="btn-link"> Side Story 03 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									06/10/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-1039" class="item-thumb  c-image-hover" data-post-id="1039">
+					                            <a href="https://mrtenzus.com/manga/cheat-day/" title="Cheat Day">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/10/day-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/10/day-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/10/day-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/10/day-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="day"/>
+   <span class="selo-classificacao" style="background:#000000;">18</span>
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/cheat-day/">Cheat Day</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.4</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/cheat-day/capitulo-17/" class="btn-link"> Capítulo 17 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									10/04/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-733" class="item-thumb  c-image-hover" data-post-id="733">
+					                            <a href="https://mrtenzus.com/manga/my-enemys-proposal/" title="My Enemy&#8217;s Proposal">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20221009_100143-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20221009_100143-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20221009_100143-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20221009_100143-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="PSX_20221009_100143"/>
+   
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa +18</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/my-enemys-proposal/">My Enemy&#8217;s Proposal</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.6</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/my-enemys-proposal/2-o-temporada/side-story-2/" class="btn-link"> Side Story 2 </a>
+						</span>
+												
+													<span class="vol font-meta">
+								<a href="https://mrtenzus.com/manga/my-enemys-proposal/2-o-temporada/side-story-2/"> 2 º Temporada </a>
+							</span>
+														<span class="post-on font-meta">
+									05/20/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-678" class="item-thumb  c-image-hover" data-post-id="678">
+					                            <a href="https://mrtenzus.com/manga/family-mate/" title="Family Mate">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20221002_151229-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20221002_151229-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20221002_151229-110x150.jpg 110w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="PSX_20221002_151229"/>
+   
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa +18</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/family-mate/">Family Mate</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/family-mate/capitulo-61-fim_1/" class="btn-link"> Capítulo 61 - Fim! </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									10/08/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-614" class="item-thumb  c-image-hover" data-post-id="614">
+					                            <a href="https://mrtenzus.com/manga/dokkaebi-ritual/" title="Dokkaebi Ritual">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/05/dokkaebi-capa-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/05/dokkaebi-capa-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/05/dokkaebi-capa-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/05/dokkaebi-capa-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="dokkaebi capa"/>
+   <span class="selo-classificacao" style="background:#000000;">18</span>
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/dokkaebi-ritual/">Dokkaebi Ritual</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-outline ratings_stars"></i><span class="score font-meta total_votes">3.8</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/dokkaebi-ritual/2-temporada/capitulo-26/" class="btn-link"> Capítulo 26 </a>
+						</span>
+												
+													<span class="vol font-meta">
+								<a href="https://mrtenzus.com/manga/dokkaebi-ritual/2-temporada/capitulo-26/"> 2 Temporada </a>
+							</span>
+														<span class="post-on font-meta">
+									08/09/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-645" class="item-thumb  c-image-hover" data-post-id="645">
+					                            <a href="https://mrtenzus.com/manga/mr-dior/" title="Mr Dior">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220212_163244-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220212_163244-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220212_163244-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220212_163244-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="PSX_20220212_163244"/>
+   <span class="selo-classificacao" style="background:#2ecc33;">L</span>
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhua</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/mr-dior/">Mr Dior</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/mr-dior/capitulo-53/" class="btn-link"> Capítulo 53 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									08/03/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		    </div>
+</div>
+<div class="page-listing-item">
+    <div class="row row-eq-height">
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-357" class="item-thumb  c-image-hover" data-post-id="357">
+					                            <a href="https://mrtenzus.com/manga/placebo-crush/" title="Placebo Crush">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_224543-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_224543-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_224543-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_224543-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="PSX_20250401_224543"/>
+   
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa +18</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/placebo-crush/">Placebo Crush</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star-half ratings_stars rating_current_half"></i><span class="score font-meta total_votes">4.4</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/placebo-crush/extra-5-fim/" class="btn-link"> Extra 5 - Fim! </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									03/22/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-809" class="item-thumb  c-image-hover" data-post-id="809">
+					                            <a href="https://mrtenzus.com/manga/abismo/" title="Abismo">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/06/tall-1-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/06/tall-1-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/06/tall-1-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/06/tall-1-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="ABISMO"/>
+   <span class="selo-classificacao" style="background:#000000;">18</span>
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/abismo/">Abismo</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/abismo/2-temporada/capitulo-42/" class="btn-link"> Capítulo 42 </a>
+						</span>
+												
+													<span class="vol font-meta">
+								<a href="https://mrtenzus.com/manga/abismo/2-temporada/capitulo-42/"> 2 Temporada </a>
+							</span>
+														<span class="post-on font-meta">
+									07/20/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-50" class="item-thumb  c-image-hover" data-post-id="50">
+					                            <a href="https://mrtenzus.com/manga/status-apaixonando-se/" title="Status: Apaixonando-se">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/03/f5a1d9dd-dc9d-433a-9309-b6ff3a96e65b_z-175x238.png" srcset="https://mrtenzus.com/wp-content/uploads/2025/03/f5a1d9dd-dc9d-433a-9309-b6ff3a96e65b_z-175x238.png 175w, https://mrtenzus.com/wp-content/uploads/2025/03/f5a1d9dd-dc9d-433a-9309-b6ff3a96e65b_z-110x150.png 110w, https://mrtenzus.com/wp-content/uploads/2025/03/f5a1d9dd-dc9d-433a-9309-b6ff3a96e65b_z-350x476.png 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="f5a1d9dd-dc9d-433a-9309-b6ff3a96e65b_z"/>
+   
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Comic +18</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/status-apaixonando-se/">Status: Apaixonando-se</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/status-apaixonando-se/capitulo-15-2/" class="btn-link"> Capítulo 15.2 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									03/26/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-325" class="item-thumb  c-image-hover" data-post-id="325">
+					                            <a href="https://mrtenzus.com/manga/let-me-suck-in/" title="Let me suck in">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_222912-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_222912-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_222912-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20250401_222912-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="PSX_20250401_222912"/>
+   
+    <span class="manga-title-badges custom mr-yaoi-star-light">Mr Yaoi &amp; Star Light</span>                                <span class="manga-type">Manhwa +18</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/let-me-suck-in/">Let me suck in</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/let-me-suck-in/epilogo/" class="btn-link"> Epílogo </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									03/30/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-224" class="item-thumb  c-image-hover" data-post-id="224">
+					                            <a href="https://mrtenzus.com/manga/evelyn-matched-love/" title="Evenly Matched Love">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220114_015937-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220114_015937-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220114_015937-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220114_015937-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="PSX_20220114_015937"/>
+   <span class="selo-classificacao" style="background:#2ecc33;">L</span>
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhua</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/evelyn-matched-love/">Evenly Matched Love</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">4.8</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/evelyn-matched-love/capitulo-37/" class="btn-link"> Capítulo 37 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									08/07/2026								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-226" class="item-thumb  c-image-hover" data-post-id="226">
+					                            <a href="https://mrtenzus.com/manga/ele-esta-namorando-um-mafioso/" title="Ele está namorando um máfioso">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220930_161914-1-175x238.jpg" srcset="https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220930_161914-1-175x238.jpg 175w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220930_161914-1-110x150.jpg 110w, https://mrtenzus.com/wp-content/uploads/2025/03/PSX_20220930_161914-1-350x476.jpg 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="PSX_20220930_161914"/>
+   
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Comic +18</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/ele-esta-namorando-um-mafioso/">Ele está namorando um máfioso</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/ele-esta-namorando-um-mafioso/capitulo-29/" class="btn-link"> Capítulo 29 </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									03/30/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		    </div>
+</div>
+<div class="page-listing-item">
+    <div class="row row-eq-height">
+		
+        <div class="col-6 col-md-2 badge-pos-2">
+            <div class="page-item-detail manga  ">
+				                <div id="manga-item-916" class="item-thumb  c-image-hover" data-post-id="916">
+					                            <a href="https://mrtenzus.com/manga/good-friendship-xx/" title="Good Friendship XX">
+    <img width="175" height="238"  src="https://mrtenzus.com/wp-content/uploads/2025/09/01jw0wewjpg7rcbryk0qkysvac-175x238.webp" srcset="https://mrtenzus.com/wp-content/uploads/2025/09/01jw0wewjpg7rcbryk0qkysvac-175x238.webp 175w, https://mrtenzus.com/wp-content/uploads/2025/09/01jw0wewjpg7rcbryk0qkysvac-110x150.webp 110w, https://mrtenzus.com/wp-content/uploads/2025/09/01jw0wewjpg7rcbryk0qkysvac-350x476.webp 350w" sizes="(max-width: 175px) 100vw, 175px" class="img-responsive" style=""  alt="01jw0wewjpg7rcbryk0qkysvac"/>
+   
+    <span class="manga-title-badges custom mr-yaoi">Mr Yaoi</span>                                <span class="manga-type">Manhwa +18</span>
+                                                            </a>
+							                </div>
+                <div class="item-summary">
+                   <div class="post-title font-title">
+    <h3 class="h5">
+        
+        <a href="https://mrtenzus.com/manga/good-friendship-xx/">Good Friendship XX</a>
+    </h3>
+</div>
+                    <div class="meta-item rating">
+						<div class="post-total-rating allow_vote"><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><i class="ion-ios-star ratings_stars rating_current"></i><span class="score font-meta total_votes">5</span></div>                    </div>
+                    <div class="list-chapter">
+						                    <div class="chapter-item ">
+
+						                        <span class="chapter font-meta">
+							<a href="https://mrtenzus.com/manga/good-friendship-xx/capitulo-5-fim/" class="btn-link"> Capítulo 5 - Fim! </a>
+						</span>
+												
+														<span class="post-on font-meta">
+									09/24/2025								</span>
+								                    </div>
+					                    </div>
+                </div>
+				
+				            </div>
+
+        </div>
+		

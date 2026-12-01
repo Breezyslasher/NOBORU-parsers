@@ -1,0 +1,5 @@
+GET https://www.flash-manga.net/manga/?page=1&order=popular -> 200 text/html
+GET https://www.flash-manga.net/wp-content/uploads/2025/02/ia_100000028.jpg -> 206 image/jpeg
+GET https://www.flash-manga.net/manga/genius-archers-streaming/ -> 200 text/html
+GET https://www.flash-manga.net/genius-archers-streaming-115/ -> 200 text/html
+GET https://www.flash-manga.net/wp-content/themes/mangareader/assets/img/readerarea.svg -> 200 image/svg+xml

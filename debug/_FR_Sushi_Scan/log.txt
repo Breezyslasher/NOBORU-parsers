@@ -1,0 +1,5 @@
+GET https://sushiscan.net/catalogue/?page=1&order=popular -> 200 text/html
+GET https://sushiscan.net/wp-content/uploads/OnePieceCov.jpg?ver=1790341491 -> 206 image/jpeg
+GET https://sushiscan.net/catalogue/one-piece/ -> 200 text/html
+GET https://sushiscan.net/one-piece-volume-1/ -> 200 text/html
+GET https://sushiscan.net/wp-content/themes/sushiscan/assets/img/readerarea.svg -> 206 image/svg+xml

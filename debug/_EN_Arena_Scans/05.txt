@@ -1,0 +1,3 @@
+GET https://arenascan.com/wp-content/themes/mangareader/assets/img/readerarea.svg -> 206 image/svg+xml
+
+<64 bytes>

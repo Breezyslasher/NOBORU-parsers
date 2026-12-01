@@ -1,0 +1,3 @@
+GET https://komikindo.click/wp-content/themes/mangareader/assets/img/readerarea.svg -> 206 image/svg+xml
+
+<0 bytes>

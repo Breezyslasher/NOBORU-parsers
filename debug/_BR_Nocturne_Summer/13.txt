@@ -1,0 +1,691 @@
+POST https://nocfsb.com/manga/hey-principe/ajax/chapters/ -> 200 text/html
+
+<div class="c-blog__heading style-2 font-heading">
+	<h2 class="h4">
+		<i class="icon ion-ios-star"></i>
+		TODOS OS CAPÍTULOS	</h2>
+	<a href="#" title="Alterar A Ordem" class="btn-reverse-order"><i class="icon ion-md-swap"></i></a>
+</div>
+<div class="page-content-listing single-page">
+	<div class="listing-chapters_wrap cols-1  show-more">
+
+		
+			
+			<ul class="main version-chap no-volumn">
+				
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-50-fim/">
+									Capítulo 50 - Fim								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-49/">
+									Capítulo 49								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-48/">
+									Capítulo 48								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-47/">
+									Capítulo 47								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-46/">
+									Capítulo 46								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-45/">
+									Capítulo 45								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-44/">
+									Capítulo 44								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-43/">
+									Capítulo 43								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-42/">
+									Capítulo 42								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-41/">
+									Capítulo 41								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-40/">
+									Capítulo 40								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-39/">
+									Capítulo 39								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-38/">
+									Capítulo 38								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-37/">
+									Capítulo 37								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-36/">
+									Capítulo 36								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-35/">
+									Capítulo 35								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-34/">
+									Capítulo 34								</a>
+
+																	<span class="chapter-release-date">
+										<i>23 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-33/">
+									Capítulo 33								</a>
+
+																	<span class="chapter-release-date">
+										<i>14 de julho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-32/">
+									Capítulo 32								</a>
+
+																	<span class="chapter-release-date">
+										<i>14 de julho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-31/">
+									Capítulo 31								</a>
+
+																	<span class="chapter-release-date">
+										<i>14 de julho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-30/">
+									Capítulo 30								</a>
+
+																	<span class="chapter-release-date">
+										<i>14 de julho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-29/">
+									Capítulo 29								</a>
+
+																	<span class="chapter-release-date">
+										<i>14 de julho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-28/">
+									Capítulo 28								</a>
+
+																	<span class="chapter-release-date">
+										<i>14 de julho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-27/">
+									Capítulo 27								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-26/">
+									Capítulo 26								</a>
+
+																	<span class="chapter-release-date">
+										<i>14 de julho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-25/">
+									Capítulo 25								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-24/">
+									Capítulo 24								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-23/">
+									Capítulo 23								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-22/">
+									Capítulo 22								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-21/">
+									Capítulo 21								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-20/">
+									Capítulo 20								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-19/">
+									Capítulo 19								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-18/">
+									Capítulo 18								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-17/">
+									Capítulo 17								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-16/">
+									Capítulo 16								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-15/">
+									Capítulo 15								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-14/">
+									Capítulo 14								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-13/">
+									Capítulo 13								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-12/">
+									Capítulo 12								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-11/">
+									Capítulo 11								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-10/">
+									Capítulo 10								</a>
+
+																	<span class="chapter-release-date">
+										<i>25 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-09/">
+									Capítulo 09								</a>
+
+																	<span class="chapter-release-date">
+										<i>25 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-08/">
+									Capítulo 08								</a>
+
+																	<span class="chapter-release-date">
+										<i>25 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-07/">
+									Capítulo 07								</a>
+
+																	<span class="chapter-release-date">
+										<i>25 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-06/">
+									Capítulo 06								</a>
+
+																	<span class="chapter-release-date">
+										<i>25 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-05/">
+									Capítulo 05								</a>
+
+																	<span class="chapter-release-date">
+										<i>25 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-04/">
+									Capítulo 04								</a>
+
+																	<span class="chapter-release-date">
+										<i>25 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-03/">
+									Capítulo 03								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-02/">
+									Capítulo 02								</a>
+
+																	<span class="chapter-release-date">
+										<i>25 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-01/">
+									Capítulo 01								</a>
+
+																	<span class="chapter-release-date">
+										<i>25 de dezembro de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://nocfsb.com/manga/hey-principe/capitulo-00/">
+									Capítulo 00								</a>
+
+																	<span class="chapter-release-date">
+										<i>9 de junho de 2023</i>									</span>
+																
+								
+							</li>
+							
+							
+						
+						
+							</ul>
+
+			
+		
+					<div class="c-chapter-readmore">
+				<span class="btn btn-link chapter-readmore">
+					Mostrar mais 				</span>
+			</div>
+		
+	</div>
+</div>

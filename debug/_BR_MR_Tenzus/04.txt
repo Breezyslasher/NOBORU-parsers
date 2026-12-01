@@ -1,0 +1,71 @@
+POST https://mrtenzus.com/manga/meu-namorado-perfeito/ajax/chapters/ -> 200 text/html
+
+<script data-cfasync="false" src="//dcbbwymp1bhlf.cloudfront.net/?wbbcd=1727243"></script><script async src="https://js.wpadmngr.com/static/adManager.js" data-admpid="469761"></script><div class="page-content-listing single-page">
+	<a href="#" title="Alterar Ordem" class="btn-reverse-order">Reverse Order <i class="icon ion-md-swap"></i></a>
+	<div class="listing-chapters_wrap cols-1  show-more">
+
+		
+			
+			<ul class="main version-chap no-volumn">
+				
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://mrtenzus.com/manga/meu-namorado-perfeito/capitulo-04/">
+									Capitulo 04								</a>
+
+																	<span class="chapter-release-date">
+										<i>06/28/2025</i>									</span>
+																
+								
+							</li>
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://mrtenzus.com/manga/meu-namorado-perfeito/capitulo-03/">
+									Capitulo 03								</a>
+
+																	<span class="chapter-release-date">
+										<i>05/11/2025</i>									</span>
+																
+								
+							</li>
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://mrtenzus.com/manga/meu-namorado-perfeito/capitulo-02/">
+									Capitulo 02								</a>
+
+																	<span class="chapter-release-date">
+										<i>04/27/2025</i>									</span>
+																
+								
+							</li>
+							
+						
+							<li class="wp-manga-chapter    ">
+																
+								<a href="https://mrtenzus.com/manga/meu-namorado-perfeito/capitulo-01/">
+									Capitulo 01								</a>
+
+																	<span class="chapter-release-date">
+										<i>04/11/2025</i>									</span>
+																
+								
+							</li>
+							
+						
+						
+							</ul>
+
+			
+		
+					<div class="c-chapter-readmore">
+				<span class="btn btn-link chapter-readmore">
+					Show more 				</span>
+			</div>
+		
+	</div>
+</div>

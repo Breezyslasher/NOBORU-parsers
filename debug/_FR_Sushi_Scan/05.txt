@@ -1,0 +1,3 @@
+GET https://sushiscan.net/wp-content/themes/sushiscan/assets/img/readerarea.svg -> 206 image/svg+xml
+
+<0 bytes>
