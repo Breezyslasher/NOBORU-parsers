@@ -18,7 +18,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
-LUA = shutil.which("lua5.2") or shutil.which("lua")
+LUA = shutil.which("lua5.1") or shutil.which("lua")
 TIMEOUT = 300
 
 

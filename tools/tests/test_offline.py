@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Offline tests: generate parsers for fake sites and run them against saved pages.
 
-Run: python3 tools/tests/test_offline.py   (needs lua5.2 or lua on PATH; NOBORU runs Lua 5.2)
+Run: python3 tools/tests/test_offline.py   (needs lua5.1 or lua on PATH; NOBORU runs Lua 5.1)
 """
 
 import json
@@ -16,7 +16,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 import generate  # noqa: E402
 
-LUA = shutil.which("lua5.2") or shutil.which("lua")
+LUA = shutil.which("lua5.1") or shutil.which("lua")
 
 CASES = [
     {

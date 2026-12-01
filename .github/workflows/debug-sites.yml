@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq lua5.2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq lua5.1
       - name: Run harness and save pages
         run: |
           rm -rf debug && mkdir debug
@@ -25,7 +25,7 @@ jobs:
             [ -z "$f" ] && continue
             d="debug/$(basename "$f" .lua | tr -c 'A-Za-z0-9\n' '_')"
             mkdir -p "$d"
-            HARNESS_SAVE_DIR="$d" timeout 300 lua5.2 tools/harness.lua "keiyoushi/$f" > "$d/result.json" 2> "$d/log.txt" || true
+            HARNESS_SAVE_DIR="$d" timeout 300 lua5.1 tools/harness.lua "keiyoushi/$f" > "$d/result.json" 2> "$d/log.txt" || true
           done < tools/debug-sites.txt
           if [ -f tools/debug-commands.sh ]; then bash tools/debug-commands.sh > debug/commands.txt 2>&1 || true; fi
       - name: Commit
