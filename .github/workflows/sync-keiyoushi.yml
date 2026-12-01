@@ -1,0 +1,63 @@
+name: Sync keiyoushi parsers
+
+# Regenerates the NOBORU parsers in keiyoushi/ from keiyoushi/extensions-source,
+# tests each one against its live site, and commits the result.
+on:
+  schedule:
+    - cron: "37 5 * * *" # daily
+  workflow_dispatch:
+  push:
+    paths:
+      - "tools/**"
+      - ".github/workflows/sync-keiyoushi.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-keiyoushi-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Lua
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lua5.3
+
+      - name: Offline tests
+        run: python3 tools/tests/test_offline.py
+
+      - name: Fetch keiyoushi extensions (build files and Kotlin only)
+        id: upstream
+        run: |
+          git clone -q --depth 1 --filter=blob:none --no-checkout https://github.com/keiyoushi/extensions-source "$RUNNER_TEMP/upstream"
+          cd "$RUNNER_TEMP/upstream"
+          git sparse-checkout set --no-cone '/src/*/*/build.gradle.kts' '/src/**/*.kt'
+          git checkout -q
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Generate parsers
+        run: python3 tools/generate.py "$RUNNER_TEMP/upstream" keiyoushi
+
+      - name: Test parsers against live sites
+        run: python3 tools/smoke_test.py keiyoushi --upstream-sha "${{ steps.upstream.outputs.sha }}"
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A keiyoushi
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -q -m "Sync keiyoushi parsers (keiyoushi/extensions-source@${{ steps.upstream.outputs.sha }})"
+          for i in 1 2 3; do
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

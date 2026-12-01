@@ -29,6 +29,13 @@ This repo is created to store parsers for NOBORU app on PS vita
 **Catalog works with option Preferred Language and deletes extra manga from it*<br>
 *strikethrough parsers don't work*
 
+## Parsers generated from keiyoushi
+  The [`keiyoushi/`](keiyoushi) folder holds parsers generated automatically from
+  [keiyoushi/extensions-source](https://github.com/keiyoushi/extensions-source) for every site built on the
+  Madara or MangaThemesia themes (about 340 sites). The `Sync keiyoushi parsers` workflow regenerates them
+  every day, tests each one against its live site, and copies the ones that work to `keiyoushi/working/`.
+  See [`keiyoushi/README.md`](keiyoushi/README.md) for the status of each site.
+
 ## Requirements
   For better experience better to update SSL certificates see [iTLS-enso by SKGleba](https://github.com/SKGleba/iTLS-Enso)
   
