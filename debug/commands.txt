@@ -1,0 +1,8 @@
+toonily chrome ua                                            206 image/webp
+toonily vita ua                                              206 image/webp
+toonily curl ua                                              206 image/webp
+toonily chrome ua + accept jpeg                              206 image/webp
+toonily chrome ua + accept jpeg only                         206 image/webp
+wsrv toonily                                                 404 application/json
+wsrv nocfsb webp                                             206 image/jpeg
+nocfsb .webp -> .jpg                                         404 text/html; charset=UTF-8

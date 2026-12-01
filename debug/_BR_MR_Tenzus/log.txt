@@ -4,3 +4,5 @@ GET https://mrtenzus.com/manga/meu-namorado-perfeito/ -> 200 text/html
 POST https://mrtenzus.com/manga/meu-namorado-perfeito/ajax/chapters/ -> 200 text/html
 GET https://mrtenzus.com/manga/meu-namorado-perfeito/capitulo-01/ -> 200 text/html
 GET https://mrtenzus.com/wp-content/uploads/WP-manga/data/manga_67f9522b90e6c/6118d0d7adbcd4d45ee9011942916c4d/0.png -> 404 text/html
+GET https://mrtenzus.com/wp-content/uploads/WP-manga/data/manga_67f9522b90e6c/6118d0d7adbcd4d45ee9011942916c4d/1.jpg -> 404 text/html
+GET https://mrtenzus.com/wp-content/uploads/WP-manga/data/manga_67f9522b90e6c/6118d0d7adbcd4d45ee9011942916c4d/2.jpg -> 404 text/html
