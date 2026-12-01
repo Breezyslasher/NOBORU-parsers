@@ -235,7 +235,7 @@ are encrypted, and sites that serve WebP images (NOBORU can't show WebP) won't w
 | [RichtoScan](madara/%5BES%5DRichtoScan.lua) | es | madara | ❌ pages are WebP, which NOBORU can't show |
 | [Taurus Fansub](madara/%5BES%5DTaurus%20Fansub.lua) | es | madara | ❌ pages are WebP, which NOBORU can't show |
 | [Toon-es](madara/%5BES%5DToon-es.lua) (NSFW) | es | madara | ❌ no manga in popular or latest lists (site down, blocked by Cloudflare, or layout changed) |
-| [TopComicPorno.net](madara/%5BES%5DTopComicPorno.net.lua) (NSFW) | es | madara | ❌ no chapters found |
+| [TopComicPorno.net](madara/%5BES%5DTopComicPorno.net.lua) (NSFW) | es | madara | ❌ no manga in popular or latest lists (site down, blocked by Cloudflare, or layout changed) |
 | [Uchuujin Projects](mangathemesia/%5BES%5DUchuujin%20Projects.lua) | es | mangathemesia | ❌ failed |
 | [UnderTranslations](mangathemesia/%5BES%5DUnderTranslations.lua) | es | mangathemesia | ❌ failed |
 | [Ver Manhwas](madara/%5BES%5DVer%20Manhwas.lua) (NSFW) | es | madara | ❌ no manga in popular or latest lists (site down, blocked by Cloudflare, or layout changed) |
@@ -252,7 +252,7 @@ are encrypted, and sites that serve WebP images (NOBORU can't show WebP) won't w
 | [Astral Scans](mangathemesia/%5BID%5DAstral%20Scans.lua) (NSFW) | id | mangathemesia | ❌ no chapters found |
 | [Dojing.net](mangathemesia/%5BID%5DDojing.net.lua) (NSFW) | id | mangathemesia | ❌ failed |
 | [Doujinku](mangathemesia/%5BID%5DDoujinku.lua) (NSFW) | id | mangathemesia | ❌ no manga in popular or latest lists (site down, blocked by Cloudflare, or layout changed) |
-| [Izanami Scans](mangathemesia/%5BID%5DIzanami%20Scans.lua) | id | mangathemesia | ❌ failed |
+| [Izanami Scans](mangathemesia/%5BID%5DIzanami%20Scans.lua) | id | mangathemesia | ❌ no manga in popular or latest lists (site down, blocked by Cloudflare, or layout changed) |
 | [Kombatch](mangathemesia/%5BID%5DKombatch.lua) (NSFW) | id | mangathemesia | ❌ failed |
 | [Komik Dewasak](mangathemesia/%5BID%5DKomik%20Dewasak.lua) (NSFW) | id | mangathemesia | ❌ failed |
 | [Komikindo](mangathemesia/%5BID%5DKomikindo.lua) (NSFW) | id | mangathemesia | ❌ failed |
