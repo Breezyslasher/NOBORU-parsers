@@ -69,8 +69,7 @@ function Source:getChapters(manga, dt)
 			end
 		end
 	end
-	-- The site lists newest first; NOBORU wants oldest first.
-	for _, c in ipairs(reverse(list)) do
+	for _, c in ipairs(oldestFirst(list)) do
 		dt[#dt + 1] = c
 	end
 end
@@ -99,7 +98,7 @@ function Source:prepareChapter(chapter, dt)
 	local seen = {}
 	for tag in reader:gmatch("<img[^>]+>") do
 		local link = imageFromTag(tag)
-		if link and not seen[link] then
+		if isPageImage(link) and not seen[link] then
 			seen[link] = true
 			dt[#dt + 1] = absolute(self.Link, link)
 		end

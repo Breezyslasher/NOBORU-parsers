@@ -93,12 +93,30 @@ local function splitByClass(html, classes)
 	return blocks
 end
 
+-- Placeholder graphics (loading spinners, the theme's readerarea.svg) aren't pages.
+local function isPageImage(link)
+	return link and link ~= "" and not link:find("^data:") and not link:lower():find("%.svg[%?#]?") and not link:lower():find("%.svg$")
+end
+
 local function reverse(t)
 	local n = #t
 	for i = 1, math.floor(n / 2) do
 		t[i], t[n - i + 1] = t[n - i + 1], t[i]
 	end
 	return t
+end
+
+-- Sites list chapters newest first, except some that list oldest first. NOBORU wants oldest
+-- first, so compare the chapter numbers at both ends of the list before flipping it.
+local function oldestFirst(list)
+	if #list > 1 then
+		local first = tonumber((list[1].Name or ""):match("(%d+%.?%d*)"))
+		local last = tonumber((list[#list].Name or ""):match("(%d+%.?%d*)"))
+		if first and last and first < last then
+			return list
+		end
+	end
+	return reverse(list)
 end
 
 local B64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"

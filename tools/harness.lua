@@ -19,11 +19,11 @@ function u8c(code)
 	if code < 0x80 then
 		return string.char(code)
 	elseif code < 0x800 then
-		return string.char(0xC0 + code // 0x40, 0x80 + code % 0x40)
+		return string.char(0xC0 + math.floor(code / 0x40), 0x80 + code % 0x40)
 	elseif code < 0x10000 then
-		return string.char(0xE0 + code // 0x1000, 0x80 + (code // 0x40) % 0x40, 0x80 + code % 0x40)
+		return string.char(0xE0 + math.floor(code / 0x1000), 0x80 + math.floor(code / 0x40) % 0x40, 0x80 + code % 0x40)
 	end
-	return string.char(0xF0 + code // 0x40000, 0x80 + (code // 0x1000) % 0x40, 0x80 + (code // 0x40) % 0x40, 0x80 + code % 0x40)
+	return string.char(0xF0 + math.floor(code / 0x40000), 0x80 + math.floor(code / 0x1000) % 0x40, 0x80 + math.floor(code / 0x40) % 0x40, 0x80 + code % 0x40)
 end
 
 Console = {write = function(msg) io.stderr:write("[console] " .. tostring(msg) .. "\n") end}
@@ -92,11 +92,11 @@ local function fetch(task, binary)
 	args[#args + 1] = "-D " .. shellQuote(headerFile)
 	args[#args + 1] = shellQuote(link)
 	local h = io.popen(table.concat(args, " ") .. " 2>/dev/null", "r")
-	local body = h:read("a") or ""
+	local body = h:read("*a") or ""
 	h:close()
 	-- Keep the final response's status and type (after redirects) for the diagnostics.
 	local hf = io.open(headerFile, "r")
-	local headers = hf and hf:read("a") or ""
+	local headers = hf and hf:read("*a") or ""
 	if hf then
 		hf:close()
 	end
@@ -107,7 +107,7 @@ local function fetch(task, binary)
 		ctype = line:lower():match("^content%-type:%s*([^;%s]+)") or ctype
 	end
 	lastStatus = {link = link, code = code or "none", ctype = ctype or "none"}
-	if body:find("Just a moment...", 1, true) or body:find("cf_chl_opt", 1, true) or body:find("challenge-platform", 1, true) then
+	if body:find("Just a moment...", 1, true) or body:find("cf_chl_opt", 1, true) then
 		lastStatus.cloudflare = true
 	end
 	requestLog[#requestLog] = requestLog[#requestLog] .. " -> " .. lastStatus.code .. " " .. lastStatus.ctype
@@ -239,10 +239,16 @@ local ok, err = pcall(function()
 			run(function() parser:prepareChapter(chapter, pages) end)
 			result.pages = #pages
 			if #pages > 0 then
-				local dest = {}
-				run(function() parser:loadChapterPage(pages[1], dest) end)
-				result.page = type(dest.Link) == "table" and dest.Link.Link or dest.Link
-				result.image = imageFormat(fetch({Link = dest.Link}, true))
+				-- A site's first image is sometimes just missing, so try the next two as well.
+				for p = 1, math.min(#pages, 3) do
+					local dest = {}
+					run(function() parser:loadChapterPage(pages[p], dest) end)
+					result.page = type(dest.Link) == "table" and dest.Link.Link or dest.Link
+					result.image = imageFormat(fetch({Link = dest.Link}, true))
+					if result.image ~= "html" and result.image ~= "empty" and result.image ~= "unknown" then
+						break
+					end
+				end
 				return
 			end
 		end

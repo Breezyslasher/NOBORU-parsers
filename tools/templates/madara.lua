@@ -189,8 +189,7 @@ function Source:getChapters(manga, dt)
 			chapters = CHAPTER_MODES[mode](self, manga.Link, page)
 		end
 	end
-	-- Madara lists newest first; NOBORU wants oldest first.
-	for _, c in ipairs(reverse(chapters)) do
+	for _, c in ipairs(oldestFirst(chapters)) do
 		dt[#dt + 1] = {Name = c.Name, Link = c.Link, Pages = {}, Manga = manga}
 	end
 end
@@ -199,7 +198,7 @@ local function parsePages(self, html, dt)
 	local reading = html:match("reading%-content(.*)") or html
 	for _, block in ipairs(splitByClass(reading, {"page-break", "blocks-gallery-item"})) do
 		local link = imageFromTag(block:match("<img[^>]+>"))
-		if link then
+		if isPageImage(link) then
 			dt[#dt + 1] = absolute(self.Link, link)
 		end
 	end
@@ -207,7 +206,7 @@ local function parsePages(self, html, dt)
 		for tag in reading:gmatch("<img[^>]+>") do
 			if tag:find("wp%-manga%-chapter%-img") then
 				local link = imageFromTag(tag)
-				if link then
+				if isPageImage(link) then
 					dt[#dt + 1] = absolute(self.Link, link)
 				end
 			end

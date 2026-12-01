@@ -60,7 +60,7 @@ end
 
 local chapter = [[
 <div class="chdenom"></div>
-<div id="readerarea"><noscript><p><img src="https://themesia.test/ignored.jpg" /></p></noscript></div>
+<div id="readerarea"><img src="https://themesia.test/wp-content/themes/mangareader/assets/img/readerarea.svg" /><noscript><p><img src="https://themesia.test/ignored.jpg" /></p></noscript></div>
 <div class="chnav ctop nomirror"></div>
 <script src="data:text/javascript;base64,]] .. b64(tsReader) .. [["></script>
 ]]

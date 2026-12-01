@@ -20,7 +20,7 @@ TOOLS = Path(__file__).resolve().parent
 TEMPLATES = TOOLS / "templates"
 
 # Bump when the Lua templates change so NOBORU sees the parsers as updated.
-TEMPLATE_VERSION = 1
+TEMPLATE_VERSION = 2
 
 THEMES = ("madara", "mangathemesia")
 
