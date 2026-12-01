@@ -51,10 +51,28 @@ CASES = [
         "config": {"MangaUrlDirectory": "/manga"},
         "search": "tower+climber",
     },
+    {
+        "name": "ZeistManga, Blogger JSON feeds",
+        "theme": "zeistmanga",
+        "fixtures": "fixtures_zeistmanga.lua",
+        "url": "https://zeist.test",
+        "config": {"ChapterCategory": "Chapter"},
+        "search": "moon+sun",
+    },
+    {
+        "name": "ZeistManga with WebP conversion through wsrv.nl",
+        "theme": "zeistmanga",
+        "fixtures": "fixtures_zeistmanga.lua",
+        "url": "https://zeist.test",
+        "config": {"ChapterCategory": "Chapter", "ConvertWebP": True},
+        "search": "moon+sun",
+        "extra": {"page": "https://wsrv.nl/?url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29v%2FAVvX%2Fs1600%2F01.jpg&output=jpg"},
+    },
 ]
 
 EXPECT = {
     "madara": {"popular": 2, "search": 1, "chapters": 2, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Solo Hero & Friends", "newestChapter": "Chapter 2", "chapter": "Chapter 1 – Start https://madara.test/manga/solo-hero/chapter-1/"},
+    "zeistmanga": {"popular": 2, "search": 2, "chapters": 2, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Moon & Sun", "newestChapter": "Chapter 2", "chapter": "Chapter 1 https://zeist.test/2024/03/moon-sun-1.html"},
     "mangathemesia": {"popular": 2, "search": 2, "chapters": 3, "pages": 2, "image": "jpeg", "cover": "jpeg", "title": "Tower Climber", "newestChapter": "Chapter 3", "chapter": "Chapter 1 https://themesia.test/tower-climber-chapter-1/"},
 }
 
@@ -78,7 +96,8 @@ def main():
                 print("FAIL", case["name"], "\n", out.stdout, out.stderr)
                 failures += 1
                 continue
-            problems = {k: (v, result.get(k)) for k, v in EXPECT[case["theme"]].items() if result.get(k) != v}
+            expect = dict(EXPECT[case["theme"]], **case.get("extra", {}))
+            problems = {k: (v, result.get(k)) for k, v in expect.items() if result.get(k) != v}
             if not result.get("ok"):
                 problems["ok"] = (True, result.get("ok"))
             if problems:

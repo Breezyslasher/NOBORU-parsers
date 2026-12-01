@@ -42,8 +42,10 @@ def describe(result):
     if result.get("ok"):
         return "✅ works"
     err = result.get("error") or "failed"
+    if result.get("cloudflare") or str(result.get("http", "")).startswith(("403", "503")):
+        return "❌ blocked by Cloudflare or the site's firewall"
     if result.get("popular", 0) == 0 and not result.get("latest"):
-        return "❌ " + err + " (site down, blocked by Cloudflare, or layout changed)"
+        return "❌ " + err + " (site down or layout changed)"
     return "❌ " + err
 
 
@@ -52,15 +54,28 @@ def main():
     ap.add_argument("dir")
     ap.add_argument("--upstream-sha", default="")
     ap.add_argument("--workers", type=int, default=24)
+    ap.add_argument("--only-webp", action="store_true", help="re-test only the sites in webp-sites.json and merge into status.json")
     args = ap.parse_args()
     base = Path(args.dir)
     manifest = json.loads((base / "sources.json").read_text(encoding="utf-8"))
+    webp_file = base / "webp-sites.json"
+    webp_ids = set(json.loads(webp_file.read_text(encoding="utf-8"))) if webp_file.exists() else set()
+    status_file = base / "status.json"
+    old_status = json.loads(status_file.read_text(encoding="utf-8")) if status_file.exists() else {}
 
+    to_test = [e for e in manifest if e["id"] in webp_ids] if args.only_webp else manifest
     with ThreadPoolExecutor(args.workers) as pool:
-        results = list(pool.map(lambda e: run_one(base, e), manifest))
+        tested = dict((e["file"], r) for e, r in pool.map(lambda e: run_one(base, e), to_test))
 
+    if args.only_webp:
+        tested = dict({f: r for f, r in old_status.items() if f not in tested}, **tested)
+    results = [(e, tested.get(e["file"], {"ok": False, "error": "not tested"})) for e in manifest]
     status = {e["file"]: r for e, r in results}
-    (base / "status.json").write_text(json.dumps(status, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+    status_file.write_text(json.dumps(status, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+
+    # Remember sites that serve WebP so generate.py routes their images through a converter.
+    webp_ids |= {e["id"] for e, r in results if r.get("image") == "webp" or r.get("cover") == "webp"}
+    webp_file.write_text(json.dumps(sorted(webp_ids), indent=1) + "\n", encoding="utf-8")
 
     working = base / "working"
     shutil.rmtree(working, ignore_errors=True)
@@ -82,9 +97,10 @@ def main():
         "`Sync keiyoushi parsers` workflow (`.github/workflows/sync-keiyoushi.yml`). Don't edit them by hand;",
         "change `tools/templates/` instead, or exclude a site in `tools/overrides.json`.",
         "",
-        "Only sites built on the **Madara** and **MangaThemesia** site themes are converted: those",
-        "share one layout, so one Lua port covers all of them. Other keiyoushi extensions are",
-        "custom Kotlin code and can't be converted automatically.",
+        "Only sites built on a shared site theme with a Lua port in `tools/templates/` are converted",
+        "(currently Madara, MangaThemesia and ZeistManga): sites on one theme share a layout, so one",
+        "port covers all of them. Other keiyoushi extensions are custom Kotlin code and can't be",
+        "converted automatically.",
         "",
         "Last checked %s: **%d of %d** parsers loaded a chapter image in the live test." % (today, ok, len(results)),
         "",
@@ -94,8 +110,11 @@ def main():
         "`ux0:data/noboru/parsers/` and restart NOBORU. Every parser is also in `madara/` and",
         "`mangathemesia/`, including ones that failed the test.",
         "",
-        "Known limits: sites behind Cloudflare checks, sites that need a login, sites whose pages",
-        "are encrypted, and sites that serve WebP images (NOBORU can't show WebP) won't work.",
+        "Known limits: sites behind Cloudflare checks, sites that need a login and sites whose pages",
+        "are encrypted won't work. NOBORU can't show WebP images, so for sites the test finds serving",
+        "WebP, images are fetched through the [wsrv.nl](https://wsrv.nl) image service, which converts",
+        "them to JPEG (set `\"webpProxy\": false` in `tools/overrides.json` to turn that off). Some",
+        "image servers refuse it, so those sites still fail.",
         "",
         "## Status",
         "",

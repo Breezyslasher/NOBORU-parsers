@@ -12,7 +12,7 @@ local function parseList(self, html, dt)
 			title = stripTags(title)
 			if link ~= "" and not seen[link] then
 				seen[link] = true
-				local image = absolute(self.Link, imageFromTag(block:match("<img[^>]+>")) or "")
+				local image = coverLink(absolute(self.Link, imageFromTag(block:match("<img[^>]+>")) or ""))
 				dt[#dt + 1] = CreateManga(title, link, image, self.ID, link)
 				count = count + 1
 				coroutine.yield(false)
@@ -118,5 +118,9 @@ function Source:prepareChapter(chapter, dt)
 end
 
 function Source:loadChapterPage(link, dt)
-	dt.Link = {Link = link, Header1 = "Referer: " .. self.Link .. "/"}
+	if CFG.ConvertWebP then
+		dt.Link = viewable(link)
+	else
+		dt.Link = {Link = link, Header1 = "Referer: " .. self.Link .. "/"}
+	end
 end

@@ -29,6 +29,31 @@ local function stripTags(s)
 	return trim(stringify((s or ""):gsub("<[^>]->", " "):gsub("%s+", " ")))
 end
 
+local function encode(s)
+	return (s:gsub(
+		"[^%w%-%._~]",
+		function(c)
+			return string.format("%%%02X", c:byte())
+		end
+	))
+end
+
+-- NOBORU can't decode WebP. For sites the live test found serving WebP, images go through
+-- the wsrv.nl image service, which returns them as JPEG.
+local function viewable(link)
+	if CFG.ConvertWebP and link and link:find("^https?://") then
+		return "https://wsrv.nl/?url=" .. encode(link) .. "&output=jpg"
+	end
+	return link
+end
+
+local function coverLink(link)
+	if link and link:lower():find("%.webp") then
+		return viewable(link)
+	end
+	return link
+end
+
 local function absolute(base, link)
 	link = trim(stringify(link or "")):gsub("\\/", "/")
 	if link == "" then

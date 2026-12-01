@@ -31,7 +31,7 @@ local function mangaFromBlock(self, block)
 	if title == "" then
 		title = stripTags(block:match('<img[^>]-alt%s*=%s*"([^"]+)"') or "")
 	end
-	local image = absolute(self.Link, imageFromTag(block:match("<img[^>]+>")) or "")
+	local image = coverLink(absolute(self.Link, imageFromTag(block:match("<img[^>]+>")) or ""))
 	return CreateManga(title, absolute(self.Link, link), image, self.ID, absolute(self.Link, link))
 end
 
@@ -227,5 +227,9 @@ function Source:prepareChapter(chapter, dt)
 end
 
 function Source:loadChapterPage(link, dt)
-	dt.Link = {Link = link, Header1 = "Referer: " .. self.Link .. "/"}
+	if CFG.ConvertWebP then
+		dt.Link = viewable(link)
+	else
+		dt.Link = {Link = link, Header1 = "Referer: " .. self.Link .. "/"}
+	end
 end

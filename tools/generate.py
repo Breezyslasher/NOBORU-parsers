@@ -22,7 +22,13 @@ TEMPLATES = TOOLS / "templates"
 # Bump when the Lua templates change so NOBORU sees the parsers as updated.
 TEMPLATE_VERSION = 2
 
-THEMES = ("madara", "mangathemesia")
+# Theme -> template files, in order. json.lua is only included where a theme needs it.
+THEME_PARTS = {
+    "madara": ["common", "madara"],
+    "mangathemesia": ["common", "mangathemesia"],
+    "zeistmanga": ["common", "json", "zeistmanga"],
+}
+THEMES = tuple(THEME_PARTS)
 
 # keiyoushi language -> (NOBORU parser language, file name tag)
 LANGS = {
@@ -128,6 +134,8 @@ def kotlin_config(ext_dir, theme):
         config["UseAjaxListing"] = not re.search(r":\s*MadaraNoAjax\s*\(", text)
     elif theme == "mangathemesia":
         config["MangaUrlDirectory"] = string_value(text, "mangaUrlDirectory") or "/manga"
+    elif theme == "zeistmanga":
+        config["ChapterCategory"] = string_value(text, "chapterCategory") or "Chapter"
     return config, custom
 
 
@@ -144,10 +152,16 @@ def safe_filename(name):
     return re.sub(r"\s+", " ", name) or "Unnamed"
 
 
+def parser_id_for(upstream_path, lang):
+    return re.sub(r"[^A-Z0-9]", "", ("KEI" + upstream_path.split("/")[-1] + lang).upper())
+
+
 def build_parser(meta, source, config, custom, upstream_path):
     lang_code, _ = LANGS.get(source["lang"], ("DIF", "DF"))
     name = source["name"] or meta["name"]
-    parser_id = re.sub(r"[^A-Z0-9]", "", ("KEI" + upstream_path.split("/")[-1] + source["lang"]).upper())
+    parser_id = parser_id_for(upstream_path, source["lang"])
+    config = dict(config)
+    config.setdefault("ConvertWebP", False)
     version = TEMPLATE_VERSION * 1000 + meta["versionCode"]
     header = [
         "-- Generated from keiyoushi/extensions-source/" + upstream_path,
@@ -168,7 +182,7 @@ def build_parser(meta, source, config, custom, upstream_path):
         lines.append("\t%s = %s," % (key, lua_value(config[key])))
     lines.append("}")
     lines.append("")
-    body = (TEMPLATES / "common.lua").read_text(encoding="utf-8") + "\n" + (TEMPLATES / (meta["theme"] + ".lua")).read_text(encoding="utf-8")
+    body = "\n".join((TEMPLATES / (part + ".lua")).read_text(encoding="utf-8") for part in THEME_PARTS[meta["theme"]])
     return "\n".join(lines) + "\n" + body, name, parser_id
 
 
@@ -180,6 +194,9 @@ def main():
     overrides_file = TOOLS / "overrides.json"
     overrides = json.loads(overrides_file.read_text(encoding="utf-8")) if overrides_file.exists() else {}
     excluded = set(overrides.get("exclude", []))
+    # Parser IDs the live test caught serving WebP (written by smoke_test.py).
+    webp_file = out / "webp-sites.json"
+    webp_ids = set(json.loads(webp_file.read_text(encoding="utf-8"))) if webp_file.exists() and overrides.get("webpProxy", True) else set()
 
     for theme in THEMES:
         shutil.rmtree(out / theme, ignore_errors=True)
@@ -197,7 +214,8 @@ def main():
             key = upstream_path + ":" + source["lang"]
             if upstream_path in excluded or key in excluded:
                 continue
-            text, name, parser_id = build_parser(meta, source, config, custom, upstream_path)
+            site_config = dict(config, ConvertWebP=parser_id_for(upstream_path, source["lang"]) in webp_ids)
+            text, name, parser_id = build_parser(meta, source, site_config, custom, upstream_path)
             _, tag = LANGS.get(source["lang"], ("DIF", "DF"))
             filename = "[%s]%s.lua" % (tag, safe_filename(name))
             if filename in used_files:

@@ -46,6 +46,12 @@ jobs:
       - name: Test parsers against live sites
         run: python3 tools/smoke_test.py keiyoushi --upstream-sha "${{ steps.upstream.outputs.sha }}"
 
+      # Sites just found serving WebP get regenerated with image conversion, then re-tested.
+      - name: Convert WebP sites and re-test them
+        run: |
+          python3 tools/generate.py "$RUNNER_TEMP/upstream" keiyoushi
+          python3 tools/smoke_test.py keiyoushi --only-webp --upstream-sha "${{ steps.upstream.outputs.sha }}"
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
