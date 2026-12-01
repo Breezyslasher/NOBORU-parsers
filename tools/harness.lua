@@ -51,6 +51,7 @@ end
 
 local fixtures = os.getenv("HARNESS_FIXTURES") and dofile(os.getenv("HARNESS_FIXTURES"))
 local requestLog = {}
+local lastStatus = {}
 
 -- NOBORU doubles lone % signs before handing the link to its C networking code (which
 -- treats it as a format string); undo that the same way the Vita does.
@@ -87,10 +88,38 @@ local function fetch(task, binary)
 	if binary then
 		args[#args + 1] = "-r 0-63"
 	end
+	local headerFile = os.tmpname()
+	args[#args + 1] = "-D " .. shellQuote(headerFile)
 	args[#args + 1] = shellQuote(link)
 	local h = io.popen(table.concat(args, " ") .. " 2>/dev/null", "r")
 	local body = h:read("a") or ""
 	h:close()
+	-- Keep the final response's status and type (after redirects) for the diagnostics.
+	local hf = io.open(headerFile, "r")
+	local headers = hf and hf:read("a") or ""
+	if hf then
+		hf:close()
+	end
+	os.remove(headerFile)
+	local code, ctype
+	for line in headers:gmatch("[^\r\n]+") do
+		code = line:match("^HTTP/%S+%s+(%d+)") or code
+		ctype = line:lower():match("^content%-type:%s*([^;%s]+)") or ctype
+	end
+	lastStatus = {link = link, code = code or "none", ctype = ctype or "none"}
+	if body:find("Just a moment...", 1, true) or body:find("cf_chl_opt", 1, true) or body:find("challenge-platform", 1, true) then
+		lastStatus.cloudflare = true
+	end
+	requestLog[#requestLog] = requestLog[#requestLog] .. " -> " .. lastStatus.code .. " " .. lastStatus.ctype
+	local saveDir = os.getenv("HARNESS_SAVE_DIR")
+	if saveDir then
+		local name = string.format("%s/%02d.txt", saveDir, #requestLog)
+		local out = io.open(name, "wb")
+		if out then
+			out:write(requestLog[#requestLog], "\n\n", binary and ("<" .. #body .. " bytes>") or body)
+			out:close()
+		end
+	end
 	return body
 end
 
@@ -143,20 +172,25 @@ end
 local result = {popular = 0, chapters = 0, pages = 0}
 local function finish(err)
 	result.ok = err == nil and result.pages > 0 and (result.image == "jpeg" or result.image == "png" or result.image == "gif" or result.image == "bmp")
+	if not result.ok and lastStatus.code then
+		-- What the last request (the one that failed) got back.
+		result.http = lastStatus.code .. " " .. lastStatus.ctype .. " " .. (lastStatus.link or "")
+		result.cloudflare = lastStatus.cloudflare
+	end
 	if err then
 		result.error = err
 	elseif result.image == "webp" then
 		result.error = "pages are WebP, which NOBORU can't show"
 	end
 	local parts = {}
-	for _, k in ipairs({"ok", "popular", "latest", "search", "chapters", "pages", "image", "cover", "title", "manga", "newestChapter", "chapter", "error"}) do
+	for _, k in ipairs({"ok", "popular", "latest", "search", "chapters", "pages", "image", "cover", "title", "manga", "newestChapter", "chapter", "page", "http", "cloudflare", "error"}) do
 		local v = result[k]
 		if v ~= nil then
 			parts[#parts + 1] = jsonString(k) .. ":" .. ((type(v) == "string") and jsonString(v) or tostring(v))
 		end
 	end
 	print("{" .. table.concat(parts, ",") .. "}")
-	if os.getenv("HARNESS_VERBOSE") then
+	if os.getenv("HARNESS_VERBOSE") or os.getenv("HARNESS_SAVE_DIR") then
 		io.stderr:write(table.concat(requestLog, "\n") .. "\n")
 	end
 	os.exit(0)
@@ -207,6 +241,7 @@ local ok, err = pcall(function()
 			if #pages > 0 then
 				local dest = {}
 				run(function() parser:loadChapterPage(pages[1], dest) end)
+				result.page = type(dest.Link) == "table" and dest.Link.Link or dest.Link
 				result.image = imageFormat(fetch({Link = dest.Link}, true))
 				return
 			end

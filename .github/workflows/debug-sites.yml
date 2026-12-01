@@ -1,0 +1,37 @@
+name: Debug parsers
+
+# Temporary helper while developing the generated parsers: runs the harness on the
+# parsers listed in tools/debug-sites.txt and commits every page they fetched to debug/.
+on:
+  push:
+    paths:
+      - "tools/debug-sites.txt"
+
+permissions:
+  contents: write
+
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq lua5.3
+      - name: Run harness and save pages
+        run: |
+          rm -rf debug && mkdir debug
+          while IFS= read -r f; do
+            [ -z "$f" ] && continue
+            d="debug/$(basename "$f" .lua | tr -c 'A-Za-z0-9\n' '_')"
+            mkdir -p "$d"
+            HARNESS_SAVE_DIR="$d" timeout 300 lua5.3 tools/harness.lua "keiyoushi/$f" > "$d/result.json" 2> "$d/log.txt" || true
+          done < tools/debug-sites.txt
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A debug
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Debug output for tools/debug-sites.txt"
+          for i in 1 2 3; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep 10; done
+          exit 1

@@ -1,0 +1,9 @@
+mangathemesia/[EN]Arena Scans.lua
+mangathemesia/[TH]Flash-Manga.lua
+mangathemesia/[ID]Komikindo.lua
+mangathemesia/[FR]Sushi-Scan.lua
+madara/[AR]Anyone Manga.lua
+madara/[AR]Empire Webtoon.lua
+madara/[BR]Nocturne Summer.lua
+madara/[BR]MR Tenzus.lua
+madara/[EN]Toonily.lua
